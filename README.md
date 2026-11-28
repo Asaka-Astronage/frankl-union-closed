@@ -45,6 +45,11 @@ AI tools contributed to the arguments, certificates, checking, and writing. The 
 - **A Lean reduction for the general conjecture.** Any strict counterexample would yield exactly-half families with one three-element member, an arbitrary size gap and a uniform linear bound on the number of members. Verification by the authors only, including a Lean check of the reduction. The coatoms omitting points outside the triple are join-irreducible. [Statement and Lean sources](lean-equivalence/README.md) · [Source archive](frankl-lean-reductions.zip)
 - **Point-transitive families through 19 elements and cyclic families through 21 elements.** Includes exact-integer reproduction and the earlier public results. For the specified separating 21-point families, the sharp frequency gap is 19. Verification by the authors only. [Download the two proof packages](frankl-symmetry-publication.zip)
 
+### Materials for independent review
+
+- **38.4462% frequency bound (author-checked draft).** The audit identifies the constraint excluding the product measure in Quantavane’s Proposition P and corrects three rounding terms. The corrected certificate retains a strict margin. Independent verification of the complete argument is pending. [Audit and verifier specification (Japanese)](verification-notes/38.4462監査.md) · [Certificate](verification-notes/curve2-384462.json) · [Rounding correction](verification-notes/meshUcurve.patch)
+- **15-element case (working note).** The note examines how two inequalities from Koňařík’s thesis and bounds on sets sharing fixed points apply to the remaining cases. [Research note (Japanese)](verification-notes/15点への適用メモ.md)
+
 ### Archive checksums
 
 | Archive | SHA-256 |
