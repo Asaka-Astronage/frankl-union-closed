@@ -1,0 +1,12 @@
+--- independent_plan.py
++++ independent_plan.py
+@@ -136,7 +136,8 @@
+                 prof=ms['profiles'][k];assert len(prof)==S+1
+                 for b in range(S+1):
+                     ee=mesh_verify(d['grid'],unit,prof[b]);cost=coupled_cost(x,ee)
+-                    add(W[b],(u-err0 for u,err0 in zip(U,cost)),v)
++                    delta=av([hb(t)[1]-h0 for t,h0 in zip(x,Hn)])
++                    add(W[b],(u-err0-d0 for u,err0,d0 in zip(U,cost,delta)),v)
+                 lo[1]+=v*C;rhs+=v
+             elif kind=='entropy':
+                 rhs+=v
