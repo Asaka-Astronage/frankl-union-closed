@@ -1,0 +1,12 @@
+name = "frankl_equivalence"
+version = "0.1.0"
+defaultTargets = ["FranklEquivalence"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
+
+[[lean_lib]]
+name = "FranklEquivalence"
+roots = ["AnchoredShell", "CyclicReduction", "ExactOmissions", "FibreRepair", "FranklEquivalence", "IsotonePower", "LayerCounts", "MaskSupply", "MaximalTripleEquivalence", "ModeAlphabet", "ModeTemplate", "NearRegular", "OmissionOrbit", "Preparing", "PreservePatterns", "ProductVariance", "RealWeightedFrankl", "RegularToHalf", "TripleBudget", "TripleColorRepair", "TripleFinalShell", "TripleFirstStage", "TripleGateCounting", "TripleGateRows", "TripleGateWords", "TripleMaxShell", "TripleNumerics", "TriplePairs", "TriplePatterns", "TripleSecondStage", "TripleSeed", "UniqueTripleEquivalence", "WeightedFrankl", "WeightedLayers"]
