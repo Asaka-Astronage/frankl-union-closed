@@ -47,6 +47,8 @@ AI tools contributed to the arguments, certificates, checking, and writing. The 
 
 - **Two-family equivalence of Frankl’s conjecture (Lean-checked).** The logarithmic inequality $4\lambda+R\ge3$ is equivalent to Frankl’s conjecture for arbitrary finite union-closed pairs with at least two members per family. The off-diagonal precursor is due to Tom Eccles and was recorded by Timothy Gowers in Polymath11. [Statement, Lean sources, and prior work](two-family-line/README.md)
 
+- **29 November research notes and checks.** Includes Lean sources for the fixed-type cross-union identity and the box-model dimension inequality, an explicit five-point inclusion-matching obstruction, finite checks, and working proof notes. [Notes and sources](research-notes-2026-11-29/README.md)
+
 ### Materials for independent review
 
 - **38.4462% frequency bound (author-checked draft).** The audit identifies the constraint excluding the product measure in Quantavane’s Proposition P and corrects three rounding terms. The corrected certificate retains a strict margin. Independent verification of the complete argument is pending. [Audit and verifier specification (Japanese)](verification-notes/38.4462監査.md) · [Certificate](verification-notes/curve2-384462.json) · [Rounding correction](verification-notes/meshUcurve.patch)
