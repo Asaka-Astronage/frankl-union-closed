@@ -28,6 +28,8 @@ families](https://arxiv.org/abs/1706.06167), [Koňařík and Teska's report of
 the 14-point case](https://dml.cz/dmlcz/152929), and the [Polymath11
 antecedents to the two-family line](../two-family-line/PRIOR-WORK.md).
 
+The [coefficient-11 audit](COEFFICIENT-11-AUDIT.md) records the independent checks at the 45% threshold and adds a separate exact certificate and Lean arithmetic. The [absence-layer recursion](ABSENCE-LAYER-RECURSION.md) is a working extension through coefficient 63 with its own exact replay.
+
 ## Reproduction
 
 With Elan and Python 3 installed, run from this directory:
