@@ -39,6 +39,10 @@ Download and extract the relevant ZIP. Run the commands in its README from the e
 
 AI tools contributed to the arguments, certificates, checking, and writing. The two checkers were developed separately and replay the certificates with exact arithmetic.
 
+## Fixed-width families
+
+For fixed $D>0$ and sufficiently large $n$, a union-closed family has more than $n^{11/4}$ nonempty members if all those members have size at least $n/2-D$ and each point occurs in at most half of them. Frequencies are measured after removing the empty set. The working note includes a written entropy proof and a reproducible rational check for its finite inequality. [Statement, proofs, and certificate](FIXED-WIDTH.md)
+
 ## 2026-11-28 research updates
 
 - **General families through 14 elements.** Includes the full Japanese proof, integer certificates, alternate checker and a verification log. This range was previously announced by Koňařík and Teska. The proof here is independent. **Conditionally passed a separate independent check.** The final 406 leaves were replayed. The avoidance lemma, the two four-set moment bounds and the minimum-size-five theorem have author checks only. [Download the proof package](frankl-14-publication.zip)
