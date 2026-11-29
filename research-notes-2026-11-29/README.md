@@ -44,3 +44,8 @@ commit are pinned.
 
 The working notes are in Japanese. Related methods and the sources used are
 cited in the notes.
+
+
+## Counterexamples to persistence under removal of minimal members
+
+A 44-point union-closed family has no point belonging to at least half of the members at every stage of repeatedly removing the inclusion-minimal members. The package includes an explicit generator, exact checks, and related examples. [Counterexamples and reproduction instructions](HEIGHT-PEELING.md)
