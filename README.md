@@ -51,6 +51,7 @@ AI tools contributed to the arguments, certificates, checking, and writing. The 
 
 ### Materials for independent review
 
+- **Coefficient-11 equivalence.** An exact-half normal form with $M \le 11n$ exists if and only if such forms exist for every prescribed gap $N \ge 4$ under the same bound, and each statement is equivalent to $\gamma < 9/20$. Here $M$ counts members, $n$ counts points, and $\gamma$ is the infimum of the maximum point-frequency ratio over finite union-closed families with nonempty support. This conditional equivalence leaves open the universal 45% frequency guarantee, the nonexistence of such a normal form, and Frankl’s conjecture. [Proof and verification records](coefficient-11/README.md)
 - **38.4462% frequency bound (author-checked draft).** The audit identifies the constraint excluding the product measure in Quantavane’s Proposition P and corrects three rounding terms. The corrected certificate retains a strict margin. Independent verification of the complete argument is pending. [Audit and verifier specification (Japanese)](verification-notes/38.4462監査.md) · [Certificate](verification-notes/curve2-384462.json) · [Rounding correction](verification-notes/meshUcurve.patch)
 - **15-element case (working note).** The note examines how two inequalities from Koňařík’s thesis and bounds on sets sharing fixed points apply to the remaining cases. [Research note (Japanese)](verification-notes/15点への適用メモ.md)
 
