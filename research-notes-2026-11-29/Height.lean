@@ -1,0 +1,63 @@
+import Mathlib.Data.Finset.Basic
+import Std.Data.HashSet
+
+namespace HeightCounterexample
+
+-- Each bit denotes one of the 26 ground points.
+def generators : Array UInt64 :=
+  #[
+    0xff, 0x17f, 0x1bf, 0x1df, 0x1ef, 0x1f7, 0x1fb, 0x1fd, 0x1fe,
+    0x3bf, 0x3df, 0x3ef, 0x3f7, 0x3fb, 0x3fd, 0x3fe, 0x4ff, 0x57f,
+    0x5bf, 0x5ef, 0x5f7, 0x5fd, 0x5fe, 0x8ff, 0x97f, 0x9bf, 0x9df,
+    0x9ef, 0x9fb, 0x9fd, 0x9fe, 0x10ff, 0x117f, 0x11df, 0x11ef, 0x11f7,
+    0x11fb, 0x11fd, 0x11fe, 0x20ff, 0x217f, 0x21bf, 0x21df, 0x21ef, 0x21f7,
+    0x21fb, 0x21fd, 0x40ff, 0x417f, 0x41bf, 0x41df, 0x41f7, 0x41fb, 0x41fd,
+    0x41fe, 0x80ff, 0x817f, 0x81bf, 0x81df, 0x81ef, 0x81f7, 0x81fb, 0x81fe,
+    0x101bf, 0x101df, 0x101ef, 0x101f7, 0x101fb, 0x101fd, 0x101fe, 0x200ff, 0x2017f,
+    0x201bf, 0x201ef, 0x201f7, 0x201fd, 0x201fe, 0x38200, 0x400ff, 0x4017f, 0x401bf,
+    0x401df, 0x401ef, 0x401fb, 0x401fd, 0x401fe, 0x78200, 0x78a00, 0x800ff, 0x8017f,
+    0x801df, 0x801ef, 0x801f7, 0x801fb, 0x801fd, 0x801fe, 0xf8a00, 0x1000ff, 0x10017f,
+    0x1001bf, 0x1001df, 0x1001ef, 0x1001f7, 0x1001fb, 0x1001fd, 0x1f8a00, 0x1faa00, 0x1fea00,
+    0x1ffa00, 0x1ffe00, 0x11ffe00, 0x31ffe00, 0x37ffe00, 0x37ffe01, 0x37ffe04, 0x37ffe10, 0x37ffe40,
+    0x37ffe80, 0x37fff00, 0x3bffe00, 0x3bffe02, 0x3bffe04, 0x3bffe08, 0x3bffe10, 0x3bffe20, 0x3bffe40,
+    0x3dffe00, 0x3dffe01, 0x3dffe02, 0x3dffe08, 0x3dffe20, 0x3dffe80, 0x3dfff00]
+
+def members : Array UInt64 := Id.run do
+  let mut f : Std.HashSet UInt64 := ∅
+  for g in generators do
+    let previous := f.toList
+    f := f.insert g
+    for a in previous do
+      f := f.insert (a ||| g)
+  return f.toList.toArray.qsort (· < ·)
+
+def checked : Bool := Id.run do
+  let a := members
+  if a.size != 17317 || a.back? != some (67108863 : UInt64) then return false
+  let known := Std.HashSet.ofList a.toList
+  let mut heights := #[]
+  let mut low := Array.replicate 26 (0 : Nat)
+  let mut high := Array.replicate 26 (0 : Nat)
+  let mut tail := 0
+  for j in [:a.size] do
+    let v := a[j]!
+    let mut h := 0
+    for i in [:j] do
+      let join := a[i]! ||| v
+      if join == v then h := max h (heights[i]! + 1)
+      else if !known.contains join then return false
+    heights := heights.push h
+    if h ≥ 12 then tail := tail+1
+    for i in [:26] do
+      if (v &&& ((1 : UInt64) <<< i.toUInt64)) != 0 then
+        low := low.modify i (· + 1)
+        if h ≥ 12 then high := high.modify i (· + 1)
+  if tail != 771 then return false
+  for i in [:26] do
+    if 2 * low[i]! ≥ a.size && 2 * high[i]! ≥ tail then return false
+  return true
+
+theorem verified : checked = true := by native_decide
+
+#print axioms verified
+end HeightCounterexample

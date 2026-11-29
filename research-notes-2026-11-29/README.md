@@ -53,3 +53,7 @@ A 44-point union-closed family has no point belonging to at least half of the me
 ## Counterexample to Kalai's size-threshold question
 
 A family of 3,205 sets on 24 points has six candidates in the full family, each appearing 66 times among its 133 members of size at least 17. [Construction and computational checks](KALAI-SIZE-THRESHOLDS.md).
+
+## Smaller counterexamples and lower bounds
+
+The size-threshold variant has a 22-point, 1,431-member counterexample and a separate 35-point, 563-member counterexample. For height peeling the corresponding examples have 26 points and 17,317 members, and 37 points and 8,991 members. Enumeration and branch certificates exclude supports of size at most 7 and families of size at most 26. The one-step variant has a 1,344-point counterexample. [Bounds and witnesses](KALAI-MINIMAL.md) · [One-step construction](ONE-STEP-PEELING.md) · [Reproduction](KALAI-MINIMAL-REPRODUCTION.md)
