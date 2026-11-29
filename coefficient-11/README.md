@@ -44,3 +44,7 @@ PY
 ## Lean の検証環境
 
 公開時に、Lean 4.37.0-rc1 とリポジトリで固定した Mathlib を使い、このフォルダの7本を依存先を含む計27モジュールとして再コンパイルした。四跡ゲートと係数11の算術は、同じソースを使う隣のパッケージでも再現できる。正則化の再コンパイルには、研究環境にある追加の依存ファイル `PrescribedRatio.lean` が必要である。[四跡ゲートの再現手順](../four-trace-coefficients/README.md#reproduction)・[算術の再現手順](../four-trace-coefficients/COEFFICIENT-11-AUDIT.md)
+
+## 係数11の有限範囲の排除
+
+正確半数正規形で `M ≤ 11n` の場合を53点まで排除する作業稿です。39点までは今回の証明と整数証明書で排除し、40〜53点では商の点数を14点以下に圧縮して Koňařík–Teska の既知の結果を適用します。[証明と再現手順](53-POINT-EXCLUSION.md)
