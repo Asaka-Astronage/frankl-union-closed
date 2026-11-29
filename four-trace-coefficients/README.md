@@ -30,6 +30,8 @@ antecedents to the two-family line](../two-family-line/PRIOR-WORK.md).
 
 The [coefficient-11 audit](COEFFICIENT-11-AUDIT.md) records the independent checks at the 45% threshold and adds a separate exact certificate and Lean arithmetic. The [absence-layer recursion](ABSENCE-LAYER-RECURSION.md) is a working extension through coefficient 63 with its own exact replay.
 
+The [all-coefficients working proof](ALL-COEFFICIENTS.md) extends the reduction to every finite real coefficient. It joins the [64-point argument](64-POINT-REDUCTION.md) to two exact computations covering the remaining parameter interval. The computations have been replayed. The full reduction awaits independent review and end-to-end Lean formalization. In the pinned directory, use `python3 -B check_all_coefficients.py`, `python3 -B check_all_coefficients_alternate.py`, and `python3 -B check_or_constants.py`.
+
 ## Reproduction
 
 With Elan and Python 3 installed, run from this directory:
