@@ -43,6 +43,8 @@ AI tools contributed to the arguments, certificates, checking, and writing. The 
 
 For fixed $D>0$ and sufficiently large $n$, a union-closed family has more than $n^{11/4}$ nonempty members if all those members have size at least $n/2-D$ and each point occurs in at most half of them. Frequencies are measured after removing the empty set. The working note includes a written entropy proof and a reproducible rational check for its finite inequality. [Statement, proofs, and certificate](FIXED-WIDTH.md)
 
+A separate conditional transfer shows that an infinite sequence of fixed-width families with at most $n^E$ members and all element frequencies at most $1/2$ would force the universal frequency guarantee to be at most $E/(2E+1)$. For $E=3$ the threshold is $3/7$. The note states the size condition on every member and includes the written proof and finite checks. [Frequency transfer](FIXED-WIDTH-FREQUENCY-TRANSFER.md)
+
 ## 2026-11-28 research updates
 
 - **General families through 14 elements.** Includes the full Japanese proof, integer certificates, alternate checker and a verification log. This range was previously announced by Koňařík and Teska. The proof here is independent. **Conditionally passed a separate independent check.** The final 406 leaves were replayed. The avoidance lemma, the two four-set moment bounds and the minimum-size-five theorem have author checks only. [Download the proof package](frankl-14-publication.zip)
