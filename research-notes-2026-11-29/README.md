@@ -49,3 +49,7 @@ cited in the notes.
 ## Counterexamples to persistence under removal of minimal members
 
 A 44-point union-closed family has no point belonging to at least half of the members at every stage of repeatedly removing the inclusion-minimal members. The package includes an explicit generator, exact checks, and related examples. [Counterexamples and reproduction instructions](HEIGHT-PEELING.md)
+
+## Counterexample to Kalai's size-threshold question
+
+A family of 3,205 sets on 24 points has six candidates in the full family, each appearing 66 times among its 133 members of size at least 17. [Construction and computational checks](KALAI-SIZE-THRESHOLDS.md).
