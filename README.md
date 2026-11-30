@@ -39,6 +39,10 @@ Download and extract the relevant ZIP. Run the commands in its README from the e
 
 AI tools contributed to the arguments, certificates, checking, and writing. The two checkers were developed separately and replay the certificates with exact arithmetic.
 
+## Equivalence with the half-frequency classification
+
+Lean verifies that the usual Frankl conjecture is equivalent to the following classification. A nonempty finite union-closed family in which each point appears in at most half the members becomes a full power set after points with identical memberships are identified. [Proof, related work, and reproduction](half-frequency-classification/README.md)
+
 ## At most seven inclusion-minimal parents
 
 The Frankl conclusion holds when the number of distinct inclusion-minimal parents is at most seven. A point's parent is the union of the members omitting that point. Lean checks the mathematical reduction and both propositional certificate replays. [Statement, proof package, and reproduction](MINIMAL-PARENTS-7.md)

@@ -1,0 +1,45 @@
+n has_empty iso labeled tight_iso fair_iso tight_labeled fair_labeled
+0 1 1 1 1 1 1 1
+  blocks [] iso=1
+0 0 0 0 0 0 0 0
+1 1 1 1 1 1 1 1
+  blocks [1] iso=1
+1 0 1 1 0 0 0 0
+2 1 3 4 2 2 2 2
+  blocks [1+1] iso=1
+  blocks [2] iso=1
+2 0 3 4 0 0 0 0
+3 1 14 45 3 3 5 5
+  blocks [1+1+1] iso=1
+  blocks [1+2] iso=1
+  blocks [3] iso=1
+3 0 14 45 0 0 0 0
+4 1 165 2271 5 5 15 15
+  blocks [1+1+1+1] iso=1
+  blocks [1+1+2] iso=1
+  blocks [1+3] iso=1
+  blocks [2+2] iso=1
+  blocks [4] iso=1
+4 0 165 2271 0 0 0 0
+5 1 14480 1373701 7 7 52 52
+  blocks [1+1+1+1+1] iso=1
+  blocks [1+1+1+2] iso=1
+  blocks [1+1+3] iso=1
+  blocks [1+2+2] iso=1
+  blocks [1+4] iso=1
+  blocks [2+3] iso=1
+  blocks [5] iso=1
+5 0 14480 1373701 0 0 0 0
+6 1 108281182 75965474236 11 11 203 203
+  blocks [1+1+1+1+1+1] iso=1
+  blocks [1+1+1+1+2] iso=1
+  blocks [1+1+1+3] iso=1
+  blocks [1+1+2+2] iso=1
+  blocks [1+1+4] iso=1
+  blocks [1+2+3] iso=1
+  blocks [1+5] iso=1
+  blocks [2+2+2] iso=1
+  blocks [2+4] iso=1
+  blocks [3+3] iso=1
+  blocks [6] iso=1
+6 0 108281182 75965474236 0 0 0 0
