@@ -39,6 +39,10 @@ Download and extract the relevant ZIP. Run the commands in its README from the e
 
 AI tools contributed to the arguments, certificates, checking, and writing. The two checkers were developed separately and replay the certificates with exact arithmetic.
 
+## At most seven inclusion-minimal parents
+
+The Frankl conclusion holds when the number of distinct inclusion-minimal parents is at most seven. A point's parent is the union of the members omitting that point. Lean checks the mathematical reduction and both propositional certificate replays. [Statement, proof package, and reproduction](MINIMAL-PARENTS-7.md)
+
 ## Fixed-width families
 
 For fixed $D>0$ and sufficiently large $n$, a union-closed family has more than $n^{11/4}$ nonempty members if all those members have size at least $n/2-D$ and each point occurs in at most half of them. Frequencies are measured after removing the empty set. The working note includes a written entropy proof and a reproducible rational check for its finite inequality. [Statement, proofs, and certificate](FIXED-WIDTH.md)
