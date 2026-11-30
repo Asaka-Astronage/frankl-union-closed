@@ -39,6 +39,10 @@ Download and extract the relevant ZIP. Run the commands in its README from the e
 
 AI tools contributed to the arguments, certificates, checking, and writing. The two checkers were developed separately and replay the certificates with exact arithmetic.
 
+## Formalized frequency lower bounds
+
+Every finite union-closed family containing a nonempty member has a point in strictly more than 38.447358% of its members. The Lean sources prove the result for all finite families, with no bound on the ground size. A separate project formalizes the earlier strict bound of 38.4462%, with a challenge statement and checkable solution. [38.447358% proof and reproduction](palomar-frankl384/REFINED.md) · [38.4462% Lean project](palomar-frankl384/README.md)
+
 ## Equivalence with the half-frequency classification
 
 Lean verifies that the usual Frankl conjecture is equivalent to the following classification. A nonempty finite union-closed family in which each point appears in at most half the members becomes a full power set after points with identical memberships are identified. [Proof, related work, and reproduction](half-frequency-classification/README.md)

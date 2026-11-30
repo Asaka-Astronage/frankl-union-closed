@@ -13,6 +13,8 @@ Poonen's strengthening asks for a point in strictly more than half the members o
 
 Allgeier's 2008 workshop note already describes a lattice version with the Boolean equality case as equivalent to Frankl. We did not locate a proof of the relevant implication in that note or in its cited lattice reference. Schlesinger formalizes a related power-set classification with intersection closure as an additional assumption. The implication here is proved from the usual Frankl statement for all finite grounds. Priority is uncertain and human expert review is pending. [Allgeier, problem 7](https://dwest.web.illinois.edu/regs/08probl2.pdf#page=3) · [Schlesinger, formalization and scope](https://samuelschlesinger.github.io/open-conjecture-formalizations/combinatorics/frankl/)
 
+Estereg's parallel Lean development proves equivalence with monotone-weighted formulations and uses an amplification based on Fritz's fibre-bundle construction. Its weighted transfer works from strict frequency inequalities and does not state the half-frequency classification proved here. [Estereg, weighted formulations](https://github.com/Estereg/math-results/tree/main/frankl-lean) · [Polymath 11, weighted FUNC](https://gowers.wordpress.com/2016/02/22/func4-further-variants/)
+
 ## Verification
 
 The theorem *FranklClassification.theorem_T* builds with Lean 4.37.0-rc1 and pinned Mathlib. Its axiom dependencies are *propext*, *Classical.choice*, and *Quot.sound*. With Elan installed, run:
@@ -28,6 +30,13 @@ The separate C++ program enumerates full-support families up to isomorphism for 
 c++ -O3 -std=c++17 verify.cpp -o verify
 ./verify 5
 ./verify 6
+~~~
+
+An independent C implementation checked the classification for 2,771,103 nonempty union-closed families on five ambient points and reported zero violations. The code also tests a related inequality numerically. [Independent five-point checker](check5.c)
+
+~~~sh
+cc -O2 -std=c11 check5.c -lm -o check5
+./check5
 ~~~
 
 The argument and Lean proof were developed with Codex. Claude and a separate ChatGPT review checked the written argument. The main Lean declaration was rebuilt from the published source.
