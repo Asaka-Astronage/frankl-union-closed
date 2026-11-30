@@ -1,0 +1,214 @@
+module
+
+public import CompactData.Stages
+public import CompactData.Floor00
+public import CompactData.Floor01
+public import CompactData.Floor02
+public import CompactData.Floor03
+public import CompactData.Floor04
+public import CompactData.Floor05
+public import CompactData.Floor06
+public import CompactData.Floor07
+public import CompactData.Floor08
+public import CompactData.Floor09
+public import CompactData.Floor10
+public import CompactData.Floor11
+public import CompactData.Floor12
+public import CompactData.Floor13
+public import CompactData.Floor14
+public import CompactData.Floor15
+public import CompactData.Floor16
+public import CompactData.Floor17
+public import CompactData.Floor18
+public import CompactData.Floor19
+public import CompactData.Floor20
+public import CompactData.Floor21
+public import CompactData.Floor22
+public import CompactData.Floor23
+public import CompactData.Floor24
+public import CompactData.Floor25
+public import CompactData.Floor26
+public import CompactData.Floor27
+public import CompactData.Floor28
+public import CompactData.Floor29
+public import CompactData.Floor30
+public import CompactData.Floor31
+public import CompactData.Floor32
+public import CompactData.Floor33
+public import CompactData.Floor34
+public import CompactData.Floor35
+public import CompactData.Floor36
+public import CompactData.Floor37
+public import CompactData.Floor38
+public import CompactData.Floor39
+public import CompactData.Floor40
+public import CompactData.Floor41
+public import CompactData.Floor42
+public import CompactData.Floor43
+public import CompactData.Floor44
+public import CompactData.Floor45
+public import CompactData.Floor46
+public import CompactData.Floor47
+public import CompactData.Floor48
+public import CompactData.Floor49
+public import CompactData.Floor50
+public import CompactData.Floor51
+public import CompactData.Floor52
+public import CompactData.Floor53
+public import CompactData.Floor54
+public import CompactData.Floor55
+public import CompactData.Floor56
+public import CompactData.Floor57
+public import CompactData.Floor58
+public import CompactData.Floor59
+public import CompactData.Floor60
+public import CompactData.Floor61
+public import CompactData.Floor62
+public import CompactData.Floor63
+public import CompactData.Floor64
+public import CompactData.Floor65
+public import CompactData.Floor66
+public import CompactData.Floor67
+public import CompactData.Floor68
+public import CompactData.Floor69
+public import CompactData.Floor70
+public import CompactData.Floor71
+public import CompactData.Floor72
+public import CompactData.Floor73
+public import CompactData.Floor74
+public import CompactData.Floor75
+public import CompactData.Floor76
+public import CompactData.Floor77
+public import CompactData.Floor78
+public import CompactData.Floor79
+public import CompactData.Floor80
+public import CompactData.Floor81
+public import CompactData.Floor82
+public import CompactData.Floor83
+public import CompactData.Floor84
+public import CompactData.Floor85
+public import CompactData.Floor86
+public import CompactData.Floor87
+public import CompactData.Floor88
+public import CompactData.Floor89
+public import CompactData.Floor90
+public import CompactData.Floor91
+public import CompactData.Floor92
+public import CompactData.Floor93
+public import CompactData.Floor94
+public import CompactData.Floor95
+public import CompactData.Floor96
+
+@[expose] public section
+
+namespace Frankl.Compact.Data
+open Frankl.Packed (Table)
+open Frankl.GridRounding
+set_option maxHeartbeats 0
+set_option maxRecDepth 16000
+set_option exponentiation.threshold 30000
+noncomputable section
+
+theorem allFloors (b : Frankl.Reduction.Stage) : ∀ i : N, floorOK axes (stageData b) i
+    (Vec.table (commonRow (Frankl.Reduction.profileStage b) i).tab (commonRow (Frankl.Reduction.profileStage b) i).valid) posVec=true := by
+  fin_cases b
+  · exact floor0
+  · exact floor1
+  · exact floor2
+  · exact floor3
+  · exact floor4
+  · exact floor5
+  · exact floor6
+  · exact floor7
+  · exact floor8
+  · exact floor9
+  · exact floor10
+  · exact floor11
+  · exact floor12
+  · exact floor13
+  · exact floor14
+  · exact floor15
+  · exact floor16
+  · exact floor17
+  · exact floor18
+  · exact floor19
+  · exact floor20
+  · exact floor21
+  · exact floor22
+  · exact floor23
+  · exact floor24
+  · exact floor25
+  · exact floor26
+  · exact floor27
+  · exact floor28
+  · exact floor29
+  · exact floor30
+  · exact floor31
+  · exact floor32
+  · exact floor33
+  · exact floor34
+  · exact floor35
+  · exact floor36
+  · exact floor37
+  · exact floor38
+  · exact floor39
+  · exact floor40
+  · exact floor41
+  · exact floor42
+  · exact floor43
+  · exact floor44
+  · exact floor45
+  · exact floor46
+  · exact floor47
+  · exact floor48
+  · exact floor49
+  · exact floor50
+  · exact floor51
+  · exact floor52
+  · exact floor53
+  · exact floor54
+  · exact floor55
+  · exact floor56
+  · exact floor57
+  · exact floor58
+  · exact floor59
+  · exact floor60
+  · exact floor61
+  · exact floor62
+  · exact floor63
+  · exact floor64
+  · exact floor65
+  · exact floor66
+  · exact floor67
+  · exact floor68
+  · exact floor69
+  · exact floor70
+  · exact floor71
+  · exact floor72
+  · exact floor73
+  · exact floor74
+  · exact floor75
+  · exact floor76
+  · exact floor77
+  · exact floor78
+  · exact floor79
+  · exact floor80
+  · exact floor81
+  · exact floor82
+  · exact floor83
+  · exact floor84
+  · exact floor85
+  · exact floor86
+  · exact floor87
+  · exact floor88
+  · exact floor89
+  · exact floor90
+  · exact floor91
+  · exact floor92
+  · exact floor93
+  · exact floor94
+  · exact floor95
+  · exact floor96
+
+end
+end Frankl.Compact.Data

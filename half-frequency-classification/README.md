@@ -40,3 +40,7 @@ cc -O2 -std=c11 check5.c -lm -o check5
 ~~~
 
 The argument and Lean proof were developed with Codex. Claude and a separate ChatGPT review checked the written argument. The main Lean declaration was rebuilt from the published source.
+
+## Stability near half frequency
+
+A working note studies the distance to a power set when the largest frequency exceeds one half by a small amount. It gives sharp bounds in the high-density regime and a counterexample to a uniform approximation across all ground sizes. [Proofs and finite checks](stability/README.md)

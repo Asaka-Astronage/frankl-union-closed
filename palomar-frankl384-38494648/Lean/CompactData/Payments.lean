@@ -1,0 +1,314 @@
+module
+
+public import CompactData.Stages
+public import CompactData.Payment00
+public import CompactData.Payment01
+public import CompactData.Payment02
+public import CompactData.Payment03
+public import CompactData.Payment04
+public import CompactData.Payment05
+public import CompactData.Payment06
+public import CompactData.Payment07
+public import CompactData.Payment08
+public import CompactData.Payment09
+public import CompactData.Payment10
+public import CompactData.Payment11
+public import CompactData.Payment12
+public import CompactData.Payment13
+public import CompactData.Payment14
+public import CompactData.Payment15
+public import CompactData.Payment16
+public import CompactData.Payment17
+public import CompactData.Payment18
+public import CompactData.Payment19
+public import CompactData.Payment20
+public import CompactData.Payment21
+public import CompactData.Payment22
+public import CompactData.Payment23
+public import CompactData.Payment24
+public import CompactData.Payment25
+public import CompactData.Payment26
+public import CompactData.Payment27
+public import CompactData.Payment28
+public import CompactData.Payment29
+public import CompactData.Payment30
+public import CompactData.Payment31
+public import CompactData.Payment32
+public import CompactData.Payment33
+public import CompactData.Payment34
+public import CompactData.Payment35
+public import CompactData.Payment36
+public import CompactData.Payment37
+public import CompactData.Payment38
+public import CompactData.Payment39
+public import CompactData.Payment40
+public import CompactData.Payment41
+public import CompactData.Payment42
+public import CompactData.Payment43
+public import CompactData.Payment44
+public import CompactData.Payment45
+public import CompactData.Payment46
+public import CompactData.Payment47
+public import CompactData.Payment48
+public import CompactData.Payment49
+public import CompactData.Payment50
+public import CompactData.Payment51
+public import CompactData.Payment52
+public import CompactData.Payment53
+public import CompactData.Payment54
+public import CompactData.Payment55
+public import CompactData.Payment56
+public import CompactData.Payment57
+public import CompactData.Payment58
+public import CompactData.Payment59
+public import CompactData.Payment60
+public import CompactData.Payment61
+public import CompactData.Payment62
+public import CompactData.Payment63
+public import CompactData.Payment64
+public import CompactData.Payment65
+public import CompactData.Payment66
+public import CompactData.Payment67
+public import CompactData.Payment68
+public import CompactData.Payment69
+public import CompactData.Payment70
+public import CompactData.Payment71
+public import CompactData.Payment72
+public import CompactData.Payment73
+public import CompactData.Payment74
+public import CompactData.Payment75
+public import CompactData.Payment76
+public import CompactData.Payment77
+public import CompactData.Payment78
+public import CompactData.Payment79
+public import CompactData.Payment80
+public import CompactData.Payment81
+public import CompactData.Payment82
+public import CompactData.Payment83
+public import CompactData.Payment84
+public import CompactData.Payment85
+public import CompactData.Payment86
+public import CompactData.Payment87
+public import CompactData.Payment88
+public import CompactData.Payment89
+public import CompactData.Payment90
+public import CompactData.Payment91
+public import CompactData.Payment92
+public import CompactData.Payment93
+public import CompactData.Payment94
+public import CompactData.Payment95
+
+@[expose] public section
+
+namespace Frankl.Compact.Data
+open Frankl.Packed (Table)
+open Frankl.GridRounding
+set_option maxHeartbeats 0
+set_option maxRecDepth 16000
+set_option exponentiation.threshold 30000
+noncomputable section
+
+theorem allPay (b : High) : (book.col b).fn=(stageData b.castSucc).affine.fn := by
+  apply Vec.eq_of_pass
+  fin_cases b
+  · exact pay0
+  · exact pay1
+  · exact pay2
+  · exact pay3
+  · exact pay4
+  · exact pay5
+  · exact pay6
+  · exact pay7
+  · exact pay8
+  · exact pay9
+  · exact pay10
+  · exact pay11
+  · exact pay12
+  · exact pay13
+  · exact pay14
+  · exact pay15
+  · exact pay16
+  · exact pay17
+  · exact pay18
+  · exact pay19
+  · exact pay20
+  · exact pay21
+  · exact pay22
+  · exact pay23
+  · exact pay24
+  · exact pay25
+  · exact pay26
+  · exact pay27
+  · exact pay28
+  · exact pay29
+  · exact pay30
+  · exact pay31
+  · exact pay32
+  · exact pay33
+  · exact pay34
+  · exact pay35
+  · exact pay36
+  · exact pay37
+  · exact pay38
+  · exact pay39
+  · exact pay40
+  · exact pay41
+  · exact pay42
+  · exact pay43
+  · exact pay44
+  · exact pay45
+  · exact pay46
+  · exact pay47
+  · exact pay48
+  · exact pay49
+  · exact pay50
+  · exact pay51
+  · exact pay52
+  · exact pay53
+  · exact pay54
+  · exact pay55
+  · exact pay56
+  · exact pay57
+  · exact pay58
+  · exact pay59
+  · exact pay60
+  · exact pay61
+  · exact pay62
+  · exact pay63
+  · exact pay64
+  · exact pay65
+  · exact pay66
+  · exact pay67
+  · exact pay68
+  · exact pay69
+  · exact pay70
+  · exact pay71
+  · exact pay72
+  · exact pay73
+  · exact pay74
+  · exact pay75
+  · exact pay76
+  · exact pay77
+  · exact pay78
+  · exact pay79
+  · exact pay80
+  · exact pay81
+  · exact pay82
+  · exact pay83
+  · exact pay84
+  · exact pay85
+  · exact pay86
+  · exact pay87
+  · exact pay88
+  · exact pay89
+  · exact pay90
+  · exact pay91
+  · exact pay92
+  · exact pay93
+  · exact pay94
+  · exact pay95
+theorem allActive (b : High) : book.active b=(stageData b.castSucc).price := by
+  fin_cases b
+  · exact active0
+  · exact active1
+  · exact active2
+  · exact active3
+  · exact active4
+  · exact active5
+  · exact active6
+  · exact active7
+  · exact active8
+  · exact active9
+  · exact active10
+  · exact active11
+  · exact active12
+  · exact active13
+  · exact active14
+  · exact active15
+  · exact active16
+  · exact active17
+  · exact active18
+  · exact active19
+  · exact active20
+  · exact active21
+  · exact active22
+  · exact active23
+  · exact active24
+  · exact active25
+  · exact active26
+  · exact active27
+  · exact active28
+  · exact active29
+  · exact active30
+  · exact active31
+  · exact active32
+  · exact active33
+  · exact active34
+  · exact active35
+  · exact active36
+  · exact active37
+  · exact active38
+  · exact active39
+  · exact active40
+  · exact active41
+  · exact active42
+  · exact active43
+  · exact active44
+  · exact active45
+  · exact active46
+  · exact active47
+  · exact active48
+  · exact active49
+  · exact active50
+  · exact active51
+  · exact active52
+  · exact active53
+  · exact active54
+  · exact active55
+  · exact active56
+  · exact active57
+  · exact active58
+  · exact active59
+  · exact active60
+  · exact active61
+  · exact active62
+  · exact active63
+  · exact active64
+  · exact active65
+  · exact active66
+  · exact active67
+  · exact active68
+  · exact active69
+  · exact active70
+  · exact active71
+  · exact active72
+  · exact active73
+  · exact active74
+  · exact active75
+  · exact active76
+  · exact active77
+  · exact active78
+  · exact active79
+  · exact active80
+  · exact active81
+  · exact active82
+  · exact active83
+  · exact active84
+  · exact active85
+  · exact active86
+  · exact active87
+  · exact active88
+  · exact active89
+  · exact active90
+  · exact active91
+  · exact active92
+  · exact active93
+  · exact active94
+  · exact active95
+theorem bookPrice : book.price=10786498279 := by decide +kernel
+theorem bookLoss : book.loss=234 := by decide +kernel
+theorem midPrice : (stageData 96).price=10786498279 := by decide +kernel
+theorem midAffine (i : N) : (stageData 96).affine.fn i=0 := (show ∀ i : N,(stageData 96).affine.fn i=0 by decide +kernel) i
+
+end
+end Frankl.Compact.Data

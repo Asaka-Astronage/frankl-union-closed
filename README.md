@@ -41,7 +41,9 @@ AI tools contributed to the arguments, certificates, checking, and writing. The 
 
 ## Formalized frequency lower bounds
 
-Every finite union-closed family containing a nonempty member has a point in strictly more than 38.447358% of its members. The Lean sources prove the result for all finite families, with no bound on the ground size. A separate project formalizes the earlier strict bound of 38.4462%, with a challenge statement and checkable solution. [38.447358% proof and reproduction](palomar-frankl384/REFINED.md) · [38.4462% Lean project](palomar-frankl384/README.md)
+Every finite union-closed family containing a nonempty member has a point in strictly more than 38.494648% of its members. The proof is checked in Lean. The 96-stage entropy argument uses a 33,810-row exact certificate. [38.494648% proof, certificate and reproduction](palomar-frankl384-38494648/README.md)
+
+Earlier Lean proofs give the strict bound of 38.447358%. The Lean sources prove the result for all finite families, with no bound on the ground size. A separate project formalizes the earlier strict bound of 38.4462%, with a challenge statement and checkable solution. [38.447358% proof and reproduction](palomar-frankl384/REFINED.md) · [38.4462% Lean project](palomar-frankl384/README.md)
 
 ## Equivalence with the half-frequency classification
 
