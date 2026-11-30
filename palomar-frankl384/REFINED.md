@@ -8,7 +8,7 @@ In each finite union-closed family of finite sets with a nonempty member, some e
 
 The refined certificate uses 281 grid points and 2,293 rows, comprising 1,466 inequalities and 827 equalities. The column lower bound is −48. The total nonnegative mass is at most 24, which bounds the combined left side below by −1152, while the certificate requires an upper bound of −1196. The low-coordinate argument uses the same 2,828 scalar intervals as the companion proof.
 
-The authors' Lean build reported all 555 project modules compiled or verified from cache. The main theorem depends on *propext*, *Classical.choice*, and *Quot.sound*. The checked-in Lean tables contain all data needed for replay. The external con-ron check for this stronger bound was still running at publication. The companion 38.4462% theorem has passed both con-ron and NanoDa locally.
+The authors' Lean build reported all 555 project modules compiled or verified from cache. The main theorem depends on *propext*, *Classical.choice*, and *Quot.sound*. The checked-in Lean tables contain all data needed for replay. Separate builds produced byte-identical named exports of this theorem. Both con-ron in verified mode and NanoDa accepted the export, which has SHA-256 `886e393af042ea3c2b5f3043a213c91e5880ab6fb7282e445a675e1c8c48d129`. The companion 38.4462% theorem has passed both con-ron and NanoDa locally.
 
 ## Reproduce the Lean check
 

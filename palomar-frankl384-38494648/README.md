@@ -12,7 +12,7 @@ The first theorem follows from a 96-stage entropy argument and a 33,810-row cert
 
 ## Verification status
 
-A clean build of the research source passed all 1,085 Lean modules on 1 December 2026. Two full exports of the main theorem from separate research builds matched. con-ron independently replayed the three physical inequalities used for the new rows. The 1,085 released proof modules match the public-module conversion of the checked source. The full independent-kernel replay and the public repository's official Palomar preflight are pending. [Earlier 38.4462% package](../palomar-frankl384/README.md)
+Stock Lake built all 1,087 project modules from an empty project build directory. Two independent builds produced byte-identical named challenge and solution exports. Lean's stock Comparator, con-ron in verified mode, and NanoDa each accepted the solution and exited with status zero. The NanoDa run treated unpermitted axioms as errors. The stock Comparator also rejected three altered challenge statements, which changed the threshold, the strict inequality, and the nonempty-member assumption respectively. The official Palomar preflight for the public repository is pending. [Export digests](EXPORTS.sha256) · [Earlier 38.4462% package](../palomar-frankl384/README.md)
 
 ## Reproduce the check
 
