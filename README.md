@@ -45,6 +45,10 @@ Every finite union-closed family containing a nonempty member has a point in str
 
 Earlier Lean proofs give the strict bound of 38.447358%. The Lean sources prove the result for all finite families, with no bound on the ground size. A separate project formalizes the earlier strict bound of 38.4462%, with a challenge statement and checkable solution. [38.447358% proof and reproduction](palomar-frankl384/REFINED.md) · [38.4462% Lean project](palomar-frankl384/README.md)
 
+## Working frequency-bound draft
+
+A working proof targets the strict general bound of 38.50905%. Its finite certificate passes two rational replay implementations. Lean formalization and expert peer review are pending. [Working proof, certificate, and reproduction](frequency-3850905-draft/README.md)
+
 ## Union entropy under a fixed point-frequency cap
 
 For every fixed $1/2<u<1$, there are finite union-closed families with all point frequencies at most $u$ in which the entropy of the union of two independent uniform members, divided by $\log |F|$, comes arbitrarily close to $1$. Lean verifies the existence statement. [Statement, Lean proof, and relation to Scandone's question](union-entropy-frequency-cap/README.md)
