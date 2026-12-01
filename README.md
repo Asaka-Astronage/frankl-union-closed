@@ -53,6 +53,10 @@ A working proof targets the strict general bound of 38.50905%. Its finite certif
 
 For every fixed $1/2<u<1$, there are finite union-closed families with all point frequencies at most $u$ in which the entropy of the union of two independent uniform members, divided by $\log |F|$, comes arbitrarily close to $1$. Lean verifies the existence statement. [Statement, Lean proof, and relation to Scandone's question](union-entropy-frequency-cap/README.md)
 
+## Intersecting union-closed families
+
+A working proof shows that the best universal maximum-frequency bound is the same for general and pairwise-intersecting union-closed families. It also covers every fixed intersection order. [Proof, Nagel's question, and finite checks](intersecting-union-closed/README.md)
+
 ## Equivalence with the half-frequency classification
 
 Lean verifies that the usual Frankl conjecture is equivalent to the following classification. A nonempty finite union-closed family in which each point appears in at most half the members becomes a full power set after points with identical memberships are identified. [Proof, related work, and reproduction](half-frequency-classification/README.md)
