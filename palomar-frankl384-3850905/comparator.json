@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "FranklFrequency.union_closed_3850905",
+    "FranklFrequency.union_closed_38494648",
+    "FranklFrequency.union_closed_38447358",
+    "FranklFrequency.union_closed_384462"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

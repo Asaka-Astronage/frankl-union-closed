@@ -1,0 +1,315 @@
+module
+
+public import Clock0905.TailData.EnvelopeGain00
+public import Clock0905.TailData.EnvelopeGain01
+public import Clock0905.TailData.EnvelopeGain02
+public import Clock0905.TailData.EnvelopeGain03
+public import Clock0905.TailData.EnvelopeGain04
+public import Clock0905.TailData.EnvelopeGain05
+public import Clock0905.TailData.EnvelopeGain06
+public import Clock0905.TailData.EnvelopeGain07
+public import Clock0905.TailData.EnvelopeGain08
+public import Clock0905.TailData.EnvelopeGain09
+public import Clock0905.TailData.EnvelopeGain10
+public import Clock0905.TailData.EnvelopeGain11
+public import Clock0905.TailData.EnvelopeGain12
+public import Clock0905.TailData.EnvelopeGain13
+public import Clock0905.TailData.EnvelopeGain14
+public import Clock0905.TailData.EnvelopeGain15
+public import Clock0905.TailData.EnvelopeGain16
+public import Clock0905.TailData.EnvelopeGain17
+public import Clock0905.TailData.EnvelopeGain18
+public import Clock0905.TailData.EnvelopeGain19
+public import Clock0905.TailData.EnvelopeGain20
+public import Clock0905.TailData.EnvelopeGain21
+public import Clock0905.TailData.EnvelopeGain22
+public import Clock0905.TailData.EnvelopeGain23
+public import Clock0905.TailData.EnvelopeGain24
+public import Clock0905.TailData.EnvelopeGain25
+public import Clock0905.TailData.EnvelopeGain26
+public import Clock0905.TailData.EnvelopeGain27
+public import Clock0905.TailData.EnvelopeGain28
+public import Clock0905.TailData.EnvelopeGain29
+public import Clock0905.TailData.EnvelopeGain30
+public import Clock0905.TailData.EnvelopeGain31
+public import Clock0905.TailData.EnvelopeGain32
+public import Clock0905.TailData.EnvelopeGain33
+public import Clock0905.TailData.EnvelopeGain34
+public import Clock0905.TailData.EnvelopeGain35
+public import Clock0905.TailData.EnvelopeGain36
+public import Clock0905.TailData.EnvelopeGain37
+public import Clock0905.TailData.EnvelopeGain38
+public import Clock0905.TailData.EnvelopeGain39
+public import Clock0905.TailData.EnvelopeGain40
+public import Clock0905.TailData.EnvelopeGain41
+public import Clock0905.TailData.EnvelopeGain42
+public import Clock0905.TailData.EnvelopeGain43
+public import Clock0905.TailData.EnvelopeGain44
+public import Clock0905.TailData.EnvelopeGain45
+public import Clock0905.TailData.EnvelopeGain46
+public import Clock0905.TailData.EnvelopeGain47
+public import Clock0905.TailData.EnvelopeGain48
+public import Clock0905.TailData.EnvelopeGain49
+public import Clock0905.TailData.EnvelopeGain50
+public import Clock0905.TailData.EnvelopeGain51
+public import Clock0905.TailData.EnvelopeGain52
+public import Clock0905.TailData.EnvelopeGain53
+public import Clock0905.TailData.EnvelopeGain54
+public import Clock0905.TailData.EnvelopeGain55
+public import Clock0905.TailData.EnvelopeGain56
+public import Clock0905.TailData.EnvelopeGain57
+public import Clock0905.TailData.EnvelopeGain58
+public import Clock0905.TailData.EnvelopeGain59
+
+@[expose] public section
+
+namespace Frankl.Clock0905.Data
+open Frankl.Clock0905
+set_option maxRecDepth 16000
+set_option maxHeartbeats 0
+
+def GainLoTables : Vector IntTable 240 := #v[GainLo0,GainLo1,GainLo2,GainLo3,GainLo4,GainLo5,GainLo6,GainLo7,GainLo8,GainLo9,GainLo10,GainLo11,GainLo12,GainLo13,GainLo14,GainLo15,GainLo16,GainLo17,GainLo18,GainLo19,GainLo20,GainLo21,GainLo22,GainLo23,GainLo24,GainLo25,GainLo26,GainLo27,GainLo28,GainLo29,GainLo30,GainLo31,GainLo32,GainLo33,GainLo34,GainLo35,GainLo36,GainLo37,GainLo38,GainLo39,GainLo40,GainLo41,GainLo42,GainLo43,GainLo44,GainLo45,GainLo46,GainLo47,GainLo48,GainLo49,GainLo50,GainLo51,GainLo52,GainLo53,GainLo54,GainLo55,GainLo56,GainLo57,GainLo58,GainLo59,GainLo60,GainLo61,GainLo62,GainLo63,GainLo64,GainLo65,GainLo66,GainLo67,GainLo68,GainLo69,GainLo70,GainLo71,GainLo72,GainLo73,GainLo74,GainLo75,GainLo76,GainLo77,GainLo78,GainLo79,GainLo80,GainLo81,GainLo82,GainLo83,GainLo84,GainLo85,GainLo86,GainLo87,GainLo88,GainLo89,GainLo90,GainLo91,GainLo92,GainLo93,GainLo94,GainLo95,GainLo96,GainLo97,GainLo98,GainLo99,GainLo100,GainLo101,GainLo102,GainLo103,GainLo104,GainLo105,GainLo106,GainLo107,GainLo108,GainLo109,GainLo110,GainLo111,GainLo112,GainLo113,GainLo114,GainLo115,GainLo116,GainLo117,GainLo118,GainLo119,GainLo120,GainLo121,GainLo122,GainLo123,GainLo124,GainLo125,GainLo126,GainLo127,GainLo128,GainLo129,GainLo130,GainLo131,GainLo132,GainLo133,GainLo134,GainLo135,GainLo136,GainLo137,GainLo138,GainLo139,GainLo140,GainLo141,GainLo142,GainLo143,GainLo144,GainLo145,GainLo146,GainLo147,GainLo148,GainLo149,GainLo150,GainLo151,GainLo152,GainLo153,GainLo154,GainLo155,GainLo156,GainLo157,GainLo158,GainLo159,GainLo160,GainLo161,GainLo162,GainLo163,GainLo164,GainLo165,GainLo166,GainLo167,GainLo168,GainLo169,GainLo170,GainLo171,GainLo172,GainLo173,GainLo174,GainLo175,GainLo176,GainLo177,GainLo178,GainLo179,GainLo180,GainLo181,GainLo182,GainLo183,GainLo184,GainLo185,GainLo186,GainLo187,GainLo188,GainLo189,GainLo190,GainLo191,GainLo192,GainLo193,GainLo194,GainLo195,GainLo196,GainLo197,GainLo198,GainLo199,GainLo200,GainLo201,GainLo202,GainLo203,GainLo204,GainLo205,GainLo206,GainLo207,GainLo208,GainLo209,GainLo210,GainLo211,GainLo212,GainLo213,GainLo214,GainLo215,GainLo216,GainLo217,GainLo218,GainLo219,GainLo220,GainLo221,GainLo222,GainLo223,GainLo224,GainLo225,GainLo226,GainLo227,GainLo228,GainLo229,GainLo230,GainLo231,GainLo232,GainLo233,GainLo234,GainLo235,GainLo236,GainLo237,GainLo238,GainLo239]
+def GainLo (k : Fin 240) : LowerTable (gainTable capVectors[k] hi0905 lowerLogTwo) := ⟨GainLoTables[k],by
+  fin_cases k
+  · exact GainLo0Ok
+  · exact GainLo1Ok
+  · exact GainLo2Ok
+  · exact GainLo3Ok
+  · exact GainLo4Ok
+  · exact GainLo5Ok
+  · exact GainLo6Ok
+  · exact GainLo7Ok
+  · exact GainLo8Ok
+  · exact GainLo9Ok
+  · exact GainLo10Ok
+  · exact GainLo11Ok
+  · exact GainLo12Ok
+  · exact GainLo13Ok
+  · exact GainLo14Ok
+  · exact GainLo15Ok
+  · exact GainLo16Ok
+  · exact GainLo17Ok
+  · exact GainLo18Ok
+  · exact GainLo19Ok
+  · exact GainLo20Ok
+  · exact GainLo21Ok
+  · exact GainLo22Ok
+  · exact GainLo23Ok
+  · exact GainLo24Ok
+  · exact GainLo25Ok
+  · exact GainLo26Ok
+  · exact GainLo27Ok
+  · exact GainLo28Ok
+  · exact GainLo29Ok
+  · exact GainLo30Ok
+  · exact GainLo31Ok
+  · exact GainLo32Ok
+  · exact GainLo33Ok
+  · exact GainLo34Ok
+  · exact GainLo35Ok
+  · exact GainLo36Ok
+  · exact GainLo37Ok
+  · exact GainLo38Ok
+  · exact GainLo39Ok
+  · exact GainLo40Ok
+  · exact GainLo41Ok
+  · exact GainLo42Ok
+  · exact GainLo43Ok
+  · exact GainLo44Ok
+  · exact GainLo45Ok
+  · exact GainLo46Ok
+  · exact GainLo47Ok
+  · exact GainLo48Ok
+  · exact GainLo49Ok
+  · exact GainLo50Ok
+  · exact GainLo51Ok
+  · exact GainLo52Ok
+  · exact GainLo53Ok
+  · exact GainLo54Ok
+  · exact GainLo55Ok
+  · exact GainLo56Ok
+  · exact GainLo57Ok
+  · exact GainLo58Ok
+  · exact GainLo59Ok
+  · exact GainLo60Ok
+  · exact GainLo61Ok
+  · exact GainLo62Ok
+  · exact GainLo63Ok
+  · exact GainLo64Ok
+  · exact GainLo65Ok
+  · exact GainLo66Ok
+  · exact GainLo67Ok
+  · exact GainLo68Ok
+  · exact GainLo69Ok
+  · exact GainLo70Ok
+  · exact GainLo71Ok
+  · exact GainLo72Ok
+  · exact GainLo73Ok
+  · exact GainLo74Ok
+  · exact GainLo75Ok
+  · exact GainLo76Ok
+  · exact GainLo77Ok
+  · exact GainLo78Ok
+  · exact GainLo79Ok
+  · exact GainLo80Ok
+  · exact GainLo81Ok
+  · exact GainLo82Ok
+  · exact GainLo83Ok
+  · exact GainLo84Ok
+  · exact GainLo85Ok
+  · exact GainLo86Ok
+  · exact GainLo87Ok
+  · exact GainLo88Ok
+  · exact GainLo89Ok
+  · exact GainLo90Ok
+  · exact GainLo91Ok
+  · exact GainLo92Ok
+  · exact GainLo93Ok
+  · exact GainLo94Ok
+  · exact GainLo95Ok
+  · exact GainLo96Ok
+  · exact GainLo97Ok
+  · exact GainLo98Ok
+  · exact GainLo99Ok
+  · exact GainLo100Ok
+  · exact GainLo101Ok
+  · exact GainLo102Ok
+  · exact GainLo103Ok
+  · exact GainLo104Ok
+  · exact GainLo105Ok
+  · exact GainLo106Ok
+  · exact GainLo107Ok
+  · exact GainLo108Ok
+  · exact GainLo109Ok
+  · exact GainLo110Ok
+  · exact GainLo111Ok
+  · exact GainLo112Ok
+  · exact GainLo113Ok
+  · exact GainLo114Ok
+  · exact GainLo115Ok
+  · exact GainLo116Ok
+  · exact GainLo117Ok
+  · exact GainLo118Ok
+  · exact GainLo119Ok
+  · exact GainLo120Ok
+  · exact GainLo121Ok
+  · exact GainLo122Ok
+  · exact GainLo123Ok
+  · exact GainLo124Ok
+  · exact GainLo125Ok
+  · exact GainLo126Ok
+  · exact GainLo127Ok
+  · exact GainLo128Ok
+  · exact GainLo129Ok
+  · exact GainLo130Ok
+  · exact GainLo131Ok
+  · exact GainLo132Ok
+  · exact GainLo133Ok
+  · exact GainLo134Ok
+  · exact GainLo135Ok
+  · exact GainLo136Ok
+  · exact GainLo137Ok
+  · exact GainLo138Ok
+  · exact GainLo139Ok
+  · exact GainLo140Ok
+  · exact GainLo141Ok
+  · exact GainLo142Ok
+  · exact GainLo143Ok
+  · exact GainLo144Ok
+  · exact GainLo145Ok
+  · exact GainLo146Ok
+  · exact GainLo147Ok
+  · exact GainLo148Ok
+  · exact GainLo149Ok
+  · exact GainLo150Ok
+  · exact GainLo151Ok
+  · exact GainLo152Ok
+  · exact GainLo153Ok
+  · exact GainLo154Ok
+  · exact GainLo155Ok
+  · exact GainLo156Ok
+  · exact GainLo157Ok
+  · exact GainLo158Ok
+  · exact GainLo159Ok
+  · exact GainLo160Ok
+  · exact GainLo161Ok
+  · exact GainLo162Ok
+  · exact GainLo163Ok
+  · exact GainLo164Ok
+  · exact GainLo165Ok
+  · exact GainLo166Ok
+  · exact GainLo167Ok
+  · exact GainLo168Ok
+  · exact GainLo169Ok
+  · exact GainLo170Ok
+  · exact GainLo171Ok
+  · exact GainLo172Ok
+  · exact GainLo173Ok
+  · exact GainLo174Ok
+  · exact GainLo175Ok
+  · exact GainLo176Ok
+  · exact GainLo177Ok
+  · exact GainLo178Ok
+  · exact GainLo179Ok
+  · exact GainLo180Ok
+  · exact GainLo181Ok
+  · exact GainLo182Ok
+  · exact GainLo183Ok
+  · exact GainLo184Ok
+  · exact GainLo185Ok
+  · exact GainLo186Ok
+  · exact GainLo187Ok
+  · exact GainLo188Ok
+  · exact GainLo189Ok
+  · exact GainLo190Ok
+  · exact GainLo191Ok
+  · exact GainLo192Ok
+  · exact GainLo193Ok
+  · exact GainLo194Ok
+  · exact GainLo195Ok
+  · exact GainLo196Ok
+  · exact GainLo197Ok
+  · exact GainLo198Ok
+  · exact GainLo199Ok
+  · exact GainLo200Ok
+  · exact GainLo201Ok
+  · exact GainLo202Ok
+  · exact GainLo203Ok
+  · exact GainLo204Ok
+  · exact GainLo205Ok
+  · exact GainLo206Ok
+  · exact GainLo207Ok
+  · exact GainLo208Ok
+  · exact GainLo209Ok
+  · exact GainLo210Ok
+  · exact GainLo211Ok
+  · exact GainLo212Ok
+  · exact GainLo213Ok
+  · exact GainLo214Ok
+  · exact GainLo215Ok
+  · exact GainLo216Ok
+  · exact GainLo217Ok
+  · exact GainLo218Ok
+  · exact GainLo219Ok
+  · exact GainLo220Ok
+  · exact GainLo221Ok
+  · exact GainLo222Ok
+  · exact GainLo223Ok
+  · exact GainLo224Ok
+  · exact GainLo225Ok
+  · exact GainLo226Ok
+  · exact GainLo227Ok
+  · exact GainLo228Ok
+  · exact GainLo229Ok
+  · exact GainLo230Ok
+  · exact GainLo231Ok
+  · exact GainLo232Ok
+  · exact GainLo233Ok
+  · exact GainLo234Ok
+  · exact GainLo235Ok
+  · exact GainLo236Ok
+  · exact GainLo237Ok
+  · exact GainLo238Ok
+  · exact GainLo239Ok⟩
+
+end Frankl.Clock0905.Data

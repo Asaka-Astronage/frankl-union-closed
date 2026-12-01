@@ -1,0 +1,153 @@
+module
+
+public import Clock0905.TailData.B01Check00
+public import Clock0905.TailData.B01Check01
+public import Clock0905.TailData.B01Check02
+public import Clock0905.TailData.B01Check03
+public import Clock0905.TailData.B01Check04
+public import Clock0905.TailData.B01Check05
+public import Clock0905.TailData.B01Check06
+public import Clock0905.TailData.B01Check07
+public import Clock0905.TailData.B01Check08
+public import Clock0905.TailData.B01Check09
+public import Clock0905.TailData.B01Check10
+public import Clock0905.TailData.B01Check11
+public import Clock0905.TailData.B01Check12
+public import Clock0905.TailData.B01Check13
+public import Clock0905.TailData.B01Check14
+public import Clock0905.TailData.B01Check15
+
+@[expose] public section
+
+namespace Frankl.Clock0905.Data
+open Frankl.Clock0905
+set_option maxRecDepth 16000
+set_option maxHeartbeats 0
+
+theorem batch1OK (b : Fin 123) : batchTest batch1 b batch1Tabs[b] = true := by
+  fin_cases b
+  · exact batch1Stage0
+  · exact batch1Stage1
+  · exact batch1Stage2
+  · exact batch1Stage3
+  · exact batch1Stage4
+  · exact batch1Stage5
+  · exact batch1Stage6
+  · exact batch1Stage7
+  · exact batch1Stage8
+  · exact batch1Stage9
+  · exact batch1Stage10
+  · exact batch1Stage11
+  · exact batch1Stage12
+  · exact batch1Stage13
+  · exact batch1Stage14
+  · exact batch1Stage15
+  · exact batch1Stage16
+  · exact batch1Stage17
+  · exact batch1Stage18
+  · exact batch1Stage19
+  · exact batch1Stage20
+  · exact batch1Stage21
+  · exact batch1Stage22
+  · exact batch1Stage23
+  · exact batch1Stage24
+  · exact batch1Stage25
+  · exact batch1Stage26
+  · exact batch1Stage27
+  · exact batch1Stage28
+  · exact batch1Stage29
+  · exact batch1Stage30
+  · exact batch1Stage31
+  · exact batch1Stage32
+  · exact batch1Stage33
+  · exact batch1Stage34
+  · exact batch1Stage35
+  · exact batch1Stage36
+  · exact batch1Stage37
+  · exact batch1Stage38
+  · exact batch1Stage39
+  · exact batch1Stage40
+  · exact batch1Stage41
+  · exact batch1Stage42
+  · exact batch1Stage43
+  · exact batch1Stage44
+  · exact batch1Stage45
+  · exact batch1Stage46
+  · exact batch1Stage47
+  · exact batch1Stage48
+  · exact batch1Stage49
+  · exact batch1Stage50
+  · exact batch1Stage51
+  · exact batch1Stage52
+  · exact batch1Stage53
+  · exact batch1Stage54
+  · exact batch1Stage55
+  · exact batch1Stage56
+  · exact batch1Stage57
+  · exact batch1Stage58
+  · exact batch1Stage59
+  · exact batch1Stage60
+  · exact batch1Stage61
+  · exact batch1Stage62
+  · exact batch1Stage63
+  · exact batch1Stage64
+  · exact batch1Stage65
+  · exact batch1Stage66
+  · exact batch1Stage67
+  · exact batch1Stage68
+  · exact batch1Stage69
+  · exact batch1Stage70
+  · exact batch1Stage71
+  · exact batch1Stage72
+  · exact batch1Stage73
+  · exact batch1Stage74
+  · exact batch1Stage75
+  · exact batch1Stage76
+  · exact batch1Stage77
+  · exact batch1Stage78
+  · exact batch1Stage79
+  · exact batch1Stage80
+  · exact batch1Stage81
+  · exact batch1Stage82
+  · exact batch1Stage83
+  · exact batch1Stage84
+  · exact batch1Stage85
+  · exact batch1Stage86
+  · exact batch1Stage87
+  · exact batch1Stage88
+  · exact batch1Stage89
+  · exact batch1Stage90
+  · exact batch1Stage91
+  · exact batch1Stage92
+  · exact batch1Stage93
+  · exact batch1Stage94
+  · exact batch1Stage95
+  · exact batch1Stage96
+  · exact batch1Stage97
+  · exact batch1Stage98
+  · exact batch1Stage99
+  · exact batch1Stage100
+  · exact batch1Stage101
+  · exact batch1Stage102
+  · exact batch1Stage103
+  · exact batch1Stage104
+  · exact batch1Stage105
+  · exact batch1Stage106
+  · exact batch1Stage107
+  · exact batch1Stage108
+  · exact batch1Stage109
+  · exact batch1Stage110
+  · exact batch1Stage111
+  · exact batch1Stage112
+  · exact batch1Stage113
+  · exact batch1Stage114
+  · exact batch1Stage115
+  · exact batch1Stage116
+  · exact batch1Stage117
+  · exact batch1Stage118
+  · exact batch1Stage119
+  · exact batch1Stage120
+  · exact batch1Stage121
+  · exact batch1Stage122
+
+end Frankl.Clock0905.Data

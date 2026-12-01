@@ -41,13 +41,13 @@ AI tools contributed to the arguments, certificates, checking, and writing. The 
 
 ## Formalized frequency lower bounds
 
+Every finite union-closed family containing a nonempty member has a point in **strictly more than 38.50905%** of its members. The Lean proof checks the 122-stage entropy argument and exact certificates. A clean Lake build rebuilt the full public proof package. [38.50905% theorem, proof, and reproduction](palomar-frankl384-3850905/README.md)
+
 Every finite union-closed family containing a nonempty member has a point in strictly more than 38.494648% of its members. The proof is checked in Lean. The 96-stage entropy argument uses a 33,810-row exact certificate. [38.494648% proof, certificate and reproduction](palomar-frankl384-38494648/README.md)
 
 Earlier Lean proofs give the strict bound of 38.447358%. The Lean sources prove the result for all finite families, with no bound on the ground size. A separate project formalizes the earlier strict bound of 38.4462%, with a challenge statement and checkable solution. [38.447358% proof and reproduction](palomar-frankl384/REFINED.md) · [38.4462% Lean project](palomar-frankl384/README.md)
 
-## Working frequency-bound draft
-
-A working proof targets the strict general bound of 38.50905%. Its finite certificate passes two rational replay implementations. Lean formalization and expert peer review are pending. [Working proof, certificate, and reproduction](frequency-3850905-draft/README.md)
+The working paper for the 38.50905% bound includes two independent rational replays of the finite certificate. Expert peer review is pending. [Working paper and replay code](frequency-3850905-draft/README.md)
 
 ## Union entropy under a fixed point-frequency cap
 

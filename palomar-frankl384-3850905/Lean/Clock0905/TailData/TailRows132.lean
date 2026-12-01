@@ -1,0 +1,14 @@
+module
+
+public import Clock0905.TailData.TailRules515
+
+@[expose] public section
+
+namespace Frankl.Clock0905.Data
+open Frankl.Clock0905
+set_option maxRecDepth 16000
+set_option maxHeartbeats 0
+
+def tailRows132 : Vector TailEntry 64 := #v[⟨74,87,by decide,85118236,tailRule4121⟩,⟨74,88,by decide,85118236,tailRule4121⟩,⟨74,89,by decide,85118236,tailRule4121⟩,⟨74,90,by decide,85118236,tailRule4121⟩,⟨74,91,by decide,85118236,tailRule4121⟩,⟨74,92,by decide,85118236,tailRule4121⟩,⟨74,93,by decide,85118236,tailRule4121⟩,⟨74,94,by decide,85118236,tailRule4121⟩,⟨74,95,by decide,85118236,tailRule4121⟩,⟨74,96,by decide,85118236,tailRule4121⟩,⟨74,97,by decide,85118236,tailRule4121⟩,⟨74,98,by decide,85118236,tailRule4121⟩,⟨74,99,by decide,85118236,tailRule4121⟩,⟨74,100,by decide,85118236,tailRule4121⟩,⟨74,101,by decide,85118236,tailRule4121⟩,⟨74,102,by decide,85118236,tailRule4121⟩,⟨74,103,by decide,85118236,tailRule4121⟩,⟨74,104,by decide,85118236,tailRule4121⟩,⟨74,105,by decide,85118236,tailRule4121⟩,⟨74,106,by decide,85118236,tailRule4121⟩,⟨74,107,by decide,85118236,tailRule4121⟩,⟨74,108,by decide,85118236,tailRule4121⟩,⟨74,109,by decide,85118236,tailRule4121⟩,⟨74,110,by decide,85118236,tailRule4121⟩,⟨74,111,by decide,85118236,tailRule4121⟩,⟨74,112,by decide,85118236,tailRule4121⟩,⟨74,113,by decide,85118236,tailRule4121⟩,⟨74,114,by decide,85118236,tailRule4121⟩,⟨74,115,by decide,85118236,tailRule4121⟩,⟨74,116,by decide,85118236,tailRule4121⟩,⟨74,117,by decide,85118236,tailRule4121⟩,⟨74,118,by decide,85118236,tailRule4121⟩,⟨74,119,by decide,85118236,tailRule4121⟩,⟨74,120,by decide,85118236,tailRule4121⟩,⟨74,121,by decide,85118236,tailRule4121⟩,⟨75,75,by decide,83034135,tailRule4122⟩,⟨75,76,by decide,83034135,tailRule4123⟩,⟨75,77,by decide,83034134,tailRule4124⟩,⟨75,77,by decide,1,tailRule4125⟩,⟨75,78,by decide,83034135,tailRule4126⟩,⟨75,79,by decide,83034135,tailRule4126⟩,⟨75,80,by decide,83034135,tailRule4126⟩,⟨75,81,by decide,83034135,tailRule4126⟩,⟨75,82,by decide,83034135,tailRule4126⟩,⟨75,83,by decide,83034135,tailRule4126⟩,⟨75,84,by decide,83034135,tailRule4126⟩,⟨75,85,by decide,83034135,tailRule4126⟩,⟨75,86,by decide,83034135,tailRule4126⟩,⟨75,87,by decide,83034135,tailRule4126⟩,⟨75,88,by decide,83034135,tailRule4126⟩,⟨75,89,by decide,83034135,tailRule4126⟩,⟨75,90,by decide,83034135,tailRule4126⟩,⟨75,91,by decide,83034135,tailRule4126⟩,⟨75,92,by decide,83034135,tailRule4126⟩,⟨75,93,by decide,83034135,tailRule4126⟩,⟨75,94,by decide,83034135,tailRule4126⟩,⟨75,95,by decide,83034135,tailRule4126⟩,⟨75,96,by decide,83034135,tailRule4126⟩,⟨75,97,by decide,83034135,tailRule4126⟩,⟨75,98,by decide,83034135,tailRule4126⟩,⟨75,99,by decide,83034135,tailRule4126⟩,⟨75,100,by decide,83034135,tailRule4126⟩,⟨75,101,by decide,83034135,tailRule4126⟩,⟨75,102,by decide,83034135,tailRule4126⟩]
+
+end Frankl.Clock0905.Data

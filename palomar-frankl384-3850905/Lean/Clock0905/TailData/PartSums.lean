@@ -1,0 +1,153 @@
+module
+
+public import Clock0905.TailData.PartSum00
+public import Clock0905.TailData.PartSum01
+public import Clock0905.TailData.PartSum02
+public import Clock0905.TailData.PartSum03
+public import Clock0905.TailData.PartSum04
+public import Clock0905.TailData.PartSum05
+public import Clock0905.TailData.PartSum06
+public import Clock0905.TailData.PartSum07
+public import Clock0905.TailData.PartSum08
+public import Clock0905.TailData.PartSum09
+public import Clock0905.TailData.PartSum10
+public import Clock0905.TailData.PartSum11
+public import Clock0905.TailData.PartSum12
+public import Clock0905.TailData.PartSum13
+public import Clock0905.TailData.PartSum14
+public import Clock0905.TailData.PartSum15
+
+@[expose] public section
+
+namespace Frankl.Clock0905.Data
+open Frankl.Clock0905
+set_option maxRecDepth 16000
+set_option maxHeartbeats 0
+
+theorem partSums (b : Fin 123) : WideVector.below (WideVector.minus (WideVector.ofTable columns[b].nodes) (WideVector.constant 64)) (WideVector.sigma (fun (k : Fin 31) => WideVector.ofTable partTables[k][b])) = true := by
+  fin_cases b
+  · exact partStage0
+  · exact partStage1
+  · exact partStage2
+  · exact partStage3
+  · exact partStage4
+  · exact partStage5
+  · exact partStage6
+  · exact partStage7
+  · exact partStage8
+  · exact partStage9
+  · exact partStage10
+  · exact partStage11
+  · exact partStage12
+  · exact partStage13
+  · exact partStage14
+  · exact partStage15
+  · exact partStage16
+  · exact partStage17
+  · exact partStage18
+  · exact partStage19
+  · exact partStage20
+  · exact partStage21
+  · exact partStage22
+  · exact partStage23
+  · exact partStage24
+  · exact partStage25
+  · exact partStage26
+  · exact partStage27
+  · exact partStage28
+  · exact partStage29
+  · exact partStage30
+  · exact partStage31
+  · exact partStage32
+  · exact partStage33
+  · exact partStage34
+  · exact partStage35
+  · exact partStage36
+  · exact partStage37
+  · exact partStage38
+  · exact partStage39
+  · exact partStage40
+  · exact partStage41
+  · exact partStage42
+  · exact partStage43
+  · exact partStage44
+  · exact partStage45
+  · exact partStage46
+  · exact partStage47
+  · exact partStage48
+  · exact partStage49
+  · exact partStage50
+  · exact partStage51
+  · exact partStage52
+  · exact partStage53
+  · exact partStage54
+  · exact partStage55
+  · exact partStage56
+  · exact partStage57
+  · exact partStage58
+  · exact partStage59
+  · exact partStage60
+  · exact partStage61
+  · exact partStage62
+  · exact partStage63
+  · exact partStage64
+  · exact partStage65
+  · exact partStage66
+  · exact partStage67
+  · exact partStage68
+  · exact partStage69
+  · exact partStage70
+  · exact partStage71
+  · exact partStage72
+  · exact partStage73
+  · exact partStage74
+  · exact partStage75
+  · exact partStage76
+  · exact partStage77
+  · exact partStage78
+  · exact partStage79
+  · exact partStage80
+  · exact partStage81
+  · exact partStage82
+  · exact partStage83
+  · exact partStage84
+  · exact partStage85
+  · exact partStage86
+  · exact partStage87
+  · exact partStage88
+  · exact partStage89
+  · exact partStage90
+  · exact partStage91
+  · exact partStage92
+  · exact partStage93
+  · exact partStage94
+  · exact partStage95
+  · exact partStage96
+  · exact partStage97
+  · exact partStage98
+  · exact partStage99
+  · exact partStage100
+  · exact partStage101
+  · exact partStage102
+  · exact partStage103
+  · exact partStage104
+  · exact partStage105
+  · exact partStage106
+  · exact partStage107
+  · exact partStage108
+  · exact partStage109
+  · exact partStage110
+  · exact partStage111
+  · exact partStage112
+  · exact partStage113
+  · exact partStage114
+  · exact partStage115
+  · exact partStage116
+  · exact partStage117
+  · exact partStage118
+  · exact partStage119
+  · exact partStage120
+  · exact partStage121
+  · exact partStage122
+
+end Frankl.Clock0905.Data

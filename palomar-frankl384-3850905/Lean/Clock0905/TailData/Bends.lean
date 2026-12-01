@@ -1,0 +1,333 @@
+module
+
+public import Clock0905.TailData.Bend00
+public import Clock0905.TailData.Bend01
+public import Clock0905.TailData.Bend02
+public import Clock0905.TailData.Bend03
+public import Clock0905.TailData.Bend04
+public import Clock0905.TailData.Bend05
+public import Clock0905.TailData.Bend06
+public import Clock0905.TailData.Bend07
+public import Clock0905.TailData.Bend08
+public import Clock0905.TailData.Bend09
+public import Clock0905.TailData.Bend10
+public import Clock0905.TailData.Bend11
+public import Clock0905.TailData.Bend12
+public import Clock0905.TailData.Bend13
+public import Clock0905.TailData.Bend14
+public import Clock0905.TailData.Bend15
+public import Clock0905.TailData.Bend16
+public import Clock0905.TailData.Bend17
+public import Clock0905.TailData.Bend18
+public import Clock0905.TailData.Bend19
+public import Clock0905.TailData.Bend20
+public import Clock0905.TailData.Bend21
+public import Clock0905.TailData.Bend22
+public import Clock0905.TailData.Bend23
+public import Clock0905.TailData.Bend24
+public import Clock0905.TailData.Bend25
+public import Clock0905.TailData.Bend26
+public import Clock0905.TailData.Bend27
+public import Clock0905.TailData.Bend28
+public import Clock0905.TailData.Bend29
+public import Clock0905.TailData.Bend30
+public import Clock0905.TailData.Bend31
+public import Clock0905.TailData.Bend32
+public import Clock0905.TailData.Bend33
+public import Clock0905.TailData.Bend34
+public import Clock0905.TailData.Bend35
+public import Clock0905.TailData.Bend36
+public import Clock0905.TailData.Bend37
+public import Clock0905.TailData.Bend38
+public import Clock0905.TailData.Bend39
+public import Clock0905.TailData.Bend40
+public import Clock0905.TailData.Bend41
+public import Clock0905.TailData.Bend42
+public import Clock0905.TailData.Bend43
+public import Clock0905.TailData.Bend44
+public import Clock0905.TailData.Bend45
+public import Clock0905.TailData.Bend46
+public import Clock0905.TailData.Bend47
+public import Clock0905.TailData.Bend48
+public import Clock0905.TailData.Bend49
+public import Clock0905.TailData.Bend50
+public import Clock0905.TailData.Bend51
+public import Clock0905.TailData.Bend52
+public import Clock0905.TailData.Bend53
+public import Clock0905.TailData.Bend54
+public import Clock0905.TailData.Bend55
+public import Clock0905.TailData.Bend56
+public import Clock0905.TailData.Bend57
+public import Clock0905.TailData.Bend58
+public import Clock0905.TailData.Bend59
+public import Clock0905.TailData.Bend60
+public import Clock0905.TailData.Bend61
+public import Clock0905.TailData.Bend62
+public import Clock0905.TailData.Bend63
+public import Clock0905.TailData.Bend64
+public import Clock0905.TailData.Bend65
+public import Clock0905.TailData.Bend66
+public import Clock0905.TailData.Bend67
+public import Clock0905.TailData.Bend68
+public import Clock0905.TailData.Bend69
+public import Clock0905.TailData.Bend70
+public import Clock0905.TailData.Bend71
+public import Clock0905.TailData.Bend72
+public import Clock0905.TailData.Bend73
+public import Clock0905.TailData.Bend74
+public import Clock0905.TailData.Bend75
+public import Clock0905.TailData.Bend76
+
+@[expose] public section
+
+namespace Clock0905Private.TailData.Bends
+end Clock0905Private.TailData.Bends
+open Clock0905Private.TailData.Bends
+
+namespace Frankl.Clock0905.Data
+open Frankl.Clock0905
+set_option maxRecDepth 16000
+set_option maxHeartbeats 0
+
+def _root_.Clock0905Private.TailData.Bends.bend_sl : Vector IntTable 77 := #v[bend0.sl,bend1.sl,bend2.sl,bend3.sl,bend4.sl,bend5.sl,bend6.sl,bend7.sl,bend8.sl,bend9.sl,bend10.sl,bend11.sl,bend12.sl,bend13.sl,bend14.sl,bend15.sl,bend16.sl,bend17.sl,bend18.sl,bend19.sl,bend20.sl,bend21.sl,bend22.sl,bend23.sl,bend24.sl,bend25.sl,bend26.sl,bend27.sl,bend28.sl,bend29.sl,bend30.sl,bend31.sl,bend32.sl,bend33.sl,bend34.sl,bend35.sl,bend36.sl,bend37.sl,bend38.sl,bend39.sl,bend40.sl,bend41.sl,bend42.sl,bend43.sl,bend44.sl,bend45.sl,bend46.sl,bend47.sl,bend48.sl,bend49.sl,bend50.sl,bend51.sl,bend52.sl,bend53.sl,bend54.sl,bend55.sl,bend56.sl,bend57.sl,bend58.sl,bend59.sl,bend60.sl,bend61.sl,bend62.sl,bend63.sl,bend64.sl,bend65.sl,bend66.sl,bend67.sl,bend68.sl,bend69.sl,bend70.sl,bend71.sl,bend72.sl,bend73.sl,bend74.sl,bend75.sl,bend76.sl]
+def _root_.Clock0905Private.TailData.Bends.bend_su : Vector IntTable 77 := #v[bend0.su,bend1.su,bend2.su,bend3.su,bend4.su,bend5.su,bend6.su,bend7.su,bend8.su,bend9.su,bend10.su,bend11.su,bend12.su,bend13.su,bend14.su,bend15.su,bend16.su,bend17.su,bend18.su,bend19.su,bend20.su,bend21.su,bend22.su,bend23.su,bend24.su,bend25.su,bend26.su,bend27.su,bend28.su,bend29.su,bend30.su,bend31.su,bend32.su,bend33.su,bend34.su,bend35.su,bend36.su,bend37.su,bend38.su,bend39.su,bend40.su,bend41.su,bend42.su,bend43.su,bend44.su,bend45.su,bend46.su,bend47.su,bend48.su,bend49.su,bend50.su,bend51.su,bend52.su,bend53.su,bend54.su,bend55.su,bend56.su,bend57.su,bend58.su,bend59.su,bend60.su,bend61.su,bend62.su,bend63.su,bend64.su,bend65.su,bend66.su,bend67.su,bend68.su,bend69.su,bend70.su,bend71.su,bend72.su,bend73.su,bend74.su,bend75.su,bend76.su]
+def _root_.Clock0905Private.TailData.Bends.bend_lo : Vector IntTable 77 := #v[bend0.lo,bend1.lo,bend2.lo,bend3.lo,bend4.lo,bend5.lo,bend6.lo,bend7.lo,bend8.lo,bend9.lo,bend10.lo,bend11.lo,bend12.lo,bend13.lo,bend14.lo,bend15.lo,bend16.lo,bend17.lo,bend18.lo,bend19.lo,bend20.lo,bend21.lo,bend22.lo,bend23.lo,bend24.lo,bend25.lo,bend26.lo,bend27.lo,bend28.lo,bend29.lo,bend30.lo,bend31.lo,bend32.lo,bend33.lo,bend34.lo,bend35.lo,bend36.lo,bend37.lo,bend38.lo,bend39.lo,bend40.lo,bend41.lo,bend42.lo,bend43.lo,bend44.lo,bend45.lo,bend46.lo,bend47.lo,bend48.lo,bend49.lo,bend50.lo,bend51.lo,bend52.lo,bend53.lo,bend54.lo,bend55.lo,bend56.lo,bend57.lo,bend58.lo,bend59.lo,bend60.lo,bend61.lo,bend62.lo,bend63.lo,bend64.lo,bend65.lo,bend66.lo,bend67.lo,bend68.lo,bend69.lo,bend70.lo,bend71.lo,bend72.lo,bend73.lo,bend74.lo,bend75.lo,bend76.lo]
+def _root_.Clock0905Private.TailData.Bends.bend_hi : Vector IntTable 77 := #v[bend0.hi,bend1.hi,bend2.hi,bend3.hi,bend4.hi,bend5.hi,bend6.hi,bend7.hi,bend8.hi,bend9.hi,bend10.hi,bend11.hi,bend12.hi,bend13.hi,bend14.hi,bend15.hi,bend16.hi,bend17.hi,bend18.hi,bend19.hi,bend20.hi,bend21.hi,bend22.hi,bend23.hi,bend24.hi,bend25.hi,bend26.hi,bend27.hi,bend28.hi,bend29.hi,bend30.hi,bend31.hi,bend32.hi,bend33.hi,bend34.hi,bend35.hi,bend36.hi,bend37.hi,bend38.hi,bend39.hi,bend40.hi,bend41.hi,bend42.hi,bend43.hi,bend44.hi,bend45.hi,bend46.hi,bend47.hi,bend48.hi,bend49.hi,bend50.hi,bend51.hi,bend52.hi,bend53.hi,bend54.hi,bend55.hi,bend56.hi,bend57.hi,bend58.hi,bend59.hi,bend60.hi,bend61.hi,bend62.hi,bend63.hi,bend64.hi,bend65.hi,bend66.hi,bend67.hi,bend68.hi,bend69.hi,bend70.hi,bend71.hi,bend72.hi,bend73.hi,bend74.hi,bend75.hi,bend76.hi]
+def bends (i : Fin 77) : BendWitness (scaled insideRows[i].offer.base) := by
+  refine ⟨bend_sl[i],bend_su[i],bend_lo[i],bend_hi[i],?_,?_,?_⟩
+  · fin_cases i
+    · exact bend0.start
+    · exact bend1.start
+    · exact bend2.start
+    · exact bend3.start
+    · exact bend4.start
+    · exact bend5.start
+    · exact bend6.start
+    · exact bend7.start
+    · exact bend8.start
+    · exact bend9.start
+    · exact bend10.start
+    · exact bend11.start
+    · exact bend12.start
+    · exact bend13.start
+    · exact bend14.start
+    · exact bend15.start
+    · exact bend16.start
+    · exact bend17.start
+    · exact bend18.start
+    · exact bend19.start
+    · exact bend20.start
+    · exact bend21.start
+    · exact bend22.start
+    · exact bend23.start
+    · exact bend24.start
+    · exact bend25.start
+    · exact bend26.start
+    · exact bend27.start
+    · exact bend28.start
+    · exact bend29.start
+    · exact bend30.start
+    · exact bend31.start
+    · exact bend32.start
+    · exact bend33.start
+    · exact bend34.start
+    · exact bend35.start
+    · exact bend36.start
+    · exact bend37.start
+    · exact bend38.start
+    · exact bend39.start
+    · exact bend40.start
+    · exact bend41.start
+    · exact bend42.start
+    · exact bend43.start
+    · exact bend44.start
+    · exact bend45.start
+    · exact bend46.start
+    · exact bend47.start
+    · exact bend48.start
+    · exact bend49.start
+    · exact bend50.start
+    · exact bend51.start
+    · exact bend52.start
+    · exact bend53.start
+    · exact bend54.start
+    · exact bend55.start
+    · exact bend56.start
+    · exact bend57.start
+    · exact bend58.start
+    · exact bend59.start
+    · exact bend60.start
+    · exact bend61.start
+    · exact bend62.start
+    · exact bend63.start
+    · exact bend64.start
+    · exact bend65.start
+    · exact bend66.start
+    · exact bend67.start
+    · exact bend68.start
+    · exact bend69.start
+    · exact bend70.start
+    · exact bend71.start
+    · exact bend72.start
+    · exact bend73.start
+    · exact bend74.start
+    · exact bend75.start
+    · exact bend76.start
+  · fin_cases i
+    · exact bend0.slope
+    · exact bend1.slope
+    · exact bend2.slope
+    · exact bend3.slope
+    · exact bend4.slope
+    · exact bend5.slope
+    · exact bend6.slope
+    · exact bend7.slope
+    · exact bend8.slope
+    · exact bend9.slope
+    · exact bend10.slope
+    · exact bend11.slope
+    · exact bend12.slope
+    · exact bend13.slope
+    · exact bend14.slope
+    · exact bend15.slope
+    · exact bend16.slope
+    · exact bend17.slope
+    · exact bend18.slope
+    · exact bend19.slope
+    · exact bend20.slope
+    · exact bend21.slope
+    · exact bend22.slope
+    · exact bend23.slope
+    · exact bend24.slope
+    · exact bend25.slope
+    · exact bend26.slope
+    · exact bend27.slope
+    · exact bend28.slope
+    · exact bend29.slope
+    · exact bend30.slope
+    · exact bend31.slope
+    · exact bend32.slope
+    · exact bend33.slope
+    · exact bend34.slope
+    · exact bend35.slope
+    · exact bend36.slope
+    · exact bend37.slope
+    · exact bend38.slope
+    · exact bend39.slope
+    · exact bend40.slope
+    · exact bend41.slope
+    · exact bend42.slope
+    · exact bend43.slope
+    · exact bend44.slope
+    · exact bend45.slope
+    · exact bend46.slope
+    · exact bend47.slope
+    · exact bend48.slope
+    · exact bend49.slope
+    · exact bend50.slope
+    · exact bend51.slope
+    · exact bend52.slope
+    · exact bend53.slope
+    · exact bend54.slope
+    · exact bend55.slope
+    · exact bend56.slope
+    · exact bend57.slope
+    · exact bend58.slope
+    · exact bend59.slope
+    · exact bend60.slope
+    · exact bend61.slope
+    · exact bend62.slope
+    · exact bend63.slope
+    · exact bend64.slope
+    · exact bend65.slope
+    · exact bend66.slope
+    · exact bend67.slope
+    · exact bend68.slope
+    · exact bend69.slope
+    · exact bend70.slope
+    · exact bend71.slope
+    · exact bend72.slope
+    · exact bend73.slope
+    · exact bend74.slope
+    · exact bend75.slope
+    · exact bend76.slope
+  · fin_cases i
+    · exact bend0.value
+    · exact bend1.value
+    · exact bend2.value
+    · exact bend3.value
+    · exact bend4.value
+    · exact bend5.value
+    · exact bend6.value
+    · exact bend7.value
+    · exact bend8.value
+    · exact bend9.value
+    · exact bend10.value
+    · exact bend11.value
+    · exact bend12.value
+    · exact bend13.value
+    · exact bend14.value
+    · exact bend15.value
+    · exact bend16.value
+    · exact bend17.value
+    · exact bend18.value
+    · exact bend19.value
+    · exact bend20.value
+    · exact bend21.value
+    · exact bend22.value
+    · exact bend23.value
+    · exact bend24.value
+    · exact bend25.value
+    · exact bend26.value
+    · exact bend27.value
+    · exact bend28.value
+    · exact bend29.value
+    · exact bend30.value
+    · exact bend31.value
+    · exact bend32.value
+    · exact bend33.value
+    · exact bend34.value
+    · exact bend35.value
+    · exact bend36.value
+    · exact bend37.value
+    · exact bend38.value
+    · exact bend39.value
+    · exact bend40.value
+    · exact bend41.value
+    · exact bend42.value
+    · exact bend43.value
+    · exact bend44.value
+    · exact bend45.value
+    · exact bend46.value
+    · exact bend47.value
+    · exact bend48.value
+    · exact bend49.value
+    · exact bend50.value
+    · exact bend51.value
+    · exact bend52.value
+    · exact bend53.value
+    · exact bend54.value
+    · exact bend55.value
+    · exact bend56.value
+    · exact bend57.value
+    · exact bend58.value
+    · exact bend59.value
+    · exact bend60.value
+    · exact bend61.value
+    · exact bend62.value
+    · exact bend63.value
+    · exact bend64.value
+    · exact bend65.value
+    · exact bend66.value
+    · exact bend67.value
+    · exact bend68.value
+    · exact bend69.value
+    · exact bend70.value
+    · exact bend71.value
+    · exact bend72.value
+    · exact bend73.value
+    · exact bend74.value
+    · exact bend75.value
+    · exact bend76.value
+
+end Frankl.Clock0905.Data

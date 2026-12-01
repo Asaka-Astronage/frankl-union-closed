@@ -1,0 +1,139 @@
+module
+
+public import Clock0905.TailData.Column000
+public import Clock0905.TailData.Column001
+public import Clock0905.TailData.Column002
+public import Clock0905.TailData.Column003
+public import Clock0905.TailData.Column004
+public import Clock0905.TailData.Column005
+public import Clock0905.TailData.Column006
+public import Clock0905.TailData.Column007
+public import Clock0905.TailData.Column008
+public import Clock0905.TailData.Column009
+public import Clock0905.TailData.Column010
+public import Clock0905.TailData.Column011
+public import Clock0905.TailData.Column012
+public import Clock0905.TailData.Column013
+public import Clock0905.TailData.Column014
+public import Clock0905.TailData.Column015
+public import Clock0905.TailData.Column016
+public import Clock0905.TailData.Column017
+public import Clock0905.TailData.Column018
+public import Clock0905.TailData.Column019
+public import Clock0905.TailData.Column020
+public import Clock0905.TailData.Column021
+public import Clock0905.TailData.Column022
+public import Clock0905.TailData.Column023
+public import Clock0905.TailData.Column024
+public import Clock0905.TailData.Column025
+public import Clock0905.TailData.Column026
+public import Clock0905.TailData.Column027
+public import Clock0905.TailData.Column028
+public import Clock0905.TailData.Column029
+public import Clock0905.TailData.Column030
+public import Clock0905.TailData.Column031
+public import Clock0905.TailData.Column032
+public import Clock0905.TailData.Column033
+public import Clock0905.TailData.Column034
+public import Clock0905.TailData.Column035
+public import Clock0905.TailData.Column036
+public import Clock0905.TailData.Column037
+public import Clock0905.TailData.Column038
+public import Clock0905.TailData.Column039
+public import Clock0905.TailData.Column040
+public import Clock0905.TailData.Column041
+public import Clock0905.TailData.Column042
+public import Clock0905.TailData.Column043
+public import Clock0905.TailData.Column044
+public import Clock0905.TailData.Column045
+public import Clock0905.TailData.Column046
+public import Clock0905.TailData.Column047
+public import Clock0905.TailData.Column048
+public import Clock0905.TailData.Column049
+public import Clock0905.TailData.Column050
+public import Clock0905.TailData.Column051
+public import Clock0905.TailData.Column052
+public import Clock0905.TailData.Column053
+public import Clock0905.TailData.Column054
+public import Clock0905.TailData.Column055
+public import Clock0905.TailData.Column056
+public import Clock0905.TailData.Column057
+public import Clock0905.TailData.Column058
+public import Clock0905.TailData.Column059
+public import Clock0905.TailData.Column060
+public import Clock0905.TailData.Column061
+public import Clock0905.TailData.Column062
+public import Clock0905.TailData.Column063
+public import Clock0905.TailData.Column064
+public import Clock0905.TailData.Column065
+public import Clock0905.TailData.Column066
+public import Clock0905.TailData.Column067
+public import Clock0905.TailData.Column068
+public import Clock0905.TailData.Column069
+public import Clock0905.TailData.Column070
+public import Clock0905.TailData.Column071
+public import Clock0905.TailData.Column072
+public import Clock0905.TailData.Column073
+public import Clock0905.TailData.Column074
+public import Clock0905.TailData.Column075
+public import Clock0905.TailData.Column076
+public import Clock0905.TailData.Column077
+public import Clock0905.TailData.Column078
+public import Clock0905.TailData.Column079
+public import Clock0905.TailData.Column080
+public import Clock0905.TailData.Column081
+public import Clock0905.TailData.Column082
+public import Clock0905.TailData.Column083
+public import Clock0905.TailData.Column084
+public import Clock0905.TailData.Column085
+public import Clock0905.TailData.Column086
+public import Clock0905.TailData.Column087
+public import Clock0905.TailData.Column088
+public import Clock0905.TailData.Column089
+public import Clock0905.TailData.Column090
+public import Clock0905.TailData.Column091
+public import Clock0905.TailData.Column092
+public import Clock0905.TailData.Column093
+public import Clock0905.TailData.Column094
+public import Clock0905.TailData.Column095
+public import Clock0905.TailData.Column096
+public import Clock0905.TailData.Column097
+public import Clock0905.TailData.Column098
+public import Clock0905.TailData.Column099
+public import Clock0905.TailData.Column100
+public import Clock0905.TailData.Column101
+public import Clock0905.TailData.Column102
+public import Clock0905.TailData.Column103
+public import Clock0905.TailData.Column104
+public import Clock0905.TailData.Column105
+public import Clock0905.TailData.Column106
+public import Clock0905.TailData.Column107
+public import Clock0905.TailData.Column108
+public import Clock0905.TailData.Column109
+public import Clock0905.TailData.Column110
+public import Clock0905.TailData.Column111
+public import Clock0905.TailData.Column112
+public import Clock0905.TailData.Column113
+public import Clock0905.TailData.Column114
+public import Clock0905.TailData.Column115
+public import Clock0905.TailData.Column116
+public import Clock0905.TailData.Column117
+public import Clock0905.TailData.Column118
+public import Clock0905.TailData.Column119
+public import Clock0905.TailData.Column120
+public import Clock0905.TailData.Column121
+public import Clock0905.TailData.Column122
+
+@[expose] public section
+
+namespace Frankl.Clock0905.Data
+open Frankl.Clock0905
+set_option maxRecDepth 16000
+set_option maxHeartbeats 0
+
+def columns : Vector Column 123 := #v[column0,column1,column2,column3,column4,column5,column6,column7,column8,column9,column10,column11,column12,column13,column14,column15,column16,column17,column18,column19,column20,column21,column22,column23,column24,column25,column26,column27,column28,column29,column30,column31,column32,column33,column34,column35,column36,column37,column38,column39,column40,column41,column42,column43,column44,column45,column46,column47,column48,column49,column50,column51,column52,column53,column54,column55,column56,column57,column58,column59,column60,column61,column62,column63,column64,column65,column66,column67,column68,column69,column70,column71,column72,column73,column74,column75,column76,column77,column78,column79,column80,column81,column82,column83,column84,column85,column86,column87,column88,column89,column90,column91,column92,column93,column94,column95,column96,column97,column98,column99,column100,column101,column102,column103,column104,column105,column106,column107,column108,column109,column110,column111,column112,column113,column114,column115,column116,column117,column118,column119,column120,column121,column122]
+theorem columnStages : ∀ b : Fin 123, columns[b].stage = b := by decide +kernel
+theorem middle_floor_pos : 0 < columns[Fin.last 122].floor := by decide +kernel
+theorem high_floors_pos : 0 < (List.ofFn (fun b : Fin 122 => columns[b.castSucc].floor)).sum := by decide +kernel
+
+end Frankl.Clock0905.Data

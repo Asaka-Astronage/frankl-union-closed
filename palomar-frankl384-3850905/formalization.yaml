@@ -1,0 +1,84 @@
+version: "v0.4"
+project:
+  name: "A strict 38.50905% frequency bound for finite union-closed families"
+  description: >-
+    Every finite union-closed family with a nonempty member has an element
+    in strictly more than 770181/2000000 of its members. A finite-law
+    entropy proof uses sequential couplings, a scalar estimate for
+    low-entropy coordinates, and a 122-stage certificate with a nonuniform clock,
+    shared prefixes, spectral couplings and ordered charges. The three earlier
+    bounds follow by monotonicity.
+  authors: ["Asaka (GitHub: Asaka-Astronage)"]
+  responsible_maintainers: ["Asaka (GitHub: Asaka-Astronage)"]
+  license: "Apache-2.0"
+classification:
+  arxiv: [math.CO]
+  msc2020: ["05D05", "94A17"]
+sources:
+  - title: "Weighted-clock certificate for the 0.3850905 union-closed frequency bound"
+    type: research-material
+    relationship: formalizes
+    id: "sha256:8a00e5ceb95ac345b3eeb73dddd8208b988e04e8c78731c6ab049b01fc7bdde9"
+    location: "certificate/clock0905.json.gz in this package (digest of the uncompressed JSON)"
+    note: "The 49,374 rows were supplied with the earlier numerical research. The present formalization proves their physical bounds and checks sufficient rational inequalities in Lean."
+  - title: "Materials for independent review of a 0.384462 frequency bound"
+    type: preprint
+    relationship: adapts
+    id: "https://github.com/Asaka-Astronage/frankl-union-closed/tree/32f16b3b70256555c7f96d8e6944f416fe535ee9"
+    location: "Predecessor finite-family entropy argument and lower-bound certificate."
+  - title: "Quantavane union-closed lower bound"
+    type: preprint
+    relationship: background
+    id: "https://github.com/arhancanli/quantavane-union-closed"
+    note: "The November 2026 update reports 0.38325025996679779... Unrefereed."
+  - title: "Beyond Liu's 0.382709 threshold for the union-closed sets conjecture"
+    type: preprint
+    relationship: background
+    id: "https://arxiv.org/abs/2610.02295"
+    note: "Costa and Sadhu report 0.3828852549667978."
+related_formalizations:
+  - id: "https://github.com/nuki019/union-closed-03830"
+    relationship: independent
+    note: "Wei gives 0.3830 in Lean."
+  - id: "https://github.com/yooeonwoo/union-closed-yu-lean"
+    relationship: independent
+    note: "Yoo's Lean formalization of Yu's result was consulted for the family assumptions."
+status:
+  scope: "Finite union-closed families of finite sets with at least one nonempty member, over an arbitrary type with decidable equality."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [Codex]
+      tool_setup: "Developed and kernel-checked a finite-law proof, compiled the 122-stage certificate into checked integer tables, and prepared the statement and solution."
+  notes: "The underlying research used AI. Earlier independent audits concerned the mathematical reduction and certified the numerical inequalities by separate calculations."
+review:
+  status: "human expert review pending"
+  notes: "Literature comparisons use sources reviewed on 2026-11-30. Priority and completeness of that search are unconfirmed."
+fidelity:
+  divergences: >-
+    The public statement multiplies the frequency bound by the family size
+    and uses a strict inequality on rationals. The finite union of the members
+    transfers the proof on numbered coordinates to an arbitrary ambient type.
+    The empty set may belong to the family.
+alignment:
+  namespace: FranklFrequency
+  statements:
+    - source: "Strict all-sizes 38.50905% bound"
+      lean: FranklFrequency.union_closed_3850905
+      module: Solution
+      status: proved
+    - source: "Strict all-sizes 38.494648% bound"
+      lean: FranklFrequency.union_closed_38494648
+      module: Solution
+      status: proved
+    - source: "Strict all-sizes 38.447358% bound"
+      lean: FranklFrequency.union_closed_38447358
+      module: Solution
+      status: proved
+    - source: "Strict all-sizes 38.4462% bound"
+      lean: FranklFrequency.union_closed_384462
+      module: Solution
+      status: proved

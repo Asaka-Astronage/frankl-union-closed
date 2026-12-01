@@ -1,0 +1,153 @@
+module
+
+public import Clock0905.TailData.B14Check00
+public import Clock0905.TailData.B14Check01
+public import Clock0905.TailData.B14Check02
+public import Clock0905.TailData.B14Check03
+public import Clock0905.TailData.B14Check04
+public import Clock0905.TailData.B14Check05
+public import Clock0905.TailData.B14Check06
+public import Clock0905.TailData.B14Check07
+public import Clock0905.TailData.B14Check08
+public import Clock0905.TailData.B14Check09
+public import Clock0905.TailData.B14Check10
+public import Clock0905.TailData.B14Check11
+public import Clock0905.TailData.B14Check12
+public import Clock0905.TailData.B14Check13
+public import Clock0905.TailData.B14Check14
+public import Clock0905.TailData.B14Check15
+
+@[expose] public section
+
+namespace Frankl.Clock0905.Data
+open Frankl.Clock0905
+set_option maxRecDepth 16000
+set_option maxHeartbeats 0
+
+theorem batch14OK (b : Fin 123) : batchTest batch14 b batch14Tabs[b] = true := by
+  fin_cases b
+  · exact batch14Stage0
+  · exact batch14Stage1
+  · exact batch14Stage2
+  · exact batch14Stage3
+  · exact batch14Stage4
+  · exact batch14Stage5
+  · exact batch14Stage6
+  · exact batch14Stage7
+  · exact batch14Stage8
+  · exact batch14Stage9
+  · exact batch14Stage10
+  · exact batch14Stage11
+  · exact batch14Stage12
+  · exact batch14Stage13
+  · exact batch14Stage14
+  · exact batch14Stage15
+  · exact batch14Stage16
+  · exact batch14Stage17
+  · exact batch14Stage18
+  · exact batch14Stage19
+  · exact batch14Stage20
+  · exact batch14Stage21
+  · exact batch14Stage22
+  · exact batch14Stage23
+  · exact batch14Stage24
+  · exact batch14Stage25
+  · exact batch14Stage26
+  · exact batch14Stage27
+  · exact batch14Stage28
+  · exact batch14Stage29
+  · exact batch14Stage30
+  · exact batch14Stage31
+  · exact batch14Stage32
+  · exact batch14Stage33
+  · exact batch14Stage34
+  · exact batch14Stage35
+  · exact batch14Stage36
+  · exact batch14Stage37
+  · exact batch14Stage38
+  · exact batch14Stage39
+  · exact batch14Stage40
+  · exact batch14Stage41
+  · exact batch14Stage42
+  · exact batch14Stage43
+  · exact batch14Stage44
+  · exact batch14Stage45
+  · exact batch14Stage46
+  · exact batch14Stage47
+  · exact batch14Stage48
+  · exact batch14Stage49
+  · exact batch14Stage50
+  · exact batch14Stage51
+  · exact batch14Stage52
+  · exact batch14Stage53
+  · exact batch14Stage54
+  · exact batch14Stage55
+  · exact batch14Stage56
+  · exact batch14Stage57
+  · exact batch14Stage58
+  · exact batch14Stage59
+  · exact batch14Stage60
+  · exact batch14Stage61
+  · exact batch14Stage62
+  · exact batch14Stage63
+  · exact batch14Stage64
+  · exact batch14Stage65
+  · exact batch14Stage66
+  · exact batch14Stage67
+  · exact batch14Stage68
+  · exact batch14Stage69
+  · exact batch14Stage70
+  · exact batch14Stage71
+  · exact batch14Stage72
+  · exact batch14Stage73
+  · exact batch14Stage74
+  · exact batch14Stage75
+  · exact batch14Stage76
+  · exact batch14Stage77
+  · exact batch14Stage78
+  · exact batch14Stage79
+  · exact batch14Stage80
+  · exact batch14Stage81
+  · exact batch14Stage82
+  · exact batch14Stage83
+  · exact batch14Stage84
+  · exact batch14Stage85
+  · exact batch14Stage86
+  · exact batch14Stage87
+  · exact batch14Stage88
+  · exact batch14Stage89
+  · exact batch14Stage90
+  · exact batch14Stage91
+  · exact batch14Stage92
+  · exact batch14Stage93
+  · exact batch14Stage94
+  · exact batch14Stage95
+  · exact batch14Stage96
+  · exact batch14Stage97
+  · exact batch14Stage98
+  · exact batch14Stage99
+  · exact batch14Stage100
+  · exact batch14Stage101
+  · exact batch14Stage102
+  · exact batch14Stage103
+  · exact batch14Stage104
+  · exact batch14Stage105
+  · exact batch14Stage106
+  · exact batch14Stage107
+  · exact batch14Stage108
+  · exact batch14Stage109
+  · exact batch14Stage110
+  · exact batch14Stage111
+  · exact batch14Stage112
+  · exact batch14Stage113
+  · exact batch14Stage114
+  · exact batch14Stage115
+  · exact batch14Stage116
+  · exact batch14Stage117
+  · exact batch14Stage118
+  · exact batch14Stage119
+  · exact batch14Stage120
+  · exact batch14Stage121
+  · exact batch14Stage122
+
+end Frankl.Clock0905.Data

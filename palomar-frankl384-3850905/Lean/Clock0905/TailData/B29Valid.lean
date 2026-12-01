@@ -1,0 +1,153 @@
+module
+
+public import Clock0905.TailData.B29Check00
+public import Clock0905.TailData.B29Check01
+public import Clock0905.TailData.B29Check02
+public import Clock0905.TailData.B29Check03
+public import Clock0905.TailData.B29Check04
+public import Clock0905.TailData.B29Check05
+public import Clock0905.TailData.B29Check06
+public import Clock0905.TailData.B29Check07
+public import Clock0905.TailData.B29Check08
+public import Clock0905.TailData.B29Check09
+public import Clock0905.TailData.B29Check10
+public import Clock0905.TailData.B29Check11
+public import Clock0905.TailData.B29Check12
+public import Clock0905.TailData.B29Check13
+public import Clock0905.TailData.B29Check14
+public import Clock0905.TailData.B29Check15
+
+@[expose] public section
+
+namespace Frankl.Clock0905.Data
+open Frankl.Clock0905
+set_option maxRecDepth 16000
+set_option maxHeartbeats 0
+
+theorem batch29OK (b : Fin 123) : batchTest batch29 b batch29Tabs[b] = true := by
+  fin_cases b
+  · exact batch29Stage0
+  · exact batch29Stage1
+  · exact batch29Stage2
+  · exact batch29Stage3
+  · exact batch29Stage4
+  · exact batch29Stage5
+  · exact batch29Stage6
+  · exact batch29Stage7
+  · exact batch29Stage8
+  · exact batch29Stage9
+  · exact batch29Stage10
+  · exact batch29Stage11
+  · exact batch29Stage12
+  · exact batch29Stage13
+  · exact batch29Stage14
+  · exact batch29Stage15
+  · exact batch29Stage16
+  · exact batch29Stage17
+  · exact batch29Stage18
+  · exact batch29Stage19
+  · exact batch29Stage20
+  · exact batch29Stage21
+  · exact batch29Stage22
+  · exact batch29Stage23
+  · exact batch29Stage24
+  · exact batch29Stage25
+  · exact batch29Stage26
+  · exact batch29Stage27
+  · exact batch29Stage28
+  · exact batch29Stage29
+  · exact batch29Stage30
+  · exact batch29Stage31
+  · exact batch29Stage32
+  · exact batch29Stage33
+  · exact batch29Stage34
+  · exact batch29Stage35
+  · exact batch29Stage36
+  · exact batch29Stage37
+  · exact batch29Stage38
+  · exact batch29Stage39
+  · exact batch29Stage40
+  · exact batch29Stage41
+  · exact batch29Stage42
+  · exact batch29Stage43
+  · exact batch29Stage44
+  · exact batch29Stage45
+  · exact batch29Stage46
+  · exact batch29Stage47
+  · exact batch29Stage48
+  · exact batch29Stage49
+  · exact batch29Stage50
+  · exact batch29Stage51
+  · exact batch29Stage52
+  · exact batch29Stage53
+  · exact batch29Stage54
+  · exact batch29Stage55
+  · exact batch29Stage56
+  · exact batch29Stage57
+  · exact batch29Stage58
+  · exact batch29Stage59
+  · exact batch29Stage60
+  · exact batch29Stage61
+  · exact batch29Stage62
+  · exact batch29Stage63
+  · exact batch29Stage64
+  · exact batch29Stage65
+  · exact batch29Stage66
+  · exact batch29Stage67
+  · exact batch29Stage68
+  · exact batch29Stage69
+  · exact batch29Stage70
+  · exact batch29Stage71
+  · exact batch29Stage72
+  · exact batch29Stage73
+  · exact batch29Stage74
+  · exact batch29Stage75
+  · exact batch29Stage76
+  · exact batch29Stage77
+  · exact batch29Stage78
+  · exact batch29Stage79
+  · exact batch29Stage80
+  · exact batch29Stage81
+  · exact batch29Stage82
+  · exact batch29Stage83
+  · exact batch29Stage84
+  · exact batch29Stage85
+  · exact batch29Stage86
+  · exact batch29Stage87
+  · exact batch29Stage88
+  · exact batch29Stage89
+  · exact batch29Stage90
+  · exact batch29Stage91
+  · exact batch29Stage92
+  · exact batch29Stage93
+  · exact batch29Stage94
+  · exact batch29Stage95
+  · exact batch29Stage96
+  · exact batch29Stage97
+  · exact batch29Stage98
+  · exact batch29Stage99
+  · exact batch29Stage100
+  · exact batch29Stage101
+  · exact batch29Stage102
+  · exact batch29Stage103
+  · exact batch29Stage104
+  · exact batch29Stage105
+  · exact batch29Stage106
+  · exact batch29Stage107
+  · exact batch29Stage108
+  · exact batch29Stage109
+  · exact batch29Stage110
+  · exact batch29Stage111
+  · exact batch29Stage112
+  · exact batch29Stage113
+  · exact batch29Stage114
+  · exact batch29Stage115
+  · exact batch29Stage116
+  · exact batch29Stage117
+  · exact batch29Stage118
+  · exact batch29Stage119
+  · exact batch29Stage120
+  · exact batch29Stage121
+  · exact batch29Stage122
+
+end Frankl.Clock0905.Data

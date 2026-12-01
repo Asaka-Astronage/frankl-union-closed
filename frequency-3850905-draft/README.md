@@ -2,7 +2,7 @@
 
 The draft gives a computer-assisted argument for the following statement. Every finite union-closed family containing a nonempty member has an element in strictly more than $770181/2000000=38.50905\%$ of its members. Frequency is measured over the entire family, including the empty set if present. A one-member family containing a nonempty set satisfies the bound directly.
 
-Two implementations replayed the finite certificate using rational arithmetic with outward-rounded logarithm bounds. The analytic reduction and the new row types were separately reviewed with AI assistance. The 38.50905% proof awaits Lean formalization and expert peer review. The latest Lean-checked bound in this repository is 38.494648%. [Lean proof for 38.494648%](../palomar-frankl384-38494648/README.md)
+Two implementations replayed the finite certificate using rational arithmetic with outward-rounded logarithm bounds. The analytic reduction and the new row types were separately reviewed with AI assistance. A separate Lean package now verifies the strict 38.50905% bound. Expert peer review is pending. [Lean proof for 38.50905%](../palomar-frankl384-3850905/README.md)
 
 ## Proof notes
 

@@ -1,0 +1,22 @@
+name = "frankl384"
+version = "0.4.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
+
+[[lean_lib]]
+name = "Frankl384"
+srcDir = "Lean"
+weakLeanArgs = ["-j1"]
+roots = ["BankModel", "Best", "BitBudget", "Candidate", "CertificateCore", "CertificateRows", "Clipped", "Conditioning", "CurveRounding", "Deficit", "Diagonal", "Family", "FamilyLaw", "FastLog", "FiberNodes", "FiniteEntropy", "GridFeatures", "GridGeometry", "GridKernel", "GridRounding", "History", "Independent", "Interpolation", "KernelStrategy", "Law", "LogAnchors", "LogBounds", "Low", "LowAlgebra", "LowBlend", "LowStrategy", "Mass", "MeshCurve", "MeshError", "MixLaw", "Nodal", "NodeVector", "OutputEntropy", "Packed", "Peel", "Priorities", "Rounding", "Scalar", "ScalarCell", "ScalarCentral", "ScalarChain", "ScalarEnds", "ScalarFull", "Schedule", "Spectral", "Transition", "Walk"]
+globs = ["BankModel", "Best", "BitBudget", "Candidate", "CertificateCore", "CertificateRows", "Clipped", "Conditioning", "CurveRounding", "Deficit", "Diagonal", "Family", "FamilyLaw", "FastLog", "FiberNodes", "FiniteEntropy", "GridFeatures", "GridGeometry", "GridKernel", "GridRounding", "History", "Independent", "Interpolation", "KernelStrategy", "Law", "LogAnchors", "LogBounds", "Low", "LowAlgebra", "LowBlend", "LowStrategy", "Mass", "MeshCurve", "MeshError", "MixLaw", "Nodal", "NodeVector", "OutputEntropy", "Packed", "Peel", "Priorities", "Rounding", "Scalar", "ScalarCell", "ScalarCentral", "ScalarChain", "ScalarEnds", "ScalarFull", "Schedule", "Spectral", "Transition", "Walk", "BankData.+", "CertData.+", "Clock0905.+", "ScalarData.+"]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
