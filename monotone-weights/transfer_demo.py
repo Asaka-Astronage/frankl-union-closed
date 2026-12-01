@@ -1,4 +1,4 @@
-# 定理2の具体例: F={1,2,12,13,123}, w=1+1_U (U={2,12,123}), δ(w)=3/4。F の上方部分族はどれも δ ≥ 4/5。
+# 定理2の具体例: F={1,2,12,13,123}, w=1+1_U (U={2,12,123}), δ(w)=3/4。w の正の上位集合はどちらも δ ≥ 4/5。
 # 直積の層から δ(L) < 4/5 の無重み和閉族を実際に作って全対の和で検査する。
 import itertools
 from fractions import Fraction as Fr
@@ -12,7 +12,7 @@ for r in range(1,len(F)+1):
     for S in itertools.combinations(F,r):
         S=set(S)
         if all((A|B) in S for A in S for B in F): ups.append(S)
-print("min delta over up-sets of F:",min(max(Fr(sum(1 for A in S if A>>x&1),len(S)) for x in X) for S in ups))
+print("min delta over all up-sets of F (including non-level sets):",min(max(Fr(sum(1 for A in S if A>>x&1),len(S)) for x in X) for S in ups))
 for k in range(1,7):
     tup=list(itertools.product(F,repeat=k))
     z={a:eval('*'.join(str(w[A]) for A in a)) for a in tup}

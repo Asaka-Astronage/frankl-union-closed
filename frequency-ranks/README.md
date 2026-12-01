@@ -24,6 +24,10 @@ c++ -O3 -std=c++20 verify_rank.cpp -o verify_rank
 python3 -B rank_examples.py
 ~~~
 
+## Third and fifth ranks
+
+For finite separating union-closed families, the sharp third-frequency lower bound is $4/11$ on at least five support points, and the sharp fifth-frequency lower bound is $5/22$ on at least nine. Lean verifies the fifth-rank theorem and one equality witness. The third-rank argument uses a written proof and integer and entropy certificates that Lean checks. [Statements, proofs, and reproduction](third-fifth/README.md)
+
 ## Asymptotic lower bound at every fixed rank
 
 Let $\alpha$ be the infimum of $f_1(F)$ over finite union-closed families with a nonempty member. For each fixed $k\ge1$,
