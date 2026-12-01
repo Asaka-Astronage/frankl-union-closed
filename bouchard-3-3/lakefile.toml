@@ -1,0 +1,11 @@
+name = "bouchard33"
+version = "0.1.0"
+defaultTargets = ["Bouchard33"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc1"
+
+[[lean_lib]]
+name = "Bouchard33"
