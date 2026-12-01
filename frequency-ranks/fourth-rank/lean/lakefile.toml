@@ -1,0 +1,17 @@
+name = "rank4"
+version = "0.1.0"
+defaultTargets = ["Rank"]
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc1"
+[[lean_lib]]
+name = "EntropyTools"
+srcDir = "Vendor"
+roots = ["Law", "Transition", "Rounding", "Conditioning", "Interpolation", "FiniteEntropy",
+         "OutputEntropy", "Family", "History", "ProductStep", "LogBounds", "ScalarEnvelope",
+         "DiagonalMean"]
+
+[[lean_lib]]
+name = "Rank"
+roots = ["Rank.Main", "Rank.Sharp"]

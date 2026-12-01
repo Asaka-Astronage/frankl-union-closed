@@ -1,0 +1,7 @@
+name = "frankl_monotone_weights"
+version = "0.1.0"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc1"
