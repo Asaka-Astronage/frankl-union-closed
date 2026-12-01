@@ -65,6 +65,10 @@ A working proof shows that the best universal maximum-frequency bound is the sam
 
 Every inclusion-maximal intersecting subfamily contains at least half the members of a nontrivial union-closed family, answering Nagel's Question 3.16. Lean verifies the bound. A separate proof classifies equality for the maximum. [Proof, Ahlswede–Daykin attribution, and Lean source](nagel-3-16/README.md)
 
+## Ranked frequencies
+
+A working proof gives the sharp fourth-frequency bound of $4/13$ for separating families on at least seven points. A second result identifies the asymptotic best lower bound at any fixed rank with the best universal bound at rank one. [Proofs, source attribution, and replay code](frequency-ranks/README.md)
+
 ## Equivalence with the half-frequency classification
 
 Lean verifies that the usual Frankl conjecture is equivalent to the following classification. A nonempty finite union-closed family in which each point appears in at most half the members becomes a full power set after points with identical memberships are identified. [Proof, related work, and reproduction](half-frequency-classification/README.md)
