@@ -7,7 +7,7 @@ For a finite union-closed family on its support, write $f_k$ for its $k$th-large
 | Third | At least five | $4/11$ | One isomorphism type on five points and 11 members |
 | Fifth | At least nine | $5/22$ | 38 isomorphism types on nine points and 22 members |
 
-Lean proves the fifth-frequency inequality for all finite families in the stated scope and checks one equality example. The third-frequency working proof uses an entropy certificate and an integer table, both checked in Lean. The equality classifications use the written reductions and finite checks. [Written proof in Japanese](PROOF.ja.md) · [Fifth-frequency theorem and witness](../fourth-rank/lean/Extension/Main.lean) · [Third-frequency certificates in Lean](../fourth-rank/lean/Extension/ThirdTables.lean)
+Lean proves both inequalities and verifies an equality example at each rank. It also proves the third-rank equality classification. The fifth-rank classification uses the written reduction and an exact orbit count. [Written proof in Japanese](PROOF.ja.md) · [Fifth-frequency theorem and witness](../fourth-rank/lean/Extension/Main.lean) · [Third-frequency theorem and equality classification](../fourth-rank/lean/ThirdRank/Main.lean) · [English paper](../paper/paper.md)
 
 The results address two instances of Nagel's question about the effect of separation. Without the separation and support-size hypotheses, Das and Wu's sharp bounds at ranks three and five are respectively $1/5$ and $1/17$. Priority for the bounds here remains unconfirmed. [Nagel, Question 2.3](https://arxiv.org/pdf/2208.03803v2#page=4) · [Das and Wu, Theorems 1.4 and 1.5](https://arxiv.org/html/2412.03862v3#S1.SS2)
 

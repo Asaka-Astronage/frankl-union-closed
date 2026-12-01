@@ -67,11 +67,15 @@ Every inclusion-maximal intersecting subfamily contains at least half the member
 
 ## Ranked frequencies
 
-Lean verifies the sharp fourth-frequency bound of $4/13$ for separating families on at least seven points and an equality witness on seven points. A second result identifies the asymptotic best lower bound at any fixed rank with the best universal bound at rank one. [Proofs, source attribution, and replay code](frequency-ranks/README.md)
+Lean verifies the sharp bounds $4/11$, $4/13$ and $5/22$ at ranks three, four and five for separating families on at least five, seven and nine points, respectively. A separate result identifies the asymptotic best lower bound at any fixed rank with the best universal bound at rank one. [Proofs, source attribution, and replay code](frequency-ranks/README.md)
 
 ## Monotone-weighted frequencies
 
 Lean verifies that the best universal maximum-frequency bound is the same for families with inclusion-monotone member weights and for ordinary union-closed families. The equality holds even when the infimum is approached only in a limit. [Written proof, Lean source, and prior work](monotone-weights/README.md)
+
+## Weighted families under the minimum condition
+
+For nonnegative member weights satisfying the minimum condition for union, the least ground-set size admitting a maximum weighted frequency below one half is seven or eight. The written note also gives the asymptotic order of the smallest maximum frequency in terms of the ratio of the positive weights. [Working paper, integer certificates, and checkers](weighted-min-condition/README.md)
 
 ## Equivalence with the half-frequency classification
 

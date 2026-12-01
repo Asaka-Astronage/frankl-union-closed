@@ -2,6 +2,8 @@
 
 These working proofs concern Nagel's question on ranked frequencies in separating families and the asymptotic lower bound proposed by Das and Wu. Let $f_k(F)$ be the fraction of members containing the $k$th-most frequent point, in decreasing frequency order. A family is separating if distinct points occur in distinct subfamilies. [Nagel, Question 2.3](https://arxiv.org/pdf/2208.03803v2#page=4) · [Das–Wu, Conjecture 4.2](https://arxiv.org/pdf/2412.03862v3#page=10)
 
+The English paper gives the proofs, equality classifications and finite checks at ranks three, four and five. [English paper](paper/paper.md) · [LaTeX source](paper/paper.tex)
+
 ## Fourth rank on at least seven points
 
 Every finite separating union-closed family with at least seven ground-set points has $f_4(F)\ge 4/13$. Equality is attained on seven points and 13 members, with ten isomorphism types. The inequality is strict on eight or more points. One equality example consists of all eight subsets of three points $H$, together with $H$ joined to each subset of size at least three of a disjoint four-point set. The three points of $H$ occur nine times each and the four other points occur four times each.
@@ -26,7 +28,7 @@ python3 -B rank_examples.py
 
 ## Third and fifth ranks
 
-For finite separating union-closed families, the sharp third-frequency lower bound is $4/11$ on at least five support points, and the sharp fifth-frequency lower bound is $5/22$ on at least nine. Lean verifies the fifth-rank theorem and one equality witness. The third-rank argument uses a written proof and integer and entropy certificates that Lean checks. [Statements, proofs, and reproduction](third-fifth/README.md)
+For finite separating union-closed families, the sharp third-frequency lower bound is $4/11$ on at least five support points, and the sharp fifth-frequency lower bound is $5/22$ on at least nine. Lean verifies both theorems and an equality witness at each rank. It also proves the third-rank equality classification. [Statements, proofs, and reproduction](third-fifth/README.md)
 
 ## Asymptotic lower bound at every fixed rank
 
