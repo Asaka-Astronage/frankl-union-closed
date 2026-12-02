@@ -28,7 +28,24 @@ python3 scripts/build_snapshot.py . .work/clean --offline-packages "$FRANKL_PACK
 
 The mathematical solution uses the usual Lean axioms `propext`, `Classical.choice` and `Quot.sound`. The kernel checks the integer and rational certificate inequalities with exact arithmetic.
 
-A clean local Lake build compiled all 3,177 project modules. The sources and configuration used for that build have SHA-256 fingerprint `45bb92f61782c0dfb0f49a777eb457619d906839c6178d365c436f3f15167278`, computed by the snapshot script. The four comparison statements matched and the exported solution's axiom check passed. The separate Comparator kernel replay and human expert review are pending. [Source snapshot script](scripts/build_snapshot.py) · [Comparison configuration](comparator.json) · [Formalization metadata](formalization.yaml)
+A clean local Lake build compiled all 3,177 project modules. The sources and configuration used for that build have SHA-256 fingerprint `45bb92f61782c0dfb0f49a777eb457619d906839c6178d365c436f3f15167278`, computed by the snapshot script. The four comparison statements matched and the exported solution's axiom check passed. Human expert review is pending. [Source snapshot script](scripts/build_snapshot.py) · [Comparison configuration](comparator.json) · [Formalization metadata](formalization.yaml)
+
+## Independent kernel replay
+
+The independent con-ron kernel in verified mode accepted all 216,087 declarations of the same solution export used for the official statement and axiom comparison. Stock LeanChecker also replayed all 3,176 solution modules against their imported environments. The four official statement and axiom comparisons passed. Each changed-statement control was rejected when it changed the numerator, replaced the strict inequality, or removed the nonempty-member hypothesis.
+
+The local official Comparator run was interrupted during its separate serial default-kernel replay. Its final end-to-end verdict remains unavailable. [Comparator configuration](comparator.json) · [Challenge and solution export digests](EXPORTS.sha256)
+
+With the pinned toolchain, Python 3.11 or later and the package built, use an empty scratch directory for each replay. The solution export is approximately 720 MB.
+
+~~~sh
+mkdir -p .work .lake/tmp
+python3 scripts/named_exports.py . .work/named
+lake env con-ron --verified --jobs=2 --progress=120s .work/named/Solution.ndjson
+python3 scripts/replay_modules.py . .work/module-replay .work/module-replay.log --jobs 2
+~~~
+
+The export script recreates both comparator inputs and checks their recorded digests and axiom inventories. [Named export script](scripts/named_exports.py) · [Module replay script](scripts/replay_modules.py)
 
 ## Proof and provenance
 
