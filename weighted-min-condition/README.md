@@ -2,13 +2,15 @@
 
 Let $w$ be a nonnegative weight on subsets of an $n$-point ground set, with positive total weight and $w(\varnothing)=0$. Assume $w(A\cup B)\ge\min(w(A),w(B))$ for every pair of subsets. Let $\delta(w)$ be the maximum, over ground-set points, of the fraction of total weight carried by sets containing that point. This is the minimum-condition variant considered by Eriksson and Wang. [Eriksson, §7](https://airr.science/papers/ARR-2026-21G0J109ZB9CASZE/versions/v1/) · [Wang](https://arxiv.org/abs/2609.25101)
 
-The minimum ground-set size at which $\delta(w)<1/2$ is possible is **seven or eight**. The six-point certificate gives $\delta(w)\ge1/2$, and an eight-point integer example has maximum frequency $84/169$. On four and five points the exact infima are $8/15$ and $16/31$. The seven-point case remains open. These results address Eriksson's Problem 3. [English working paper](note.md) · [LaTeX source](note.tex) · [Eight-point witness](witness8.py)
+The minimum ground-set size at which $\delta(w)<1/2$ is possible is **eight**. The seven-point certificate proves $\delta(w)\ge1/2$ for all admissible weights, and an eight-point integer example has maximum frequency $84/169$. Adding unused points carries the seven-point lower bound to every smaller ground set. On four and five points the exact infima are $8/15$ and $16/31$. These results answer Eriksson's Problem 3. [English working paper](note.md) · [LaTeX source](note.tex) · [Seven-point certificate and checkers](certificates/n7/README.md) · [Eight-point witness](witness8.py)
 
 With $\Phi(R)$ defined as the infimum of $\delta(w)$ subject to the ratio of the largest to the smallest positive weight being at most $R$, the working paper proves $\Phi(R)=\Theta(1/\log\log R)$ as $R\to\infty$. This addresses Problem 2 with the stated convention for $R$. The lower bound uses Chase and Lovett's entropy inequality. A block construction supplies the matching upper bound. [Proof and comparison with prior constructions](note.md) · [Chase and Lovett, Claim 4.1](https://arxiv.org/pdf/2211.11689#page=3)
 
 ## Reproduce the exact checks
 
-From this directory, run the finite-ground-set checks with Python 3.10 or later, NumPy 2 or later, and a C++17 compiler.
+The seven-point check audits all 34,140 root cases and replays 161,949 leaves in 289,758 nodes. The separate minimum-cut implementation also checked all leaves, and an independent orbit enumeration confirmed the root cover. [Seven-point replay and regeneration](certificates/n7/README.md)
+
+From this directory, run the checks for four, five, six and eight points with Python 3.10 or later, NumPy 2 or later, and a C++17 compiler.
 
 ~~~sh
 cd certificates

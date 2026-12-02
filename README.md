@@ -75,7 +75,7 @@ Lean verifies that the best universal maximum-frequency bound is the same for fa
 
 ## Weighted families under the minimum condition
 
-For nonnegative member weights satisfying the minimum condition for union, the least ground-set size admitting a maximum weighted frequency below one half is seven or eight. The written note also gives the asymptotic order of the smallest maximum frequency in terms of the ratio of the positive weights. [Working paper, integer certificates, and checkers](weighted-min-condition/README.md)
+For nonnegative member weights satisfying the minimum condition for union, the least ground-set size admitting a maximum weighted frequency below one half is eight. The written note also gives the asymptotic order of the smallest maximum frequency in terms of the ratio of the positive weights. [Working paper, integer certificates, and checkers](weighted-min-condition/README.md)
 
 ## Equivalence with the half-frequency classification
 
