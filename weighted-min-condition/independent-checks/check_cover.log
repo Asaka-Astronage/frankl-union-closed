@@ -1,0 +1,4 @@
+cover_sha256=a26a9723af4586db9c44363d183b76877635b47ac7a9ba2a1f8a7cfc24452878 lower_halves=2480 upper_halves=4960
+nonempty_layers=1385551 negative_layers=11220 pivot_orbits=173
+depth=19 empty_leaves=0 integer_tests_after_grouping=11556514 leaf_incidences=17257776 leaves=16338 nodes=32503 pivot_incidences=4094562
+distinct_duals=3310 all_integer_inequalities_passed

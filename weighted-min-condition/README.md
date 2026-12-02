@@ -33,3 +33,5 @@ done
 ~~~
 
 The note also includes the result for inclusion-monotone weights, whose proof is formalized in Lean. [Monotone-weight theorem and Lean project](../monotone-weights/README.md)
+
+Independent programs recompute $\Theta(5)=16/31$ from the definition and replay the five-point cover. [Independent checks](independent-checks/README.md)

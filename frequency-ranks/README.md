@@ -39,3 +39,5 @@ $$
 Thus the assertion that every sequence with $|F|\to\infty$ has $\liminf f_k(F)\ge1/2$ is equivalent to Frankl's conjecture, even for a single fixed rank. This addresses the universal lower-bound reading of Conjecture 4.2. Combining the transfer with the Lean-checked maximum-frequency bound gives $\liminf f_k(F)\ge0.38494648$. The transfer itself is a working paper proof. [Proof in Japanese](asymptotic/PROOF.ja.md) · [Finite checks](asymptotic/verify_rank.py) · [Lean-checked maximum-frequency bound](../palomar-frankl384-38494648/README.md)
 
 To check the finite constructions, run `python3 -B asymptotic/verify_rank.py` from this directory.
+
+An independent enumeration recounts the equality classes (10 for $f_4$, 38 for $f_5$, and 10 for $f_5$ on support 8). [Independent checks](independent-checks/README.md)

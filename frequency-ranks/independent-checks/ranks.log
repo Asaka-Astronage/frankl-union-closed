@@ -1,0 +1,67 @@
+h=3 b=4 bound_M=62 checked_d=4..4 nonempty_D=2479 full_separating_D=2039
+d=4 M=13 labeled=137
+verified_labeled=137 classes=10
+representative=32910 orbit=12 low_rows=1,2,3,7,15
+representative=32940 orbit=24 low_rows=2,3,5,7,15
+representative=33000 orbit=4 low_rows=3,5,6,7,15
+representative=34980 orbit=24 low_rows=2,5,7,11,15
+representative=34992 orbit=24 low_rows=4,5,7,11,15
+representative=35040 orbit=12 low_rows=5,6,7,11,15
+representative=35520 orbit=12 low_rows=6,7,9,11,15
+representative=43140 orbit=12 low_rows=2,7,11,13,15
+representative=43200 orbit=12 low_rows=6,7,11,13,15
+representative=59520 orbit=1 low_rows=7,11,13,14,15
+h=4 b=5 bound_M=129 checked_d=1..29 nonempty_D=1385551 full_separating_D=1352390
+d=5 M=22 labeled=2696
+verified_labeled=2696 classes=38
+representative=2147516558 orbit=60 low_rows=1,2,3,7,15,31
+representative=2147516588 orbit=120 low_rows=2,3,5,7,15,31
+representative=2147516648 orbit=20 low_rows=3,5,6,7,15,31
+representative=2147518628 orbit=120 low_rows=2,5,7,11,15,31
+representative=2147518640 orbit=120 low_rows=4,5,7,11,15,31
+representative=2147518688 orbit=60 low_rows=5,6,7,11,15,31
+representative=2147519168 orbit=60 low_rows=6,7,9,11,15,31
+representative=2147526788 orbit=60 low_rows=2,7,11,13,15,31
+representative=2147526848 orbit=60 low_rows=6,7,11,13,15,31
+representative=2147543168 orbit=5 low_rows=7,11,13,14,15,31
+representative=2155905038 orbit=30 low_rows=1,2,3,15,23,31
+representative=2155907120 orbit=120 low_rows=4,5,11,15,23,31
+representative=2155907588 orbit=120 low_rows=2,9,11,15,23,31
+representative=2155907648 orbit=120 low_rows=6,9,11,15,23,31
+representative=2155907840 orbit=120 low_rows=8,9,11,15,23,31
+representative=2155908608 orbit=60 low_rows=9,10,11,15,23,31
+representative=2155915268 orbit=120 low_rows=2,11,13,15,23,31
+representative=2155915328 orbit=60 low_rows=6,11,13,15,23,31
+representative=2155915520 orbit=60 low_rows=8,11,13,15,23,31
+representative=2155916288 orbit=120 low_rows=10,11,13,15,23,31
+representative=2155931648 orbit=20 low_rows=11,13,14,15,23,31
+representative=2156437508 orbit=120 low_rows=2,13,15,19,23,31
+representative=2156437568 orbit=60 low_rows=6,13,15,19,23,31
+representative=2156441600 orbit=120 low_rows=12,13,15,19,23,31
+representative=2156453888 orbit=60 low_rows=13,14,15,19,23,31
+representative=2290122800 orbit=60 low_rows=4,5,15,23,27,31
+representative=2290123328 orbit=60 low_rows=6,9,15,23,27,31
+representative=2290130948 orbit=60 low_rows=2,13,15,23,27,31
+representative=2290130960 orbit=120 low_rows=4,13,15,23,27,31
+representative=2290131008 orbit=120 low_rows=6,13,15,23,27,31
+representative=2290135040 orbit=60 low_rows=12,13,15,23,27,31
+representative=2290147328 orbit=30 low_rows=13,14,15,23,27,31
+representative=2290270208 orbit=60 low_rows=14,15,17,23,27,31
+representative=2292236288 orbit=60 low_rows=14,15,21,23,27,31
+representative=2826993668 orbit=20 low_rows=2,15,23,27,29,31
+representative=2826993728 orbit=30 low_rows=6,15,23,27,29,31
+representative=2827010048 orbit=20 low_rows=14,15,23,27,29,31
+representative=3900735488 orbit=1 low_rows=15,23,27,29,30,31
+h=4 b=4 bound_M=77 checked_d=1..14 nonempty_D=2479 full_separating_D=2039
+d=4 M=21 labeled=137
+verified_labeled=137 classes=10
+representative=32910 orbit=12 low_rows=1,2,3,7,15
+representative=32940 orbit=24 low_rows=2,3,5,7,15
+representative=33000 orbit=4 low_rows=3,5,6,7,15
+representative=34980 orbit=24 low_rows=2,5,7,11,15
+representative=34992 orbit=24 low_rows=4,5,7,11,15
+representative=35040 orbit=12 low_rows=5,6,7,11,15
+representative=35520 orbit=12 low_rows=6,7,9,11,15
+representative=43140 orbit=12 low_rows=2,7,11,13,15
+representative=43200 orbit=12 low_rows=6,7,11,13,15
+representative=59520 orbit=1 low_rows=7,11,13,14,15

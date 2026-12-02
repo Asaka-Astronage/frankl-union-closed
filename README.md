@@ -77,6 +77,10 @@ Lean verifies that the best universal maximum-frequency bound is the same for fa
 
 For nonnegative member weights satisfying the minimum condition for union, the least ground-set size admitting a maximum weighted frequency below one half is eight. The written note also gives the asymptotic order of the smallest maximum frequency in terms of the ratio of the positive weights. [Working paper, integer certificates, and checkers](weighted-min-condition/README.md)
 
+## Census of small union-closed families
+
+An exhaustive census on 4 to 6 points, and on 7 and 8 points within the band relevant to the fourth-frequency bound, reproduces the known family counts and tabulates the minimum ranked frequencies of separating families. All ten 4/13 equality classes on 7 points are a three-point power set extended by a five-member family on the other four points. [Tables, data and code](small-families-census/README.md)
+
 ## Equivalence with the half-frequency classification
 
 Lean verifies that the usual Frankl conjecture is equivalent to the following classification. A nonempty finite union-closed family in which each point appears in at most half the members becomes a full power set after points with identical memberships are identified. [Proof, related work, and reproduction](half-frequency-classification/README.md)
