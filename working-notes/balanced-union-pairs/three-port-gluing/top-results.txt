@@ -1,0 +1,5 @@
+3 {'full and all cosingletons': 16, 'top slice product': 12, 'strict': 6}
+4 {'full and all cosingletons': 1090, 'top slice product': 738, 'strict': 564, 'top only': 6}
+5 {'full and all cosingletons': 1405050, 'top slice product': 824020, 'strict': 781870, 'top only': 97370}
+6 {'full and all cosingletons': 1, 'top slice product': 780, 'strict': 765}
+width 5: exponent 0.6816019197129546 necessary exceptional points / log2(a) 0.04382397588486131

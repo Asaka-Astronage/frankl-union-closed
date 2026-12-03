@@ -1,0 +1,6 @@
+unary private 0 {'fair': 1, 'below half, privates <= terminal': 1}
+unary private 1 {'fair': 2, 'below half, privates <= terminal': 2}
+unary private 2 {'fair': 6, 'below half, privates <= terminal': 8}
+unary private 3 {'fair': 25, 'below half, privates <= terminal': 90}
+six physical points, triangle 34 {'assignments of local tables': 39304, 'equal terminal frequencies': 8344, 'fair terminals': 2439, 'all fair': 197, 'common terminal frequency below half': 1000}
+ternary [(0, 1), (1, 2), (2, 2), (3, 1), (4, 2), (5, 1), (6, 1), (7, 2)] mass 12 signed triple sum 4 degrees [6, 6, 6, 10, 10, 10, 1]

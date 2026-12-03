@@ -136,3 +136,5 @@ A separate conditional transfer shows that an infinite sequence of fixed-width f
 [Five reviewed results on balanced union pairs](working-notes/balanced-union-pairs/README.md#further-reviewed-results) · [343-member counterexample to upward injection](finite-obstructions/two-point-injection/README.md) · [Minimax, entropy and compression identities](working-notes/compression-tests/README.md)
 
 [Atom representatives, conditional information and the fibre-complexity bound](working-notes/balanced-union-pairs/README.md#atom-representatives-and-fibre-complexity)
+
+[Opposite chains, gluing at two or three shared coordinates, and the cost of lifting](working-notes/balanced-union-pairs/README.md#opposite-chains-gluing-and-lifting) · [Entropy equality and finite controls](working-notes/entropy-controls/README.md)

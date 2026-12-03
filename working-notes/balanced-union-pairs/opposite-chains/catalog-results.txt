@@ -1,0 +1,9 @@
+projected grids 3 3 {'root pairs with untouched block': 26973}
+projected grids 4 2 {'root pairs with untouched block': 3840, 'one interior missing point on every free chain': 225}
+projected grids 8 1 {'root pairs with untouched block': 64, 'one interior missing point on every free chain': 5}
+physical 2 {'families': 8, 'arm pairs': 1, 'negative fair tag pair': 0}
+physical 3 {'families': 90, 'arm pairs': 18, 'negative fair tag pair': 0}
+physical 4 {'families': 4542, 'arm pairs': 738, 'negative fair tag pair': 48}
+physical 5 {'families': 2747402, 'arm pairs': 211830, 'negative fair tag pair': 20700, 'full three-stage orders': 60, 'with illegal swaps': 60, 'without perfect legal matching': 60, 'with CDF mismatch': 60}
+physical 6 {'families': 203, 'arm pairs': 2265, 'negative fair tag pair': 0}
+reduced <=7 points, 2..8 rows per arm {'arm pairs': 3660, 'full three-stage orders': 34096, 'with illegal swaps': 33789, 'without perfect legal matching': 23172, 'with CDF mismatch': 0}

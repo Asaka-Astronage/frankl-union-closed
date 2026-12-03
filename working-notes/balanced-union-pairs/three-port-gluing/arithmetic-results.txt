@@ -1,0 +1,11 @@
+physical census 3 {'families': 90, 'fair triples': 5, 'skew triples': 0, 'all fair, skew triples': 0}
+physical census 4 {'families': 4542, 'fair triples': 152, 'skew triples': 16, 'all fair, skew triples': 0}
+physical census 5 {'families': 2747402, 'fair triples': 21120, 'skew triples': 5340, 'all fair, skew triples': 0}
+physical census 6 {'families': 203, 'fair triples': 4060, 'skew triples': 0, 'all fair, skew triples': 0}
+arithmetic cap (2,) 1048576 numbers including zero 22 {'with union-closed support': 580} minimum h/a 2/3 example [2, 1, 1, 1, 0, 2, 2, 1]
+arithmetic cap (2, 3) 4096 numbers including zero 57 {'with union-closed support': 211278} minimum h/a 14/499 example [1, 512, 512, 1, 27, 486, 486, 27]
+growing private example 2 h,a 3 5 max degree/rows 15 16 largest arm reduced ratio 3/2
+growing private example 16 h,a 3 33 max degree/rows 71 72 largest arm reduced ratio 17/16
+growing private example 128 h,a 3 257 max degree/rows 519 520 largest arm reduced ratio 129/128
+growing private example 1024 h,a 3 2049 max degree/rows 4103 4104 largest arm reduced ratio 1025/1024
+bounded-width smooth profile 2052 rows, private bits 52 tag degrees [1026, 1026, 1026] private degree range 1796 2043

@@ -1,0 +1,3 @@
+binary pairs 1 {'pairs': 1, 'stabilizer larger than mixed image': 0, 'equal sizes': 1, 'fair columns': 3, 'split columns': 0, 'tested 00 masks and columns': 6}
+binary pairs 2 {'pairs': 8, 'stabilizer larger than mixed image': 0, 'equal sizes': 6, 'fair columns': 29, 'split columns': 2, 'tested 00 masks and columns': 70}
+binary pairs 3 {'pairs': 71, 'stabilizer larger than mixed image': 0, 'equal sizes': 29, 'fair columns': 344, 'split columns': 54, 'tested 00 masks and columns': 946}

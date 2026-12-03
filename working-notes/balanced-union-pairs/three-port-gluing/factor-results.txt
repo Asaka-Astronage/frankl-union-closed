@@ -1,0 +1,3 @@
+full-support local tables on five active points 720205
+extreme profile: locally fair nonunit tables 0 distinct signatures 0 c111=3 tables 0
+critical positive profiles 1768 excluded by one missing prime 1649 realizable 0

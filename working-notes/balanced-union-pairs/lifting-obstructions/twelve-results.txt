@@ -1,0 +1,11 @@
+direct fixed tags n 3 families 90 fair 5 skew 0 positive skew 0 min 0
+direct fixed tags n 4 families 4542 fair 38 skew 4 positive skew 0 min 0
+direct fixed tags n 5 families 2747402 fair 2112 skew 534 positive skew 148 min 14
+points 3 doubled parity 0 fixed-tag labelled tables 0 witness
+points 3 doubled parity 1 fixed-tag labelled tables 0 witness
+points 4 doubled parity 0 fixed-tag labelled tables 0 witness
+points 4 doubled parity 1 fixed-tag labelled tables 0 witness
+points 5 doubled parity 0 fixed-tag labelled tables 0 witness
+points 5 doubled parity 1 fixed-tag labelled tables 0 witness
+points 6 doubled parity 0 fixed-tag labelled tables 546 witness 0 8 12 26 30 41 45 51 59 61 62 63
+points 6 doubled parity 1 fixed-tag labelled tables 144 witness 0 28 31 42 49 57 58 59 60 61 62 63

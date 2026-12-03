@@ -1,0 +1,7 @@
+N,k,s,q,data_q (2, 1, 1, 3, 2) data+guard+tags physical 7 old cells [2, 8, 8, 8] new cells [0, 18, 18, 32] required faces per arm 6 ordered joins 4760 mask counts {'zero guard': 4, 'nonzero guard': 6}
+N,k,s,q,data_q (2, 0, 1, 3, 3) data+guard+tags physical 8 old cells [1, 4, 4, 4] new cells [0, 16, 16, 64] required faces per arm 7 ordered joins 9312 mask counts {'zero guard': 2, 'nonzero guard': 3}
+N,k,s,q,data_q (4, 1, 1, 3, 2) data+guard+tags physical 9 old cells [2, 32, 32, 32] new cells [0, 38, 38, 88] required faces per arm 8 ordered joins 32144 mask counts {'zero guard': 4, 'nonzero guard': 10}
+N,k,s,q,data_q (4, 0, 1, 3, 3) data+guard+tags physical 12 old cells [1, 16, 16, 16] new cells [0, 45, 45, 268] required faces per arm 11 ordered joins 133892 mask counts {'zero guard': 2, 'nonzero guard': 5}
+N,k,s,q,data_q (4, 0, 2, 3, 2) data+guard+tags physical 10 old cells [1, 16, 16, 16] new cells [0, 91, 91, 176] required faces per arm 35 ordered joins 133892 mask counts {'zero guard': 2, 'nonzero guard': 33}
+all deficit profiles up to five points, values 0..4 3905 max repair rows 156
+frame words/marked windows checked 440

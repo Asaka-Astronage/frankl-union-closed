@@ -1,0 +1,2 @@
+cyclic uniformization 20 3 1 distinct levels 218 support rows 9094947026702014789989073027 all paired marginals equal one common denominator bits 487
+cyclic uniformization 64 4 2 distinct levels 2119 support rows 293873587705571876992184134305561419454666389193021904135375203111797946465478977235829584 all paired marginals equal one common denominator bits 1596

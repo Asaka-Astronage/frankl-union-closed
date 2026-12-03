@@ -1,0 +1,4 @@
+1 {'tested': 6, 'centred': 1} negative witness None
+2 {'tested': 72, 'centred': 4} negative witness None
+3 {'tested': 2430, 'centred': 20} negative witness None
+4 {'tested': 367902, 'centred': 177, 'negative pairs': 6} negative witness ((-1, -1, 0, 0), (0, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15), 4, 20)

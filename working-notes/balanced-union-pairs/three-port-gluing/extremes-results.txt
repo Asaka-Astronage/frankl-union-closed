@@ -1,0 +1,10 @@
+private bits 1 {'survive deletion and size': 1} noncubes 0 distinct remaining bottoms 0 unresolved after uniform charge 0
+private bits 2 {'survive deletion and size': 1} noncubes 0 distinct remaining bottoms 0 unresolved after uniform charge 0
+private bits 3 {'survive deletion and size': 1} noncubes 0 distinct remaining bottoms 0 unresolved after uniform charge 0
+private bits 4 {'survive deletion and size': 18} noncubes 17 distinct remaining bottoms 6 unresolved after uniform charge 0
+bottom [0, 7, 11, 13, 15] least signed total 0
+bottom [0, 7, 11, 14, 15] least signed total 0
+bottom [0, 7, 13, 14, 15] least signed total 0
+bottom [0, 11, 13, 14, 15] least signed total 0
+bottom [7, 11, 13, 14, 15] least signed total 0
+bottom [0, 7, 11, 13, 14, 15] least signed total 0

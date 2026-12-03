@@ -1,0 +1,11 @@
+all ordered perfect matchings 2 {'pairs': 1, 'one connected component': 1}
+all ordered perfect matchings 4 {'pairs': 9, 'one connected component': 6}
+all ordered perfect matchings 6 {'pairs': 225, 'one connected component': 120}
+explicit high tables 2 3 1 physical points 6 size 19 gamma 0 common endpoint masks 5 with all guards empty 2
+explicit high tables 2 4 1 physical points 9 size 49 gamma 1/2 common endpoint masks 5 with all guards empty 2
+explicit high tables 4 3 1 physical points 10 size 115 gamma 2 common endpoint masks 7 with all guards empty 2
+explicit high tables 6 3 1 physical points 14 size 547 gamma 4 common endpoint masks 9 with all guards empty 2
+weighted reference 20 3 1 gamma 158 bulk and high means 0.99999 1.79997131 mix 1.25e-05 mask bound/group 12883
+weighted reference 64 4 2 gamma 5250191/3078 bulk and high means 0.99999688 1.90624859 mix 3.45e-06 mask bound/group 8556741509
+weighted reference 64 5 3 gamma 5598199619/703152 bulk and high means 0.99999688 1.87499969 mix 3.57e-06 mask bound/group 172098001692297
+weighted reference 64 3 5 gamma 1473955378213/9342780624 bulk and high means 0.99999688 1.81247196 mix 3.85e-06 mask bound/group 9876260226086223302625

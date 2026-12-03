@@ -1,0 +1,4 @@
+1 opposite pairs 3 unequal lengths 0 strict compression 0 critical 0 min J^2/(AB), AB>1 1
+2 opposite pairs 14 unequal lengths 2 strict compression 0 critical 0 min J^2/(AB), AB>1 1
+3 opposite pairs 105 unequal lengths 26 strict compression 0 critical 0 min J^2/(AB), AB>1 1
+4 opposite pairs 1557 unequal lengths 466 strict compression 0 critical 0 min J^2/(AB), AB>1 1

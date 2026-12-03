@@ -1,0 +1,4 @@
+regular 2 {} example None
+regular 3 {'d>h tested': 9} example None
+regular 4 {'d>h tested': 1782} example None
+regular 5 {'d>h tested': 1786640} example None

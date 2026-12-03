@@ -1,0 +1,12 @@
+{'integer comparisons': 104976, 'valid at every power': 4716, 'last moment needed': 5688}
+three moment levels [0, 0, 2]
+four common gates 0 h,a 5 5 observed counts [2, 3, 3, 2, 3, 2, 2, 3] largest private frequency 19/20
+four common gates 1 h,a 5 6 observed counts [2, 4, 3, 2, 3, 2, 3, 3] largest private frequency 21/22
+four common gates 2 h,a 5 8 observed counts [2, 6, 3, 2, 3, 2, 5, 3] largest private frequency 25/26
+four common gates 4 h,a 5 20 observed counts [2, 18, 3, 2, 3, 2, 17, 3] largest private frequency 49/50
+four common gates 12 h,a 5 4100 observed counts [2, 4098, 3, 2, 3, 2, 4097, 3] largest private frequency 8209/8210
+four common gates 60 h,a 5 1152921504606846980 observed counts [2, 1152921504606846978, 3, 2, 3, 2, 1152921504606846977, 3] largest private frequency 2305843009213693969/2305843009213693970
+zero skew after independent third bit 1 h,a 22 74 each original private frequency 77/96
+zero skew after independent third bit 3 h,a 2662 101306 each original private frequency 80453/103968
+zero skew after independent third bit 12 h,a 6276856753442 13165904011680070562 each original private frequency 10141310147662655761/13165910288536824004
+multiple high words local relaxation: physical rows 19 weighted marginals all 1/2; mean arm log size 1/4 independent mean mixed log size 1/8 maximum mixed size 2

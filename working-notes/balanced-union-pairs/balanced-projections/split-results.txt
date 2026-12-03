@@ -1,0 +1,6 @@
+split-window table b,u,t 1 4 4 cells 33 rows 949 cell joins checked 561 L,W,height 25 61 465 B,Nplus,z 16 189 211 tag deficit -237 diagonal windows 16
+projected degree identities b 1 projections 64 unequal supports 38 representative choices/pairs 164 nonzero deviations 137
+split-window table b,u,t 2 3 3 cells 27 rows 8076 cell joins checked 378 L,W,height 199 449 3251 B,Nplus,z 256 2302 2193 tag deficit -1550 diagonal windows 9
+projected degree identities b 2 projections 64 unequal supports 0 representative choices/pairs 144 nonzero deviations 40
+parameter margins P,u,v,tau,split upper gap, visible exponent 1024 1025 688 4 5365/16 171/688
+parameter margins P,u,v,tau,split upper gap, visible exponent 4096 4097 2720 8 21515/16 679/2720

@@ -1,0 +1,5 @@
+cover control 3 2 {'cube/flat intersections': 6057, 'cube crosses flat': 1940}
+cover control 4 1 {'cube/flat intersections': 290, 'cube crosses flat': 74}
+cover control 6 1 {'cube/flat intersections': 3513, 'cube crosses flat': 618, 'rows above interior root': 7, 'maximum cube above root': 4}
+cover control 7 1 {'cube/flat intersections': 10390, 'cube crosses flat': 1470, 'rows above interior root': 11, 'maximum cube above root': 4}
+cover control 8 1 {'cube/flat intersections': 27654, 'cube crosses flat': 3164, 'rows above interior root': 16, 'maximum cube above root': 4}

@@ -1,0 +1,29 @@
+grid census (3,) s 1 closed top-face supports 1 {'balanced ordered pairs': 1, 'proper pairs': 0, 'mixed full product': 1}
+grid census (3, 3) s 1 closed top-face supports 14 {'balanced ordered pairs': 1, 'proper pairs': 0, 'mixed full product': 1}
+grid census (3, 3) s 2 closed top-face supports 1 {'balanced ordered pairs': 1, 'proper pairs': 0, 'mixed full product': 1}
+grid census (3, 4) s 1 closed top-face supports 46 {'balanced ordered pairs': 1, 'proper pairs': 0, 'mixed full product': 1}
+grid census (3, 4) s 2 closed top-face supports 1 {'balanced ordered pairs': 1, 'proper pairs': 0, 'mixed full product': 1}
+grid census (3, 5) s 1 closed top-face supports 146 {'balanced ordered pairs': 1, 'proper pairs': 0, 'mixed full product': 1}
+grid census (3, 5) s 2 closed top-face supports 1 {'balanced ordered pairs': 1, 'proper pairs': 0, 'mixed full product': 1}
+grid census (3, 3, 3) s 1 closed top-face supports 53992 {'balanced ordered pairs': 2, 'proper pairs': 1, 'mixed full product': 2}
+grid census (3, 3, 3) s 2 closed top-face supports 122 {'balanced ordered pairs': 1, 'proper pairs': 0, 'mixed full product': 1}
+grid census (3, 3, 3) s 3 closed top-face supports 1 {'balanced ordered pairs': 1, 'proper pairs': 0, 'mixed full product': 1}
+grid census (3, 3, 4) s 2 closed top-face supports 898 {'balanced ordered pairs': 1, 'proper pairs': 0, 'mixed full product': 1}
+grid census (3, 3, 4) s 3 closed top-face supports 1 {'balanced ordered pairs': 1, 'proper pairs': 0, 'mixed full product': 1}
+three-block gadget 15 64 fair triple (9, 1, 1, 4, 1, 4, 4, 6)
+principal ideals direct 3 rows 15 proper complementary sizes [5, 10]
+principal ideals direct 4 rows 148 proper complementary sizes [37, 74, 111]
+principal ideals direct 5 rows 1845 proper complementary sizes [369, 738, 1107, 1476]
+principal ideals direct 6 rows 27906 proper complementary sizes [4651, 9302, 13953, 18604, 23255]
+ideal spectrum 3 rows 15 nonempty ideal sizes 7 proper complementary sizes 2 max arity 1
+ideal spectrum 4 rows 148 nonempty ideal sizes 25 proper complementary sizes 3 max arity 1
+ideal spectrum 5 rows 1845 nonempty ideal sizes 66 proper complementary sizes 4 max arity 1
+ideal spectrum 6 rows 27906 nonempty ideal sizes 245 proper complementary sizes 5 max arity 1
+ideal spectrum 7 rows 496951 nonempty ideal sizes 554 proper complementary sizes 6 max arity 1
+ideal spectrum 8 rows 10188872 nonempty ideal sizes 1743 proper complementary sizes 7 max arity 1
+ideal spectrum 9 rows 236425545 nonempty ideal sizes 4378 proper complementary sizes 8 max arity 1
+ideal spectrum 10 rows 6125795110 nonempty ideal sizes 9273 proper complementary sizes 9 max arity 1
+ideal spectrum 11 rows 175311670611 nonempty ideal sizes 17821 proper complementary sizes 10 max arity 1
+ideal spectrum 12 rows 5492360400924 nonempty ideal sizes 73073 proper complementary sizes 11 max arity 1
+ideal spectrum 13 rows 186965800764925 nonempty ideal sizes 124866 proper complementary sizes 12 max arity 1
+ideal spectrum 14 rows 6871755333266474 nonempty ideal sizes 518908 proper complementary sizes 13 max arity 1

@@ -1,0 +1,4 @@
+verified integer tree 9 3 {'orbit branches': 1, 'integer duals': 2, 'nonnegative point certificates': 2}
+verified integer tree 9 4 {'integer duals': 1, 'nonnegative point certificates': 1}
+verified integer tree 10 3 {'orbit branches': 18, 'integer duals': 19, 'nonnegative point certificates': 19}
+verified integer tree 10 4 {'orbit branches': 1, 'integer duals': 2, 'nonnegative point certificates': 2}

@@ -1,0 +1,17 @@
+small literal marker tables 120
+small lexicographic marker mergers 81
+table 6 n, core, p 13 209 159/209 q,s,r 3 1 2 marker stages 5225 unconditional moment -1/9 limit -26/259 section multiplicity 10659
+table 6 n, core, p 13 209 159/209 q,s,r 4 2 3 marker stages 5225 unconditional moment -387242/3433453 limit -26/259 section multiplicity 2751903
+table 6 n, core, p 13 209 159/209 q,s,r 5 3 4 marker stages 228233225 unconditional moment -167218832/1476298713 limit -26/259 section multiplicity 51664990815328
+table 6 n, core, p 13 209 159/209 q,s,r 5 5 6 marker stages 47700744025 unconditional moment -10692215273472/93375310338473 limit -26/259 section multiplicity 682398784259711726592
+table 6 n, core, p 13 209 159/209 q,s,r 8 7 9 marker stages 435475785749009225 unconditional moment -13579356367700560052/120867619132287852443 limit -26/259 section multiplicity 48442847032969837320610644711852278
+table 14 n, core, p 15 556 425/556 q,s,r 3 1 1 marker stages 131 unconditional moment -4150/40239 limit -58/687 section multiplicity 58
+table 14 n, core, p 15 556 425/556 q,s,r 4 2 2 marker stages 72836 unconditional moment -1071826/10672385 limit -58/687 section multiplicity 8561844
+table 14 n, core, p 15 556 425/556 q,s,r 5 3 3 marker stages 2531051 unconditional moment -499413872/5034455467 limit -58/687 section multiplicity 140426882816
+table 14 n, core, p 15 556 425/556 q,s,r 5 5 5 marker stages 48902436371 unconditional moment -40174738632448/405640151838427 limit -58/687 section multiplicity 218607011996477633536
+table 14 n, core, p 15 556 425/556 q,s,r 8 7 7 marker stages 483760114239534592 unconditional moment -43447994746626797943/444984381724610204662 limit -58/687 section multiplicity 9496023035235329229621239460581376
+table 12 n, core, p 17 647 512/647 q,s,r 3 1 1 marker stages 45 unconditional moment -246/2477 limit -33/391 section multiplicity 22
+table 12 n, core, p 17 647 512/647 q,s,r 4 2 2 marker stages 3235 unconditional moment -28211/290187 limit -33/391 section multiplicity 476839
+table 12 n, core, p 17 647 512/647 q,s,r 5 3 3 marker stages 3767481 unconditional moment -53871312/559687505 limit -33/391 section multiplicity 297647743360
+table 12 n, core, p 17 647 512/647 q,s,r 5 5 5 marker stages 7885507269645 unconditional moment -27955091898624/290774592053573 limit -33/391 section multiplicity 64732006384097536067584
+table 12 n, core, p 17 647 512/647 q,s,r 8 7 7 marker stages 1100314770879607935 unconditional moment -6516004306662048198/68569075643574578381 limit -33/391 section multiplicity 51149203202054626767093696459955196

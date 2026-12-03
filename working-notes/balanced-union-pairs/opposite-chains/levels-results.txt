@@ -1,0 +1,6 @@
+entropy (2, 2) {'pairs': 169, 'exact CDF': 14, 'nonzero conditional comparison entropy': 153, 'nonzero physical-gap entropy': 125}
+entropy (3, 2) {'pairs': 2025, 'exact CDF': 43, 'nonzero conditional comparison entropy': 1989, 'nonzero physical-gap entropy': 1841}
+entropy (4, 2) {'pairs': 21025, 'exact CDF': 117, 'nonzero conditional comparison entropy': 20961, 'nonzero physical-gap entropy': 20367}
+entropy (2, 2, 2) {'pairs': 14641, 'exact CDF': 105, 'nonzero conditional comparison entropy': 14577, 'nonzero physical-gap entropy': 14165}
+entropy (3, 3) {'pairs': 52441, 'exact CDF': 167, 'nonzero conditional comparison entropy': 52360, 'nonzero physical-gap entropy': 51441}
+sorting witness, Hgap, comparison cost, delta, j (2.5, 1.86207461902997, 0.0, 9)

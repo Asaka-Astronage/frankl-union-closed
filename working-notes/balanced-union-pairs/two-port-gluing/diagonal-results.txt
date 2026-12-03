@@ -1,0 +1,6 @@
+signed diagonal 2 {}
+signed diagonal 3 {'distinct rare pairs': 3}
+signed diagonal 4 {'distinct rare pairs': 690}
+signed diagonal 5 {'distinct rare pairs': 508260, 'rare third-point witnesses': 3480}
+six-point control [0, 28, 42, 49, 57, 58, 59, 60, 61, 62, 63] degree 5 size 11 signed triple sum 3
+six-point control [0, 28, 42, 49, 56, 57, 58, 59, 60, 61, 62, 63] degree 5 size 12 signed triple sum 2

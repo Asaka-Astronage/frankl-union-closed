@@ -1,0 +1,4 @@
+2 families 8 full 1 viable 1 all-slopes 1 d=h 1 ab>dh 0 positive-slope 1 positive-slope d=h 1 weak-private d>h excluded 0
+3 families 90 full 28 viable 3 all-slopes 3 d=h 3 ab>dh 0 positive-slope 6 positive-slope d=h 3 weak-private d>h excluded 3
+4 families 4542 full 2633 viable 25 all-slopes 16 d=h 10 ab>dh 12 positive-slope 65 positive-slope d=h 10 weak-private d>h excluded 297
+5 families 2747402 full 2329535 viable 677 all-slopes 158 d=h 37 ab>dh 554 positive-slope 1428 positive-slope d=h 37 weak-private d>h excluded 178664

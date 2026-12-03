@@ -1,0 +1,4 @@
+n<= 1 cases 1 J=0 cases 1 mismatches 0
+n<= 2 cases 37 J=0 cases 33 mismatches 0
+n<= 3 cases 2071 J=0 cases 1473 mismatches 0
+n<= 4 cases 476599 J=0 cases 209553 mismatches 0

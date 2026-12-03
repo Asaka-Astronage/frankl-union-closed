@@ -1,0 +1,11 @@
+refined ranks 3 rows per arm 4 nonisolated left 3
+refined ranks 6 rows per arm 16 nonisolated left 12
+refined ranks 9 rows per arm 36 nonisolated left 27
+refined ranks 12 rows per arm 64 nonisolated left 48
+witness power 1 rows per arm 4 legal edges 9
+witness power 2 rows per arm 16 legal edges 81
+witness power 3 rows per arm 64 legal edges 729
+grid (3, 3) max-closed families 229 {'balanced, all levels': 30, 'some illegal swaps': 1, 'no perfect matching': 1} Hall witness (4, [(0, 1), (1, 0), (1, 1), (2, 2)], [(0, 0), (1, 1), (1, 2), (2, 1)], 9)
+grid (3, 4) max-closed families 1065 {'balanced, all levels': 81, 'some illegal swaps': 8, 'no perfect matching': 8} Hall witness (5, [(0, 0), (0, 2), (1, 1), (1, 2), (2, 3)], [(0, 0), (0, 1), (1, 2), (1, 3), (2, 2)], 15)
+grid (3, 2, 2) max-closed families 897 {'balanced, all levels': 132, 'some illegal swaps': 32, 'no perfect matching': 2} Hall witness (4, [(0, 0, 1), (1, 0, 0), (1, 0, 1), (2, 1, 1)], [(0, 0, 0), (1, 0, 1), (1, 1, 1), (2, 0, 1)], 9)
+grid (4, 4) max-closed families 6901 {'balanced, all levels': 352, 'some illegal swaps': 86, 'no perfect matching': 78} Hall witness (5, [(0, 0), (1, 2), (2, 1), (2, 2), (3, 3)], [(0, 0), (1, 1), (2, 2), (2, 3), (3, 2)], 15)

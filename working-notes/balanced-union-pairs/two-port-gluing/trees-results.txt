@@ -1,0 +1,11 @@
+literal 3+3 bags, one shared point {'joined': 6724, 'fair separator': 857, 'fair separator, nonunit messages': 416, 'all fair': 25}
+path catalogue 3 {'families': 90, ('fair paths without adjacent twins', 2): 6, ('Markov', 2): 3, ('Markov negative endpoints', 2): 0}
+path catalogue 4 {'families': 4542, ('fair paths without adjacent twins', 2): 276, ('Markov', 2): 132, ('Markov negative endpoints', 2): 0, ('fair paths without adjacent twins', 3): 60, ('Markov', 3): 12, ('Markov negative endpoints', 3): 0}
+path catalogue 5 {'families': 2747402, ('fair paths without adjacent twins', 2): 55350, ('Markov', 2): 16230, ('Markov negative endpoints', 2): 0, ('fair paths without adjacent twins', 3): 7680, ('Markov', 3): 1200, ('Markov negative endpoints', 3): 0, ('fair paths without adjacent twins', 4): 900, ('Markov', 4): 60, ('Markov negative endpoints', 4): 0}
+path catalogue 6 {'families': 203, ('fair paths without adjacent twins', 2): 6840, ('Markov', 2): 4620, ('Markov negative endpoints', 2): 0, ('fair paths without adjacent twins', 3): 15660, ('Markov', 3): 4680, ('Markov negative endpoints', 3): 0, ('fair paths without adjacent twins', 4): 24120, ('Markov', 4): 2160, ('Markov negative endpoints', 4): 0}
+sharp path 3 2 m,h 9 4 max degree 12
+sharp path 3 3 m,h 27 13 max degree 36
+sharp path 4 3 m,h 64 28 max degree 96
+sharp path 5 4 m,h 625 272 max degree None
+sharp path 17 3 m,h 4913 769 max degree None
+sharp path 257 3 m,h 16974593 196609 max degree None

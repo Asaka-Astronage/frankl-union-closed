@@ -1,0 +1,10 @@
+2 {'families': 8, 'full tag support': 1, 'locally fair at positive slope': 1, 'positive slope equal diagonal, cube': 1, 'locally fair for some slope below 1': 1, '11 smaller than 00': 0, 'equal diagonal sizes': 1, 'equal diagonal and middle product larger': 0, 'both tags fair, distinct': 1, 'all fair pairs': 1, 'fair diagonal': 1, 'cube lifts': 1}
+distinct negative signatures 0 least d11/d00 None
+3 {'families': 90, 'full tag support': 84, 'locally fair at positive slope': 18, 'positive slope equal diagonal, cube': 9, 'locally fair for some slope below 1': 9, '11 smaller than 00': 0, 'equal diagonal sizes': 9, 'equal diagonal and middle product larger': 0, 'both tags fair, distinct': 18, 'all fair pairs': 9, 'fair diagonal': 9, 'cube lifts': 9}
+distinct negative signatures 0 least d11/d00 None
+4 {'families': 4542, 'full tag support': 15798, 'locally fair at positive slope': 390, 'positive slope equal diagonal, cube': 60, 'locally fair for some slope below 1': 150, '11 smaller than 00': 0, 'equal diagonal sizes': 60, 'equal diagonal and middle product larger': 0, 'both tags fair, distinct': 738, 'all fair pairs': 60, 'fair diagonal': 60, 'cube lifts': 60, 'of these with diagonal product smaller': 72}
+distinct negative signatures 7 least d11/d00 2
+5 {'families': 2747402, 'full tag support': 23295350, 'both tags fair, distinct': 211830, 'locally fair at positive slope': 14280, 'positive slope equal diagonal, cube': 370, 'locally fair for some slope below 1': 6770, '11 smaller than 00': 0, 'equal diagonal sizes': 370, 'equal diagonal and middle product larger': 0, 'all fair pairs': 370, 'fair diagonal': 370, 'cube lifts': 370, 'of these with diagonal product smaller': 5540}
+distinct negative signatures 70 least d11/d00 2
+6 {'families': 203, 'full tag support': 2265, 'locally fair at positive slope': 2265, 'locally fair for some slope below 1': 2265, '11 smaller than 00': 0, 'equal diagonal sizes': 2265, 'equal diagonal and middle product larger': 0, 'both tags fair, distinct': 2265, 'all fair pairs': 2265, 'fair diagonal': 2265, 'cube lifts': 2265}
+distinct negative signatures 0 least d11/d00 None

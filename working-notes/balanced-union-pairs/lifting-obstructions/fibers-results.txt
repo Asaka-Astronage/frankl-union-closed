@@ -1,0 +1,4 @@
+ground 2 {'00 fibers': 1, 'projection settings': 1}
+ground 3 {'00 fibers': 42, 'projection settings': 36, 'nontrivial covered settings': 3}
+ground 4 {'00 fibers': 4686, 'projection settings': 2952, 'nontrivial covered settings': 768, 'hidden fair and sublinear side h<a (finite inequality)': 48}
+ground 5 {'00 fibers': 4120200, 'projection settings': 1694640, 'nontrivial covered settings': 978240, 'hidden fair and sublinear side h<a (finite inequality)': 25920}

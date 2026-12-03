@@ -1,0 +1,13 @@
+positive certificate 34 [((5, 6, 1), 3), ((6, 5, 1), 3), ((6, 6, 3), 3), ((6, 7, 1), 3), ((6, 7, 2), 6), ((6, 8, 1), 3), ((7, 6, 1), 6), ((7, 7, 3), 3), ((7, 8, 2), 1), ((8, 7, 1), 3)]
+extremizer 1 1 physical points 13 peak 2/3 odd,even counts 16 8
+extremizer 1 2 physical points 23 peak 13/20 odd,even counts 256 64
+extremizer 1 5 physical points 53 peak 83/132 odd,even counts 1048576 32768
+extremizer 1 20 physical points 203 peak 2621443/4194308 odd,even counts 1208925819614629174706176 1152921504606846976
+extremizer -1 1 physical points 20 peak 3/4 odd,even counts 256 512
+extremizer -1 2 physical points 37 peak 3/4 odd,even counts 65536 262144
+extremizer -1 5 physical points 88 peak 3/4 odd,even counts 1099511627776 35184372088832
+extremizer -1 20 physical points 343 peak 3/4 odd,even counts 1461501637330902918203684832716283019655932542976 1532495540865888858358347027150309183618739122183602176
+previous seven-point example conditional boxes [1, 2, 2, 1, 2, 1, 1, 2] degrees [6, 6, 6, 10, 10, 10, 1]
+4-point full-ground union-closed tables 4542
+private bits 1 {'assemblies': 4542, 'regular': 58, 'three leading ports at most half': 15, 'fair ports': 38, 'all fair; block cubes': 15, 'skew': 4}
+private bits 2 {'assemblies': 441892, 'regular': 448, 'three leading ports at most half': 47, 'fair ports': 1104, 'all fair; block cubes': 47, 'skew': 108}
