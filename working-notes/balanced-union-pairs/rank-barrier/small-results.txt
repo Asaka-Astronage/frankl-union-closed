@@ -1,0 +1,8 @@
+all nonconstant labelled pairs 1 {'pairs': 1}
+all nonconstant labelled pairs 2 {'pairs': 4, 'grids': 1, 'no_exception': 0, 'one_exception': 0}
+all nonconstant labelled pairs 3 {'pairs': 35, 'grids': 24, 'no_exception': 0, 'one_exception': 0}
+all nonconstant labelled pairs 4 {'pairs': 667, 'grids': 1014, 'no_exception': 0, 'one_exception': 0}
+gain chain 7 21 80 extra weight at 3 0 ranks 18 18
+gain chain 7 21 80 extra weight at 3 1 ranks 18 19
+gain swapped 10 49 400 extra weight at 3 0 ranks 42 42
+gain swapped 10 49 400 extra weight at 3 1 ranks 42 47

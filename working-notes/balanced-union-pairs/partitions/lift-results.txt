@@ -1,0 +1,18 @@
+balanced one-blank 4 2 32 4
+balanced one-blank 8 3 320 8
+word census; all regular bases, relaxed balance {'12 physical points': 11, '8 physical points': 3, 'regular bases': 14}
+torus; k,depth,r,b / a,j,deficit before/after, pure per band (2, 2, 3, 3) (9992, 9841, -148, -3036, 12)
+torus; k,depth,r,b / a,j,deficit before/after, pure per band (3, 1, 3, 2) (139688, 139618, -280, -18487, 9)
+repair 2 all target scores 718 842 materialized holes 825 degree 20
+repair 3 all target scores 1096 1384 materialized holes 1362 degree 22
+repair 4 all target scores 1474 2090 materialized holes 2037 degree 26
+repair 5 all target scores 1852 3124 materialized holes 3061 degree 34
+repair 6 all target scores 2230 4814 materialized holes 4770 degree 50
+repair 7 all target scores 2608 7816 materialized holes 7836 degree 82
+repair 8 all target scores 2986 13442 materialized holes 13560 degree 146
+unbalanced partition model 2 1 a,j,excess 8 7 3
+unbalanced partition model 2 2 a,j,excess 24 15 12
+unbalanced partition model 3 1 a,j,excess 20 19 7
+unbalanced partition model 3 2 a,j,excess 106 79 54
+unbalanced partition model 4 1 a,j,excess 44 43 15
+unbalanced partition model 4 2 a,j,excess 444 363 228

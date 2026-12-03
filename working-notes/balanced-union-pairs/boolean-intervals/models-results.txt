@@ -1,0 +1,18 @@
+two meets 1 {'systems': 3, 'enlarged': 0, 'triples': 7}
+two meets 2 {'systems': 22, 'enlarged': 1, 'triples': 129}
+two meets 3 {'systems': 573, 'enlarged': 139, 'triples': 9213}
+balanced catalog 2 {'all': 1, 'mutual': 1, 'one_absorbs': 1, 'compressed': 0, 'one_positive_cube': 0, 'one_two_directions': 0, 'two_positive_cube': 0, 'two_two_directions': 0}
+balanced catalog 3 {'all': 1, 'mutual': 0, 'one_absorbs': 0, 'compressed': 0, 'one_positive_cube': 0, 'one_two_directions': 0, 'two_positive_cube': 0, 'two_two_directions': 0}
+balanced catalog 4 {'all': 9, 'mutual': 2, 'one_absorbs': 2, 'compressed': 0, 'one_positive_cube': 0, 'one_two_directions': 0, 'two_positive_cube': 0, 'two_two_directions': 0}
+balanced catalog 5 {'all': 13, 'mutual': 0, 'one_absorbs': 0, 'compressed': 0, 'one_positive_cube': 0, 'one_two_directions': 0, 'two_positive_cube': 0, 'two_two_directions': 0}
+balanced catalog 6 {'all': 83, 'mutual': 0, 'one_absorbs': 0, 'compressed': 0, 'one_positive_cube': 0, 'one_two_directions': 0, 'two_positive_cube': 0, 'two_two_directions': 0}
+balanced catalog 7 {'all': 557, 'mutual': 0, 'one_absorbs': 0, 'compressed': 0, 'one_positive_cube': 0, 'one_two_directions': 0, 'two_positive_cube': 0, 'two_two_directions': 0}
+balanced catalog 8 {'all': 2996, 'mutual': 6, 'one_absorbs': 6, 'compressed': 0, 'one_positive_cube': 0, 'one_two_directions': 0, 'two_positive_cube': 0, 'two_two_directions': 0}
+grid good roots per arm 1 [2]
+grid 1 n 4 a 7 j 5 degree_per_arm 5 two_meets 9 coupled_triples 16 j^3<a^2 False
+grid good roots per arm 2 [18, 2]
+grid 2 n 8 a 31 j 13 degree_per_arm 23 two_meets 49 coupled_triples 256 j^3<a^2 False
+grid good roots per arm 3 [98, 32, 2]
+grid 3 n 12 a 127 j 29 degree_per_arm 95 two_meets 225 coupled_triples 4096 j^3<a^2 False
+grid good roots per arm 4 [450, 242, 50, 2]
+grid 4 n 16 a 511 j 61 degree_per_arm 383 two_meets 961 coupled_triples 65536 j^3<a^2 True

@@ -1,0 +1,6 @@
+block 1 points 13 F,G 18 9 J 89 rF,rG 16 9 swapped a,R,J 162 144 7921 exceptional 1
+direct swapped enumeration passed 7921
+block 2 points 20 F,G 44 11 J 229 rF,rG 31 11 swapped a,R,J 484 341 52441 exceptional 1
+block 3 points 29 F,G 120 15 J 653 rF,rG 60 15 swapped a,R,J 1800 900 426409 exceptional 1
+block 4 points 42 F,G 368 23 J 2077 rF,rG 117 23 swapped a,R,J 8464 2691 4313929 exceptional 1
+block 5 points 63 F,G 1248 39 J 7229 rF,rG 230 39 swapped a,R,J 48672 8970 52258441 exceptional 1

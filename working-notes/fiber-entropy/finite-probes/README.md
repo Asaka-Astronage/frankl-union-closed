@@ -17,3 +17,5 @@ python3 -B check_balanced_catalog.py
 python3 -B frankl_q1_geo_rank.py
 python3 -B shearer/shearer.py
 ~~~
+
+[Rank barrier, Boolean semilattices and reduction to common partitions](../../balanced-union-pairs/README.md)

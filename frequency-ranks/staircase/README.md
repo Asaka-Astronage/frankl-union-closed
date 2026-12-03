@@ -39,5 +39,5 @@ The A+ certificate extends the range beyond A at $k=5$, $b=5$, $k=6$, $b=7$, $k=
 The revised [English manuscript v3 (PDF)](paper_stairs_v3.pdf) and its [TeX source](paper_stairs_v3.tex) incorporate the reviewed rank-five proof and its 12-row certificate. The manuscript underwent an editorial read-through and was typeset from the public source. Its threshold table predates the following supplements.
 
 - [Rank six](rank-six/README.md) gives the three exact frequencies on 14–16 points and $12\le b^*(6)\le17$.
-- [Second-term bounds](second-term/README.md) give $b^*(k)=C/h+\Theta(C\log h/h^2)$ for $h=k-1$ and $C=2^h$.
+- [The coefficient of the second term](second-term/README.md) gives $b^*(k)=C/h+3C\log_2(h)/h^2+O(C/h^2)$ for $h=k-1$ and $C=2^h$.
 - [Independent unions of r samples](independent-samples/README.md) give lower bounds 74, 131 and 236 for ranks 10, 11 and 12.

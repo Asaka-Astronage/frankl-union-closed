@@ -29,3 +29,5 @@ Each entry links to its mathematical argument or computation. The notes record t
 [Numerical frequencies for cyclic three-point generators](working-notes/cyclic-generators/README.md)
 
 [Independent-sample bounds, rank-six enumeration, second term and v3](frequency-ranks/staircase/README.md#rank-six-and-the-second-term) · [Finite tests of restricted ranks and Shearer bounds](working-notes/fiber-entropy/finite-probes/README.md)
+
+[Second-term coefficient 3 and exact finite checks](frequency-ranks/staircase/second-term/README.md) · [Three reviewed lemmas on balanced union pairs](working-notes/balanced-union-pairs/README.md)

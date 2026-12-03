@@ -1,0 +1,4 @@
+n 1 families=2 upper_sets=3 root_target=1 nontrivial_intervals=0 equal_mutual=1 proper_equal_mutual=0 balanced=1 balanced_proper=0 pure_rectangles=0 either_readable=0 both_readable=0
+n 2 families=8 upper_sets=22 root_target=27 nontrivial_intervals=1 equal_mutual=9 proper_equal_mutual=2 balanced=2 balanced_proper=0 pure_rectangles=0 either_readable=0 both_readable=0
+n 3 families=90 upper_sets=573 root_target=2151 nontrivial_intervals=135 equal_mutual=161 proper_equal_mutual=72 balanced=5 balanced_proper=0 pure_rectangles=0 either_readable=0 both_readable=0
+n 4 families=4542 upper_sets=110027 root_target=1293088 nontrivial_intervals=94203 equal_mutual=17115 proper_equal_mutual=12574 balanced=15 balanced_proper=0 pure_rectangles=6 either_readable=3516 both_readable=468

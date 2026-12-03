@@ -1,0 +1,5 @@
+full labelled 1 {'balanced': 1, 'pairs': 1}
+full labelled 2 {'balanced': 2, 'balanced2': 1, 'cells': 17, 'cover rows': 8, 'disjoint2': 2, 'pairs': 9, 'partition2': 2}
+full labelled 3 {'balanced': 5, 'balanced2': 9, 'balanced3': 1, 'cells': 2171, 'cover rows': 516, 'disjoint2': 90, 'disjoint3': 2, 'entropy triples': 6, 'pairs': 161, 'partition2': 60, 'partition3': 2}
+full labelled 4 {'balanced': 15, 'balanced2': 68, 'balanced3': 16, 'balanced4': 1, 'cells': 1252615, 'cover rows': 180928, 'decoded pairs of matching edges': 48, 'disjoint2': 17784, 'disjoint3': 596, 'disjoint4': 2, 'entropy triples': 1332, 'pairs': 17115, 'partition2': 9312, 'partition3': 444, 'partition4': 2, 'pure disjoint pairs, both sides': 1128, 'systems with pure matchings on both sides': 48}
+saved <=7 points, 2..8 rows {'balanced': 9, 'balanced2': 38, 'balanced3': 6, 'cells': 1152, 'disjoint2': 38, 'disjoint3': 6, 'entropy triples': 18, 'pairs': 9, 'partition2': 20, 'partition3': 6, 'representations': 3660}

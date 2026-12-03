@@ -1,10 +1,27 @@
 # The second term of the staircase threshold
 
-Put $h=k-1$, $C=2^h$, and $L=\log_2 h$. For all sufficiently large $h$ the reviewed bounds are
+For a separating union-closed family on $h+b$ points, $b^*(k)$ is the first $b$ at which its minimum possible $k$th frequency falls strictly below the chain value. Write $h=k-1$, $C=2^h$ and $L=\log_2 h$. For every integer $h\ge 2^{512}$,
+$$
+\frac{C+1}{h-3L+17}\le b^*(k)\le\frac{C}{h-3L-20}.
+$$
+Thus $b^*(k)=C/h+3CL/h^2+O(C/h^2)$. The upper inequality also holds for $h=64,128,256,512,1024$ by exact finite calculation. [Proof of both inequalities and the five tables](coefficient-three/PROOF.md)
+
+**Verification.** Grade B paper theorem. An independent ChatGPT review accepted both inequalities, reconstructed the finite upper-bound check by a different count, and reran the small examples. The source tables were also replayed separately. The asymptotic argument has no Lean formalization. Nagel posed the question on separating families, and Das and Wu proved the universal ranked-frequency bound. Priority for this fixed-support second term is unconfirmed. [Nagel, Question 2.3](https://arxiv.org/html/2208.03803v2) · [Das and Wu](https://arxiv.org/html/2412.03862v3)
+
+Run both standard-library checks from this directory.
+
+~~~sh
+python3 -B coefficient-three/table.py --exact
+python3 -B coefficient-three/small_search.py
+~~~
+
+## Earlier bounds
+
+For all sufficiently large $h$ the earlier argument gives
 $$
 \frac{C+1}{h-L+5}\ \le\ b^*(k)\ \le\ \frac{C}{h-5L-6}.
 $$
-In particular $b^*(k)-C/h=\Theta(CL/h^2)$. These are grade B paper proofs. Internal ChatGPT reviews accepted both bounds. Exact finite checks cover the four parameter choices in the upper-bound table. The asymptotic argument has no Lean formalization. The coefficient of the second term remains open. A proposed upper coefficient of 3 awaits independent review.
+In particular $b^*(k)-C/h=\Theta(CL/h^2)$. These are grade B paper proofs. Internal ChatGPT reviews accepted both bounds. Exact finite checks cover the four parameter choices in the upper-bound table. The asymptotic argument has no Lean formalization.
 
 [Lower-bound proof, §4](../rank-six/PROOF.md) · [Upper-bound proof and integer table](PROOF.md) · [Threshold definition and first-order proof](../paper_stairs_v3.pdf)
 
