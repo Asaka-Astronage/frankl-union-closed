@@ -1,0 +1,7 @@
+n=1 posets(natural labelings)=1 bad=0 equality=1 min ratio (sum2^d)^2/(n^2 2^m) among strict=None at d=None m=None
+n=2 posets(natural labelings)=2 bad=0 equality=1 min ratio (sum2^d)^2/(n^2 2^m) among strict=1.125 at d=[1, 2] m=3
+n=3 posets(natural labelings)=7 bad=0 equality=1 min ratio (sum2^d)^2/(n^2 2^m) among strict=1.125 at d=[1, 3, 3] m=5
+n=4 posets(natural labelings)=40 bad=0 equality=1 min ratio (sum2^d)^2/(n^2 2^m) among strict=1.17236328125 at d=[1, 5, 5, 5] m=9
+n=5 posets(natural labelings)=357 bad=0 equality=1 min ratio (sum2^d)^2/(n^2 2^m) among strict=1.282501220703125 at d=[1, 9, 9, 9, 9] m=17
+n=6 posets(natural labelings)=4824 bad=0 equality=1 min ratio (sum2^d)^2/(n^2 2^m) among strict=1.3888973660068586 at d=[1, 17, 17, 17, 17, 17] m=33
+n=7 posets(natural labelings)=96428 bad=0 equality=1 min ratio (sum2^d)^2/(n^2 2^m) among strict=1.4693877552160803 at d=[1, 33, 33, 33, 33, 33, 33] m=65

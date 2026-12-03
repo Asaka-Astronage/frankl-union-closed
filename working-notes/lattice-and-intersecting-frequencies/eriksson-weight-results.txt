@@ -1,0 +1,6 @@
+Support size = 167, total weight W = 338
+Best star (1-element) = 168/338 = 0.497041
+Exact max 3-wise intersecting weight on Eriksson 8-point weight:
+  best = 168/338 = 0.497041 (visited 4611 nodes, |E|=72)
+  Verified 3-wise intersecting!
+Exact max 2-wise intersecting weight on Eriksson 8-point weight: 208/338 = 0.615385

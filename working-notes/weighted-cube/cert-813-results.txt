@@ -1,0 +1,7 @@
+t=8/13 beta0 in [0.485507815782,0.485507815782] c=8/21 kap=2/5 A=501/1000 w=31/100 lamS=283/345 (~0.820290) m1=33/64
+(a1) x in [0,c]: 256 boxes, worst lower bound 1.996e-02  OK
+(a2) x in [c,1-d1]: 16384 boxes, worst lower bound 9.947e-04  OK
+(a3) tail constant: 0.9427 OK
+(c) m1*1.618-lamS = 0.01399, (1-w)beta0/2 - wA = 0.01219 OK
+(b) m in [1/2,m1], q in [m,1]: 516224 boxes, worst lower bound 1.341e-03 at (0.5, 0.5474853515625)  OK
+ALL CERTIFIED  (24.8s)

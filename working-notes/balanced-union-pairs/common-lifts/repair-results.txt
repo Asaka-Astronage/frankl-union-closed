@@ -1,0 +1,26 @@
+half size 2 all target degrees 1.. 2
+half size 3 all target degrees 1.. 4
+half size 4 all target degrees 1.. 8
+half size 5 all target degrees 1.. 16
+half size 6 all target degrees 1.. 32
+half size 7 all target degrees 1.. 64
+half size 8 all target degrees 1.. 128
+half size 9 all target degrees 1.. 256
+repair input old common zeros: tags / least other 4 6 largest number of low traces in a cohort 2
+repair input S,j,G,N,D,H,top extras,total,baseline deficit,error range 8 8 4 2 4 200 (9, 9) 254 4 (-200, -18) factor checks
+physical first repair: old,new,physical points,common degree,signed deficit 254 3526 208 3405 -3284
+second repair layer 6 gapless integer scores 2230 3102 largest orbit increment 248
+second repair layer 7 gapless integer scores 2608 3772 largest orbit increment 290
+second repair layer 8 gapless integer scores 2986 4484 largest orbit increment 332
+second repair layer 9 gapless integer scores 3364 5238 largest orbit increment 374
+second repair layer 10 gapless integer scores 3742 6034 largest orbit increment 416
+second repair layer 11 gapless integer scores 4120 6872 largest orbit increment 458
+second repair layer 12 gapless integer scores 4498 16882 largest orbit increment 500
+second repair layer 13 gapless integer scores 4876 20554 largest orbit increment 542
+second repair layer 14 gapless integer scores 5254 24770 largest orbit increment 584
+second repair layer 15 gapless integer scores 5632 29572 largest orbit increment 626
+second repair layer 16 gapless integer scores 6010 110532 largest orbit increment 668
+second repair layer 17 gapless integer scores 6388 139942 largest orbit increment 710
+second repair layer 18 gapless integer scores 6766 175074 largest orbit increment 752
+explicit final correction: rows,degree,target 3379 23 3333 new 00 and new non-top pure traces: 0
+layer=256, final coarse score bit length 210

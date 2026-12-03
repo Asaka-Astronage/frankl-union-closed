@@ -1,0 +1,17 @@
+fair census 2 {'fair_any_twins': 2, 'distinct_column_choices': 1, 'tag_within_choice': 1}
+fair census 3 {'fair_any_twins': 5, 'distinct_column_choices': 7, 'tag_within_choice': 9}
+fair census 4 {'fair_any_twins': 15, 'distinct_column_choices': 42, 'tag_within_choice': 67}
+fair census 5 {'fair_any_twins': 52, 'distinct_column_choices': 251, 'tag_within_choice': 485}
+fair census 6 {'fair_any_twins': 203, 'distinct_column_choices': 1553, 'tag_within_choice': 3571}
+balanced letters / disjoint-position tests 1 1 1
+balanced letters / disjoint-position tests 2 4 8
+balanced letters / disjoint-position tests 3 35 105
+eight-point transfers, index count per side, doubled left and right differences 239 (1, 1, 1, 1, 1, 1, 1, 1) (-1, -1, -1, -1, -1, -1, -1, -1)
+nonempty letters S,j; observed and lifted two-slot outputs 24 225 50625 107885
+32-window uniform arms: traces L,R,union,min weight,least quadrant 576 576 1143 4 128 of 1152
+binary model k,t,S,h,physical rows,deficit range,main mixed,all mixed 1 4 16 2 327 (-257, -23) 28 215
+binary model k,t,S,h,physical rows,deficit range,main mixed,all mixed 2 7 128 4 1831 (-1509, -89) 336 1399
+control: r,n,total,window degree,private degree,minimum cooccurrence 2 1 72 36 68 16
+control: r,n,total,window degree,private degree,minimum cooccurrence 2 2 88 44 80 16
+control: r,n,total,window degree,private degree,minimum cooccurrence 2 3 120 60 104 16
+r=10: 2 alpha k < 1, H < 12.5 <= k p_min by integer comparison

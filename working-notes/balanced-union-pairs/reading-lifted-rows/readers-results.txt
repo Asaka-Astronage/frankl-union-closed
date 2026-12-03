@@ -1,0 +1,5 @@
+2 {'all_fair_min': 1, 'crown_order_ge_two': 0, 'families': 8, 'projections': 1}
+3 {'all_fair_min': 18, 'all_fair_min_D_multifibers': 3, 'crown_order_ge_two': 0, 'families': 90, 'irred_stronger_than_ceillog': 0, 'irred_tight': 9, 'projections': 36, 'readable_multifibers': 9, 'unreadable_multifibers': 3}
+4 {'all_fair_min': 240, 'all_fair_min_D_multifibers': 84, 'crown_order_ge_two': 24, 'families': 4542, 'irred_stronger_than_ceillog': 0, 'irred_tight': 1446, 'projections': 2952, 'readable_multifibers': 1500, 'unreadable_multifibers': 1938}
+5 {'all_fair_min': 2960, 'all_fair_min_D_multifibers': 1670, 'crown_order_ge_two': 800, 'families': 2747402, 'irred_stronger_than_ceillog': 22350, 'irred_tight': 2016150, 'projections': 1694640, 'readable_multifibers': 2461230, 'unreadable_multifibers': 2092640}
+6 {'all_fair_min': 36240, 'all_fair_min_D_multifibers': 29865, 'crown_order_ge_two': 16800, 'families': 203, 'irred_stronger_than_ceillog': 0, 'irred_tight': 40365, 'projections': 36240, 'readable_multifibers': 89595}

@@ -1,0 +1,7 @@
+alphabet lengths 1..7, exponents 1..4: 28 partitions; 5628 words
+reverse marker and 1 data slots: 1 disjoint batches; 8 distinct extra traces per arm
+reverse marker and 2 data slots: 2 disjoint batches; 16 distinct extra traces per arm
+reverse marker and 3 data slots: 4 disjoint batches; 32 distinct extra traces per arm
+reverse marker and 4 data slots: 8 disjoint batches; 64 distinct extra traces per arm
+reverse marker and 5 data slots: 16 disjoint batches; 128 distinct extra traces per arm
+full-marker singleton targets, exact physical packet tests 363

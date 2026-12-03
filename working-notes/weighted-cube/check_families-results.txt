@@ -1,0 +1,4 @@
+t=0.60000 pointwise min g(r)-phi-phi = -5.55e-17 ; min(-lam - (kap h - A(1-x))) = -1.65e-15
+  families 1500: max LHS(1.1) = 7.892e-16 (<=0), min slack of coordinate bound = 1.058e-03 (>=0), min max-freq = 0.6250
+t=0.61538 pointwise min g(r)-phi-phi = -5.55e-17 ; min(-lam - (kap h - A(1-x))) = -1.65e-15
+  families 1500: max LHS(1.1) = 8.214e-16 (<=0), min slack of coordinate bound = 8.057e-03 (>=0), min max-freq = 0.6190

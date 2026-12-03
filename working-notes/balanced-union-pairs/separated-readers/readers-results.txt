@@ -1,0 +1,5 @@
+reader census 2 {'families': 8}
+reader census 3 {'families': 90, 'tested_split_point_traces': 6, 'nontrivial_reader_bound': 0, 'also_fair': 6}
+reader census 4 {'families': 4542, 'tested_split_point_traces': 2208, 'nontrivial_reader_bound': 48, 'also_fair': 648}
+reader census 5 {'families': 2747402, 'tested_split_point_traces': 3604320, 'nontrivial_reader_bound': 169500, 'also_fair': 415800}
+12 binary slots: covered words, checked roots, max reader count, upper bound, S 350 350 354 768 4096

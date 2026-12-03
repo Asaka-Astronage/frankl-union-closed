@@ -1,0 +1,11 @@
+Loaded 15 exact integer orbit dual weights (10 prior + 5 new).
+n=52 (M=572): checked= 21 | orbit= 20, strat_pair= 1, 2col_union= 0 | REMAINING=0
+n=53 (M=582): checked= 18 | orbit= 17, strat_pair= 1, 2col_union= 0 | REMAINING=0
+n=54 (M=594): checked= 50 | orbit= 46, strat_pair= 3, 2col_union= 1 | REMAINING=0
+n=55 (M=604): checked= 35 | orbit= 31, strat_pair= 3, 2col_union= 1 | REMAINING=0
+n=56 (M=616): checked= 84 | orbit= 75, strat_pair= 7, 2col_union= 2 | REMAINING=0
+n=57 (M=626): checked= 76 | orbit= 67, strat_pair= 7, 2col_union= 2 | REMAINING=0
+n=58 (M=638): checked=134 | orbit=108, strat_pair= 8, 2col_union= 0 | REMAINING=18
+   n=58 frontier survivors (18): [(12, (0, 1, 4), [2], 6), (12, (0, 1, 4), [2], 7), (12, (0, 1, 5), [2], 6), (12, (0, 2, 3), [1, 2], 7), (12, (1, 1, 3), [2], 6), (12, (1, 1, 3), [2], 7), (12, (1, 1, 4), [2], 6), (12, (1, 2, 2), [1, 2], 7)]...
+
+=== VERIFIED: ZERO SURVIVORS FOR ALL 52 <= n <= 57 (COMBINED WITH PRIOR n <= 51 => NO M <= 11n FOR n <= 57!) ===

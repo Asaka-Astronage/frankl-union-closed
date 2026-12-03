@@ -47,7 +47,7 @@ Every finite union-closed family containing a nonempty member has a point in str
 
 Earlier Lean proofs give the strict bound of 38.447358%. The Lean sources prove the result for all finite families, with no bound on the ground size. A separate project formalizes the earlier strict bound of 38.4462%, with a challenge statement and checkable solution. [38.447358% proof and reproduction](palomar-frankl384/REFINED.md) · [38.4462% Lean project](palomar-frankl384/README.md)
 
-For comparison, Galuisss gives a Lean theorem for the same class of finite families, with strict frequency threshold $c_*+0.001636$, or approximately **38.452126%**. This implies the historical 38.4462% and 38.447358% bounds above. The current 38.50905% threshold is higher. Publication priority is undetermined. [Lean theorem and numerical enclosure](https://github.com/Galuisss/frankl-verification/blob/14c879b343409e44bdc7128fb42756f1dab1cc56/README.md#frequent-elements-in-union-closed-families)
+Xuyang Peng’s preprint and its accompanying Lean formalization give a theorem for the same class of finite families, with strict frequency threshold $c_*+0.001636$, or approximately **38.452126%**. This implies the historical 38.4462% and 38.447358% bounds above. The current 38.50905% threshold is higher. Publication priority is undetermined. [Peng, Theorem 1.1](https://hexagonmath.org/pdf/2612.00255v1) · [Lean theorem and numerical enclosure](https://github.com/Galuisss/frankl-verification/blob/14c879b343409e44bdc7128fb42756f1dab1cc56/README.md#frequent-elements-in-union-closed-families)
 
 The working paper for the 38.50905% bound includes two independent rational replays of the finite certificate. Expert peer review is pending. [Working paper and replay code](frequency-3850905-draft/README.md)
 
@@ -138,3 +138,7 @@ A separate conditional transfer shows that an infinite sequence of fixed-width f
 [Atom representatives, conditional information and the fibre-complexity bound](working-notes/balanced-union-pairs/README.md#atom-representatives-and-fibre-complexity)
 
 [Opposite chains, gluing at two or three shared coordinates, and the cost of lifting](working-notes/balanced-union-pairs/README.md#opposite-chains-gluing-and-lifting) · [Entropy equality and finite controls](working-notes/entropy-controls/README.md)
+
+[Fair lifts, reuse of mixed rows and separation from tag coordinates](working-notes/balanced-union-pairs/README.md#lifts-of-fixed-supports) · [Product tilt and prior thresholds](working-notes/weighted-cube/README.md) · [Distributive and intersecting families](working-notes/lattice-and-intersecting-frequencies/README.md) · [Finite coefficient-11 normal-form check through 57 points](coefficient-11/extension-57.md)
+
+[Dedicated verification package for the 38.494648% result](https://github.com/Asaka-Astronage/frankl-38494648/tree/9836e9067d73d434fc34d89cae2b79a0813af022)

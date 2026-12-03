@@ -1,0 +1,7 @@
+[A: N>0 (F increasing)] CERTIFIED sign=+ on [0.5,0.75]: 64 boxes, min box width 3.91e-03, worst margin 1.3560e-02 at [0.500000,0.503906]
+[B: F>2/phi] CERTIFIED sign=+ on [0.75,0.85]: 32 boxes, min box width 3.13e-03, worst margin 2.3399e-03 at [0.750000,0.753125]
+[C: N<0 (F decreasing)] CERTIFIED sign=- on [0.85,0.99]: 64 boxes, min box width 2.19e-03, worst margin 1.2649e-01 at [0.850000,0.852187]
+[D] tail bound (1/100)log^2(100)+(1/100)log(100)-(99/100)log(1.99) in [-0.423126,-0.423126]  (<0 required)
+[D] log(100) > 2: True
+R(1/2) in [0.523248143765,0.523248143765], log(27/16) = 0.523248143765
+ALL CERTIFIED

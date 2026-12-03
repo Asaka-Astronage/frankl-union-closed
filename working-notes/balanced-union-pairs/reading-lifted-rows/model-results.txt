@@ -1,0 +1,9 @@
+all labelled balanced pairs containing common top 1 {'pairs': 1, 'max_h': 8, 'max_real_arm': 52}
+all labelled balanced pairs containing common top 2 {'pairs': 4, 'max_h': 16, 'max_real_arm': 275}
+all labelled balanced pairs containing common top 3 {'pairs': 35, 'max_h': 32, 'max_real_arm': 1301}
+reverse chain power 1 (2, 4, 3, 3, 4, 16, 203, 72, 8)
+binary private points,rows,min/max private degree (38, 438, 402, 430)
+physical points,rows,unordered joins incl diagonal (389, 438, 96141)
+reverse chain power 2 (4, 6, 9, 3, 16, 64, 1067, 372, 22)
+binary private points,rows,min/max private degree (50, 2262, 2076, 2169)
+reverse chain power 3 (6, 8, 27, 3, 64, 256, 5168, 1789, 72)

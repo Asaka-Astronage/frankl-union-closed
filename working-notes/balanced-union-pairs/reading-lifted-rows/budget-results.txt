@@ -1,0 +1,6 @@
+2 {'equal_support_settings': 1, 'families': 8, 'score_checks': 1}
+3 {'bottom_budgets': 6, 'budget_tests': 6, 'equal_support_settings': 36, 'fair_coverage_tests': 6, 'families': 90, 'positive_actual_coverage': 0, 'positive_fair_floor': 0, 'positive_signed_certificate': 0, 'score_checks': 27}
+4 {'bottom_budgets': 1158, 'budget_tests': 1536, 'equal_support_settings': 2448, 'fair_coverage_tests': 504, 'families': 4542, 'positive_actual_coverage': 96, 'positive_fair_floor': 0, 'positive_signed_certificate': 0, 'score_checks': 1098}
+5 {'bottom_budgets': 1114070, 'budget_tests': 1747500, 'equal_support_settings': 1118400, 'fair_coverage_tests': 167560, 'families': 2747402, 'positive_actual_coverage': 155280, 'positive_fair_floor': 0, 'positive_signed_certificate': 25080, 'score_checks': 265480}
+6 {'bottom_budgets': 29865, 'budget_tests': 59730, 'equal_support_settings': 36240, 'fair_coverage_tests': 59730, 'families': 203, 'positive_actual_coverage': 0, 'positive_fair_floor': 0, 'positive_signed_certificate': 0, 'score_checks': 36240}
+six or fewer physical data bits, product masks tested; sharp 1884 819

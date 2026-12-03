@@ -1,0 +1,22 @@
+physical points 2 {'families': 8}
+physical points 3 {'families': 90, 'product_settings': 126, 'with_overlap': 99, 'exclusive_one_rows': 171}
+physical points 4 {'families': 4542, 'product_settings': 9336, 'with_overlap': 8616, 'exclusive_one_rows': 24480}
+physical points 5 {'families': 2747402, 'product_settings': 2614305, 'with_overlap': 2585085, 'exclusive_one_rows': 13921675}
+chain2 t 1 words 2 {'downsets': 3, 'positive_min_overlap': 0, 'certificates': 1} max nearest nonempty ideal / min overlap 0
+chain2 t 2 words 4 {'downsets': 6, 'positive_min_overlap': 1, 'certificates': 7} max nearest nonempty ideal / min overlap 1
+chain2 t 3 words 8 {'downsets': 20, 'positive_min_overlap': 11, 'certificates': 49} max nearest nonempty ideal / min overlap 1
+chain2 t 4 words 16 {'downsets': 168, 'positive_min_overlap': 151, 'certificates': 503} max nearest nonempty ideal / min overlap 1
+chain3 t 1 words 3 {'downsets': 4, 'positive_min_overlap': 0, 'certificates': 3} max nearest nonempty ideal / min overlap 0
+chain3 t 2 words 9 {'downsets': 20, 'positive_min_overlap': 10, 'certificates': 62} max nearest nonempty ideal / min overlap 1
+chain3 t 3 words 27 {'downsets': 980, 'positive_min_overlap': 952, 'certificates': 4622} max nearest nonempty ideal / min overlap 1
+bottomless3 t 1 words 3 {'downsets': 5, 'positive_min_overlap': 1, 'certificates': 2} max nearest nonempty ideal / min overlap 1
+bottomless3 t 2 words 9 {'downsets': 48, 'positive_min_overlap': 38, 'certificates': 76} max nearest nonempty ideal / min overlap 2
+bottomless3 t 3 words 27 {'downsets': 15936, 'positive_min_overlap': 15908, 'certificates': 49202} max nearest nonempty ideal / min overlap 2
+bottomless4 t 1 words 4 {'downsets': 9, 'positive_min_overlap': 4, 'certificates': 3} max nearest nonempty ideal / min overlap 1
+bottomless4 t 2 words 16 {'downsets': 1194, 'positive_min_overlap': 1177, 'certificates': 1947} max nearest nonempty ideal / min overlap 3
+entropy inequality, d,t,menu size bound,all menus 2 3 7 127
+entropy inequality, d,t,menu size bound,all menus 3 3 3 2951
+two branches, t,words,zeros,overlap,error 1 5 4 1 1
+two branches, t,words,zeros,overlap,error 2 25 8 1 4
+two branches, t,words,zeros,overlap,error 3 125 16 1 8
+two branches, t,words,zeros,overlap,error 4 625 32 1 16

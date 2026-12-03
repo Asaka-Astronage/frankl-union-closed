@@ -1,0 +1,15 @@
+data points 1 closed top-containing alphabets 1 balanced ordered pairs 1 participating alphabets 1 integer schedules 2
+data points 2 closed top-containing alphabets 7 balanced ordered pairs 4 participating alphabets 4 integer schedules 10
+data points 3 closed top-containing alphabets 89 balanced ordered pairs 35 participating alphabets 29 integer schedules 104
+unmarked binary t=3 old common zeros: tags / least other 4 6 largest number of low traces in a cohort 2
+unmarked binary t=3 S,j,G,N,D,H,top extras,total,baseline deficit,error range 8 8 4 2 4 200 (9, 9) 254 4 (-200, -18) all row pairs
+unmarked binary t=4 old common zeros: tags / least other 4 6 largest number of low traces in a cohort 1
+unmarked binary t=4 S,j,G,N,D,H,top extras,total,baseline deficit,error range 16 16 4 2 4 400 (9, 9) 470 4 (-400, -18) all row pairs
+unmarked binary t=6 old common zeros: tags / least other 8 10 largest number of low traces in a cohort 3
+unmarked binary t=6 S,j,G,N,D,H,top extras,total,baseline deficit,error range 64 64 4 4 8 1600 (19, 9) 1796 8 (-1610, -28) factor checks
+reverse markers old common zeros: tags / least other 4 6 largest number of low traces in a cohort 2
+reverse markers S,j,G,N,D,H,top extras,total,baseline deficit,error range 24 32 16 2 4 9248 (33, 33) 9430 4 (-9248, -66) factor checks
+opposite 3-letter chains old common zeros: tags / least other 4 6 largest number of low traces in a cohort 2
+opposite 3-letter chains S,j,G,N,D,H,top extras,total,baseline deficit,error range 243 1024 7 2 4 65536 (15, 15) 66084 4 (-65536, -30) factor checks
+changing alphabet by marker old common zeros: tags / least other 4 6 largest number of low traces in a cohort 2
+changing alphabet by marker S,j,G,N,D,H,top extras,total,baseline deficit,error range 54 313 22 2 4 165577 (45, 45) 165867 4 (-165577, 45933) factor checks

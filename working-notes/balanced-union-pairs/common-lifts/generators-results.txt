@@ -1,0 +1,9 @@
+census 2 {'fair_min_pairs': 1, 'families': 8, 'positive_min_pairs': 0}
+census 3 {'fair_min_pairs': 9, 'families': 90, 'indispensable_two_hole_rows': 102, 'positive_min_pairs': 0, 'two_hole_rows': 102}
+census 4 {'fair_min_pairs': 60, 'families': 4542, 'indispensable_two_hole_rows': 8796, 'positive_min_pairs': 0, 'two_hole_rows': 10560}
+census 5 {'fair_min_pairs': 370, 'families': 2747402, 'indispensable_two_hole_rows': 8435700, 'positive_min_pairs': 0, 'two_hole_rows': 14154500}
+census 6 {'fair_min_pairs': 2265, 'families': 203, 'indispensable_two_hole_rows': 30, 'positive_min_pairs': 0, 'two_hole_rows': 450}
+old points 2 physical 4 graphs 16 required generator incidences 32
+old points 3 physical 6 graphs 4096 required generator incidences 24576
+cyclic repair: vertices,degree,edge count,score,residual 2814 30 42210 67553 115 sample spectra range 0.534915 0.735145
+explicit graph + 42-group correction: 1871 closed rows, 336 indispensable pair holes, score 1809
