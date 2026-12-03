@@ -126,3 +126,5 @@ A separate conditional transfer shows that an infinite sequence of fixed-width f
 [Working manuscripts, proofs, certificates, prior work and verification status](WORKING-NOTES.md)
 
 [Verified Hall and principal-ideal counterexamples, withdrawn variants, and priority corrections](finite-obstructions/)
+
+[Staircase manuscript v3, rank-six certificates and second-term bounds](frequency-ranks/staircase/README.md#rank-six-and-the-second-term) · [Finite mixed-union and entropy tests](working-notes/fiber-entropy/finite-probes/README.md)

@@ -27,3 +27,5 @@ Each entry links to its mathematical argument or computation. The notes record t
 - [一つの公平対・一つの共起率への帰着](working-notes/two-row-probes/stage-7/REDUCTION.md) · [資料](working-notes/two-row-probes/stage-7/) — 格B相当の部分結果。紙の作業草稿。個別に記載された有限検査・形式化のみを検証範囲とする。独立査読と主張全体の Lean 証明は未確認。先取性は未確定。
 
 [Numerical frequencies for cyclic three-point generators](working-notes/cyclic-generators/README.md)
+
+[Independent-sample bounds, rank-six enumeration, second term and v3](frequency-ranks/staircase/README.md#rank-six-and-the-second-term) · [Finite tests of restricted ranks and Shearer bounds](working-notes/fiber-entropy/finite-probes/README.md)

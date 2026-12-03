@@ -42,4 +42,4 @@ To check the finite constructions, run `python3 -B asymptotic/verify_rank.py` fr
 
 An independent enumeration recounts the equality classes (10 for $f_4$, 38 for $f_5$, and 10 for $f_5$ on support 8). [Independent checks](independent-checks/README.md)
 
-[Sharp fixed-support staircase, chain threshold, and exact rank-five certificate](staircase/README.md)
+[Fixed-support staircase, rank-five and rank-six certificates, and second-term threshold bounds](staircase/README.md)
