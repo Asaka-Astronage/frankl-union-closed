@@ -31,3 +31,5 @@ Each entry links to its mathematical argument or computation. The notes record t
 [Independent-sample bounds, rank-six enumeration, second term and v3](frequency-ranks/staircase/README.md#rank-six-and-the-second-term) · [Finite tests of restricted ranks and Shearer bounds](working-notes/fiber-entropy/finite-probes/README.md)
 
 [Second-term coefficient 3 and exact finite checks](frequency-ranks/staircase/second-term/README.md) · [Three reviewed lemmas on balanced union pairs](working-notes/balanced-union-pairs/README.md)
+
+[Five reviewed results on balanced union pairs](working-notes/balanced-union-pairs/README.md#further-reviewed-results) · [343-member counterexample to upward injection](finite-obstructions/two-point-injection/README.md) · [Minimax, entropy and compression identities](working-notes/compression-tests/README.md)

@@ -1,0 +1,3 @@
+closed left, arbitrary right 1 {'minimal certificates': 4, 'family pairs': 9, 'nonzero radius cases': 25, 'mask inequalities': 50}
+closed left, arbitrary right 2 {'minimal certificates': 28, 'family pairs': 195, 'nonzero radius cases': 1287, 'mask inequalities': 5148}
+closed left, arbitrary right 3 {'minimal certificates': 494, 'family pairs': 30855, 'nonzero radius cases': 432012, 'mask inequalities': 3456096}

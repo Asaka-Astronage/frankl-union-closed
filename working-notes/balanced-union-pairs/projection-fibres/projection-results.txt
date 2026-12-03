@@ -1,0 +1,11 @@
+full-support uniform 2 8 {'pairs': 2, 'distinct columns': 1} {'all': 1, 'monotone': 1} disjoint hits 1
+full-support uniform 3 90 {'pairs': 27, 'distinct columns': 18} {'all': 36, 'monotone': 33, 'monotone, not erasable': 12} disjoint hits 9
+full-support uniform 4 4542 {'pairs': 864, 'distinct columns': 738, 'negative': 48} {'all': 2952, 'monotone': 1908, 'nonconstant monotone': 324, 'monotone, not erasable': 1002, 'negative, monotone, oriented': 96, 'negative, nonmonotone': 144} disjoint hits 60
+six exactly fair 203 {'pairs': 3045, 'distinct columns': 2265} {'all': 36240, 'monotone': 36240, 'monotone, not erasable': 28830} disjoint hits 2265
+isotone full-support weights 1..3 2 75 all fair 6 {'pairs': 6, 'distinct columns': 3} {'all': 3, 'monotone': 3}
+isotone full-support weights 1..3 3 2930 all fair 15 {'pairs': 138, 'distinct columns': 96} {'all': 192, 'monotone': 168, 'monotone, not erasable': 54, 'nonconstant monotone': 42}
+visible masks 2 1 6
+visible masks 3 18 108
+visible masks 4 738 4428
+local fibre certificate three triples stable 1592 min 0 zero 1
+local fibre certificate two triples stable 2216 min -2 zero 40

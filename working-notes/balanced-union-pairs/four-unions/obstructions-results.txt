@@ -1,0 +1,4 @@
+star 1 n,a,j,leaves,matching,degree excess range 6 24 17 3 1 (4, 8)
+star 2 n,a,j,leaves,matching,degree excess range 12 168 77 45 1 (16, 84)
+star 3 n,a,j,leaves,matching,degree excess range 18 1200 317 441 1 (64, 620)
+abstract code 16 x 16, corner alphabet 8, decoder table sizes [64, 64, 64, 64]

@@ -1,0 +1,9 @@
+gadget q,n,m,j,lists both arms 2 12 11 57 22
+gadget q,n,m,j,lists both arms 3 30 24 280 600
+gadget q,n,m,j,lists both arms 4 72 53 1433 52470
+two actual probes, balanced catalogue {'pairs': 3660, 'roots': 56942, 'never recovered': 0}
+four good slots, two probes, unordered profile pairs 131328
+pure single-letter moves preserving band classification 112288
+typewise repair: types,width,reachable interval,actual holes,degree 2 3 (2230, 2812) 2697 22
+typewise repair: types,width,reachable interval,actual holes,degree 3 4 (4498, 6374) 6116 26
+typewise repair: types,width,reachable interval,actual holes,degree 4 5 (7522, 12700) 12293 34

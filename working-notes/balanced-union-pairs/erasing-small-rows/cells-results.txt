@@ -1,0 +1,9 @@
+full nonempty labelled closed arm pairs n = 1 9 {'rectangles': 11, 'finite rectangle bounds': 17}
+full nonempty labelled closed arm pairs n = 2 169 {'rectangles': 633, 'finite rectangle bounds': 1323}
+all full-support empty-free inputs n = 2 {'empty-free families': 4, 'tag pairs': 4}
+all full-support empty-free inputs n = 3 {'empty-free families': 45, 'tag pairs': 135}
+all full-support empty-free inputs n = 4 {'empty-free families': 2271, 'tag pairs': 13626}
+fair cube extra bits, arm, h, pairs, pairs sharing nonempty fresh zero row 1 8 8 64 16
+fair cube extra bits, arm, h, pairs, pairs sharing nonempty fresh zero row 2 16 16 256 112
+fair cube extra bits, arm, h, pairs, pairs sharing nonempty fresh zero row 4 64 64 4096 2800
+fair cube extra bits, arm, h, pairs, pairs sharing nonempty fresh zero row 6 256 256 65536 53872

@@ -1,0 +1,12 @@
+all actual cubes, private-pivot choices, nonempty assigned subsets 1 individual laws 5 {'pairs': 25, 'unpenalised fails': 3}
+all labelled equal-sized closed arms 1 {'pairs': 1, 'boxes larger than single-partner count': 1, 'distinct triples': 7, 'j<a': 0, 'max of two minimum cover numbers': 1, 'cover number >1 on both arms': 0, 'partial cover optima': 1}
+all actual cubes, private-pivot choices, nonempty assigned subsets 2 individual laws 37 {'pairs': 1369, 'unpenalised fails': 330}
+all labelled equal-sized closed arms 2 {'pairs': 35, 'boxes larger than single-partner count': 18, 'distinct triples': 232, 'j<a': 2, 'max of two minimum cover numbers': 2, 'cover number >1 on both arms': 9, 'partial cover optima': 62}
+all actual cubes, private-pivot choices, nonempty assigned subsets 3 individual laws 569 {'pairs': 323761, 'unpenalised fails': 97844}
+all labelled equal-sized closed arms 3 {'pairs': 2519, 'boxes larger than single-partner count': 1468, 'distinct triples': 53400, 'j<a': 150, 'max of two minimum cover numbers': 3, 'cover number >1 on both arms': 1629, 'partial cover optima': 7896}
+one-arm inequality, fixed labelled ground 1 {'families': 1, 'strict subhalf maximum': 0, 'optimal partial covers': 1}
+one-arm inequality, fixed labelled ground 2 {'families': 9, 'strict subhalf maximum': 0, 'optimal partial covers': 12}
+one-arm inequality, fixed labelled ground 3 {'families': 113, 'strict subhalf maximum': 0, 'optimal partial covers': 196}
+one-arm inequality, fixed labelled ground 4 {'families': 4943, 'strict subhalf maximum': 0, 'optimal partial covers': 12166}
+balanced reduced catalogue through seven data points {'pairs': 3660, 'boxes larger than single-partner count': 3227, 'distinct triples': 547463, 'j<a': 0, 'max of two minimum cover numbers': 4, 'cover number >1 on both arms': 3397, 'partial cover optima': 24164}
+six-point physical families, orbit multiplicities {'families': 203, 'twins': 780, '00 rows disjoint from a leaf': 18660, 'pairs': 2265, 'boxes larger than single-partner count': 225, 'distinct triples': 72135, 'j<a': 0, 'max of two minimum cover numbers': 1, 'cover number >1 on both arms': 0, 'partial cover optima': 2265}

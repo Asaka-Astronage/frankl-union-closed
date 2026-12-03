@@ -1,0 +1,10 @@
+all closed arm pairs, maximum common multipliers n = 1 9 {'windows': 18, 'nonempty projected leaf populations': 13, 'jointly erasable windows': 13, 'decoded triples': 27, 'multiple masks with both projected leaf populations': 4, 'equality with multiple masks': 3}
+all closed arm pairs, maximum common multipliers n = 2 169 {'windows': 676, 'nonempty projected leaf populations': 433, 'jointly erasable windows': 316, 'decoded triples': 2509, 'multiple masks with both projected leaf populations': 192, 'equality with multiple masks': 24}
+all closed arm pairs, maximum common multipliers n = 3 14641 {'windows': 117128, 'nonempty projected leaf populations': 86366, 'jointly erasable windows': 27542, 'multiple masks with both projected leaf populations': 41187, 'equality with multiple masks': 197}
+six-point physical windows {'windows': 36240, 'jointly erasable windows': 7410, 'nonempty projected leaf populations': 12480, 'short-mask support checks': 2265, 'multiple masks with both projected leaf populations': 6945, 'equality with multiple masks': 225}
+base star, leaf pairs with no extension of first output 1 9
+closed tag-balanced model b,fresh,a,h,leaves per arm,k(W) 1 2 96 68 48 4
+base star, leaf pairs with no extension of first output 2 2025
+closed tag-balanced model b,fresh,a,h,leaves per arm,k(W) 2 2 672 308 272 4
+base star, leaf pairs with no extension of first output 3 194481
+closed tag-balanced model b,fresh,a,h,leaves per arm,k(W) 3 1 2400 634 1032 2

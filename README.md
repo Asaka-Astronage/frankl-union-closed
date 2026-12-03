@@ -130,3 +130,5 @@ A separate conditional transfer shows that an infinite sequence of fixed-width f
 [Staircase manuscript v3, rank-six certificates and second-term bounds](frequency-ranks/staircase/README.md#rank-six-and-the-second-term) · [Finite mixed-union and entropy tests](working-notes/fiber-entropy/finite-probes/README.md)
 
 [The sharp second-term coefficient for the staircase threshold](frequency-ranks/staircase/second-term/README.md) · [Rank, Boolean intervals and partition reductions for balanced pairs](working-notes/balanced-union-pairs/README.md)
+
+[Five reviewed results on balanced union pairs](working-notes/balanced-union-pairs/README.md#further-reviewed-results) · [343-member counterexample to upward injection](finite-obstructions/two-point-injection/README.md) · [Minimax, entropy and compression identities](working-notes/compression-tests/README.md)

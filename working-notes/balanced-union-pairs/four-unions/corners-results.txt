@@ -1,0 +1,9 @@
+all arbitrary ordered nonempty families 1 {'pairs': 9, 'both active': 4, 'edge rectangles': 32}
+all arbitrary ordered nonempty families 2 {'pairs': 225, 'both active': 100, 'edge rectangles': 3200}
+all arbitrary ordered nonempty families 3 {'pairs': 65025, 'both active': 46656, 'edge rectangles': 6422528}
+equal absorbing, pure inputs 1 {'pairs': 1}
+equal absorbing, pure inputs 2 {'pairs': 9}
+equal absorbing, pure inputs 3 {'pairs': 161}
+equal absorbing, pure inputs 4 {'pairs': 17115, 'both active': 48, 'edge rectangles': 384}
+balanced catalogue {'pairs': 3660, 'both active': 3291, 'edge rectangles': 1424188}
+6-point physical, labelled multiplicities {'families': 203, 'twin tags': 780, 'pairs': 2265, 'both active': 225, 'edge rectangles': 345330}

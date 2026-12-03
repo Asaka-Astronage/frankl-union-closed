@@ -1,0 +1,9 @@
+all labelled nonempty union-closed families 1 {'families': 3, 'class products': 6, 'colliding tops': 0, 'max multiplicity': 1}
+all labelled nonempty union-closed families 2 {'families': 13, 'class products': 67, 'colliding tops': 2, 'max multiplicity': 3}
+all labelled nonempty union-closed families 3 {'families': 121, 'class products': 2017, 'colliding tops': 56, 'max multiplicity': 7}
+all labelled nonempty union-closed families 4 {'families': 4959, 'class products': 300372, 'colliding tops': 4338, 'max multiplicity': 15}
+model b, points, a, j, centres, typical leaves, distinct tops, all leaves, largest star, excess on U 1 6 24 17 1 1 1 7 4 (8, 11)
+dispersed rectangle b, actual axis sizes, largest fixed left axis 2 12 12 8
+model b, points, a, j, centres, typical leaves, distinct tops, all leaves, largest star, excess on U 2 12 178 85 3 27 9 53 32 (74, 88)
+dispersed rectangle b, actual axis sizes, largest fixed left axis 3 32 32 16
+model b, points, a, j, centres, typical leaves, distinct tops, all leaves, largest star, excess on U 3 18 1218 332 4 196 49 262 128 (602, 629)

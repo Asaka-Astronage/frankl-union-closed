@@ -1,0 +1,5 @@
+full P,Q,G n = 1 {'trace thresholds': 10, 'source and test families': 15, 'moment bounds': 90, 'nontrivial density bounds': 9}
+full P,Q,G n = 2 {'trace thresholds': 146, 'source and test families': 825, 'moment bounds': 7425, 'nontrivial density bounds': 994}
+all closed targets and partial multiplier tests n = 3 {'trace thresholds': 4883, 'source and test families': 8033, 'moment bounds': 96396, 'nontrivial density bounds': 18061}
+all trace fibres n = 4 {'families': 4959, 'trace thresholds': 731921}
+physical fair families n = 6 {'families': 203, 'tag pairs': 3045, 'twins': 780, 'source and test families': 6795, 'moment bounds': 101925, 'arm-zero incidences': 69240, 'arm-zero disjoint': 34950, 'nontrivial density bounds': 12150}

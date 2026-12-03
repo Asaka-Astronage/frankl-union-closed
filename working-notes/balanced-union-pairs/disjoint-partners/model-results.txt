@@ -1,0 +1,3 @@
+b,data points,arm,j,leaves per centre,m,distinct leaf unions: 1 10 21 45 8 66 20
+b,data points,arm,j,leaves per centre,m,distinct leaf unions: 2 36 137 161 64 298 544
+b,data points,arm,j,leaves per centre,m,distinct leaf unions: 3 134 1041 609 512 1650 16640

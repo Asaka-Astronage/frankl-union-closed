@@ -1,0 +1,14 @@
+exact product type, t 2 {'weighted cuts': 29, 'unequal entropy': 7, 'mixed words': 51, 'balanced data': 9}
+exact product type, t 3 {'weighted cuts': 41, 'unequal entropy': 16, 'mixed words': 152, 'balanced data': 4}
+exact product type, t 4 {'weighted cuts': 76, 'unequal entropy': 37, 'mixed words': 550, 'balanced data': 10}
+three-triple paper table order (#empty, #central singleton) then 0..3 leaf singletons
+(0, 0) [19, 19, 19, 15]
+(0, 1) [28, 22, 16, 13]
+(1, 0) [20, 13, 6, 2]
+(1, 1) [15, 9, 3, 0]
+scalar constants: kappa5 > 9/5, 0.49 < (31/32)^22 < 0.51
+contrast: q,h,a, largest arm fibre, top fibre 2 2 257 129 1
+contrast: q,h,a, largest arm fibre, top fibre 8 8 1028 132 1
+triple blocks: d, total rows, stuck rows, repeatable packet 1 20 1 10
+triple blocks: d, total rows, stuck rows, repeatable packet 2 98 3 30
+triple blocks: d, total rows, stuck rows, repeatable packet 3 610 9 90

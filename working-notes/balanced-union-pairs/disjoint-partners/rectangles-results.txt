@@ -1,0 +1,7 @@
+all nonempty union-closed pairs 1 {'integral partitions': 5, 'integral blocks': 6, 'pairs': 9, 'positive labels': 12, 'both axes nontrivial': 0}
+all nonempty union-closed pairs 2 {'integral partitions': 51, 'integral blocks': 91, 'pairs': 169, 'positive labels': 351, 'both axes nontrivial': 18}
+all nonempty union-closed pairs 3 {'integral partitions': 2583, 'integral blocks': 8161, 'pairs': 14641, 'positive labels': 54889, 'both axes nontrivial': 8754}
+balanced catalogue (one orientation) {'pairs': 3660, 'whole-table labels': 22846, 'centre pairs': 115838, 'trace pairs': 183168, 'positive labels': 220749, 'both axes nontrivial': 162}
+closed unbalanced model: width,arm,leaves,outputs,axis lengths 1 17 8 4 4
+closed unbalanced model: width,arm,leaves,outputs,axis lengths 2 129 64 16 16
+closed unbalanced model: width,arm,leaves,outputs,axis lengths 3 1025 512 64 64

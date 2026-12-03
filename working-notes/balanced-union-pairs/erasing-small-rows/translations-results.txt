@@ -1,0 +1,4 @@
+all closed arm pairs, common multipliers n = 1 {'pairs': 9, 'old triples': 14, 'extended triples': 15, 'strict increase': 1}
+all closed arm pairs, common multipliers n = 2 {'pairs': 169, 'old triples': 747, 'extended triples': 839, 'strict increase': 26}
+all closed arm pairs, common multipliers n = 3 {'pairs': 14641, 'old triples': 280267, 'extended triples': 331627, 'strict increase': 4241}
+physical fair non-twin tag pairs n = 6 {'pairs': 2265, 'old triples': 72135, 'extended triples': 114360, 'strict increase': 225}

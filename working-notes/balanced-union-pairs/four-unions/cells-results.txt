@@ -1,0 +1,3 @@
+all closed balanced ordered inputs, constants allowed; n 1 {'coordinate audits': 9, 'inputs': 1}
+all closed balanced ordered inputs, constants allowed; n 2 {'coordinate audits': 96, 'inputs': 8}
+all closed balanced ordered inputs, constants allowed; n 3 {'coordinate audits': 1065, 'inputs': 71}

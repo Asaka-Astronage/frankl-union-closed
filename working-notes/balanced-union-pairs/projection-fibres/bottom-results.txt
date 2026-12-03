@@ -1,0 +1,4 @@
+bottom information 2 {'Boolean cells': 1, 'orders': 1, 'equality': 1, 'multiple outputs': 0}
+bottom information 3 {'Boolean cells': 18, 'orders': 18, 'equality': 15, 'multiple outputs': 0}
+bottom information 4 {'Boolean cells': 570, 'orders': 1146, 'equality': 342, 'multiple outputs': 36}
+bottom information 6 {'Boolean cells': 2265, 'orders': 11160, 'equality': 11160, 'multiple outputs': 0}
