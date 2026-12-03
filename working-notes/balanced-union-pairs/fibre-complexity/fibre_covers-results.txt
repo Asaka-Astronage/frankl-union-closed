@@ -1,0 +1,12 @@
+fibre cover 1 {'pairs': 1, 'mixed support smaller than an arm': 0, 'word projections': 2, 'nontrivial fibre covering cost': 0, 'both sides all fibres single Boolean cubes': 2, 'private output entropy and positive cube capacity': 0, 'finite bounds': 6}
+fibre cover 2 {'pairs': 35, 'mixed support smaller than an arm': 8, 'word projections': 140, 'nontrivial fibre covering cost': 9, 'both sides all fibres single Boolean cubes': 131, 'private output entropy and positive cube capacity': 44, 'finite bounds': 396}
+fibre cover 3 {'pairs': 2519, 'mixed support smaller than an arm': 1200, 'word projections': 20152, 'nontrivial fibre covering cost': 6264, 'both sides all fibres single Boolean cubes': 13888, 'private output entropy and positive cube capacity': 13221, 'finite bounds': 55320}
+chain 2 1 coordinates 1 a 2 mixed 2 fibres 3
+chain 3 1 coordinates 2 a 3 mixed 4 fibres 8
+chain 4 1 coordinates 3 a 4 mixed 7 fibres 20
+chain 5 1 coordinates 4 a 5 mixed 11 fibres 48
+chain 6 1 coordinates 5 a 6 mixed 16 fibres 112
+chain 7 1 coordinates 6 a 7 mixed 22 fibres 256
+chain 8 1 coordinates 7 a 8 mixed 29 fibres 576
+chain 4 2 coordinates 6 a 16 mixed 49 fibres 400
+16-row factor: mixed size 121; log2(a)/block = 4

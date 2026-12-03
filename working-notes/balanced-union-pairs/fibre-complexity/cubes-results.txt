@@ -1,0 +1,15 @@
+cubes 1 9 {'root and system checks': 26, 'at least two disjoint systems': 0, 'rank ≥ 2 at root': 0, 'positive rank after every one-row deletion': 0, 'deletion masks with multiplicity': 52}
+three inputs 1 {'fibre and independent root': 24, 'eligible third rows': 0, 'third rows with further positive rank': 0}
+cubes 2 169 {'root and system checks': 1680, 'at least two disjoint systems': 628, 'rank ≥ 2 at root': 38, 'positive rank after every one-row deletion': 274, 'deletion masks with multiplicity': 5708}
+three inputs 2 {'fibre and independent root': 2484, 'eligible third rows': 260, 'third rows with further positive rank': 0}
+cubes 3 14641 {'root and system checks': 444342, 'at least two disjoint systems': 284496, 'rank ≥ 2 at root': 28332, 'positive rank after every one-row deletion': 151672, 'deletion masks with multiplicity': 5005688}
+three inputs 3 {'fibre and independent root': 1179060, 'eligible third rows': 226044, 'third rows with further positive rank': 17640}
+balanced witness 6 6 21 [6, 6, 6, 6, 6, 6, 6]
+all-on trace 1 necessary and sufficient classes 3
+all-on trace 2 necessary and sufficient classes 9
+all-on trace 3 necessary and sufficient classes 27
+round 13 pair: largest classes 6, after arm additions 7
+switching witness: all degrees 6, mixed size 16 (right fibre size, missing free axis, mixed size) by word [(3, 3, 6), (3, 2, 4)]
+R12 model 1 a 8 h 4 mean exposed rank 0.5
+R12 model 2 a 64 h 16 mean exposed rank 1.0
+R12 model 3 a 512 h 64 mean exposed rank 1.5

@@ -1,0 +1,3 @@
+transport 1 9 {'couplings': 24, 'conditioned on proper event': 6, 'positive maximal exposed rank': 2, 'off-axis balances': 27, 'strictly positive off-axis bound': 2, 'templates': 33, 'positive template lower bound': 2}
+transport 2 169 {'couplings': 1586, 'conditioned on proper event': 910, 'positive maximal exposed rank': 320, 'off-axis balances': 1521, 'strictly positive off-axis bound': 141, 'templates': 2795, 'positive template lower bound': 384}
+transport 3 14641 {'couplings': 102487, 'conditioned on proper event': 0, 'positive maximal exposed rank': 75345, 'templates': 380666, 'positive template lower bound': 129552, 'off-axis balances': 43923, 'strictly positive off-axis bound': 6975}

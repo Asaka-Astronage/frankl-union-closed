@@ -33,3 +33,7 @@ Each entry links to its mathematical argument or computation. The notes record t
 [Second-term coefficient 3 and exact finite checks](frequency-ranks/staircase/second-term/README.md) · [Three reviewed lemmas on balanced union pairs](working-notes/balanced-union-pairs/README.md)
 
 [Five reviewed results on balanced union pairs](working-notes/balanced-union-pairs/README.md#further-reviewed-results) · [343-member counterexample to upward injection](finite-obstructions/two-point-injection/README.md) · [Minimax, entropy and compression identities](working-notes/compression-tests/README.md)
+
+[Atom representatives, conditional information and the fibre-complexity bound](working-notes/balanced-union-pairs/README.md#atom-representatives-and-fibre-complexity)
+
+The [frequency-bound comparison](README.md) now includes the public Lean threshold of approximately 38.452126% and its relation to the two older estimates.

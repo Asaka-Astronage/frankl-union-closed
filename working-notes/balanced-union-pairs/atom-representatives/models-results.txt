@@ -1,0 +1,12 @@
+cube 1 nonempty upsets 2 Harris pairs 4
+cube 2 nonempty upsets 5 Harris pairs 25
+cube 3 nonempty upsets 19 Harris pairs 361
+cube 4 nonempty upsets 167 Harris pairs 27889
+counts 1 external bits 0 h,a 64 512 H rows per trace 64 private support per trace 37
+materialized 1152 rows; 977 hidden columns; degrees 576 1151 arm f,d,L 0.790547 2.669082 6.459629
+marker model single-atom comparisons {'one-atom tests': 84, 'one-atom strict loss': 12}
+counts 2 external bits 0 h,a 4096 262144 H rows per trace 4096 private support per trace 1369
+counts 3 external bits 1 h,a 262144 134217728 H rows per trace 131072 private support per trace 50653
+counts 5 external bits 2 h,a 1073741824 35184372088832 H rows per trace 268435456 private support per trace 69343957
+counts 9 external bits 4 h,a 18014398509481984 2417851639229258349412352 H rows per trace 1125899906842624 private support per trace 129961739795077
+critical ambiguity coefficient >= 17/829656 flat case shared entropy > (1/2) log a

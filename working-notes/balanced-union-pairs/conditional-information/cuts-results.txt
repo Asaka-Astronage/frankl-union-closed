@@ -1,0 +1,8 @@
+tagged 2 {'families': 8, 'tag pairs': 1, 'h<a': 0, 'all fair pairs': 1, 'cuts': 1, 'avoidance checks': 2, 'downward denominator smaller': 0}
+tagged 3 {'families': 90, 'tag pairs': 18, 'h<a': 0, 'all fair pairs': 9, 'cuts': 42, 'avoidance checks': 60, 'downward denominator smaller': 0}
+tagged 4 {'families': 4542, 'tag pairs': 738, 'h<a': 48, 'all fair pairs': 60, 'cuts': 4770, 'avoidance checks': 5772, 'downward denominator smaller': 120, 'simultaneous masks': 192, 'opponent increases observations': 0, 'remaining collision': 0}
+tagged 5 {'families': 2747402, 'tag pairs': 211830, 'h<a': 20700, 'all fair pairs': 370, 'cuts': 4227790, 'avoidance checks': 4865560, 'downward denominator smaller': 152400, 'simultaneous masks': 254320, 'opponent increases observations': 13980, 'remaining collision': 39780}
+tagged 6 {'families': 203, 'tag pairs': 2265, 'h<a': 0, 'all fair pairs': 2265, 'cuts': 83295, 'avoidance checks': 112320, 'downward denominator smaller': 22800, 'simultaneous masks': 36000, 'opponent increases observations': 0, 'remaining collision': 0}
+ordered arm pairs 1 9 {'cuts': 27, 'independent entropy checks': 27, 'avoidance checks': 48, 'downward denominator smaller': 6, 'sequential selector checks': 162, 'positive selector loss': 10}
+ordered arm pairs 2 169 {'cuts': 1521, 'independent entropy checks': 1521, 'avoidance checks': 2574, 'downward denominator smaller': 494, 'sequential selector checks': 9126, 'positive selector loss': 1680}
+ordered arm pairs 3 14641 {'cuts': 395307, 'independent entropy checks': 395307, 'avoidance checks': 683166, 'downward denominator smaller': 144716, 'sequential selector checks': 2371842, 'positive selector loss': 828216}

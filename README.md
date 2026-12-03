@@ -47,6 +47,8 @@ Every finite union-closed family containing a nonempty member has a point in str
 
 Earlier Lean proofs give the strict bound of 38.447358%. The Lean sources prove the result for all finite families, with no bound on the ground size. A separate project formalizes the earlier strict bound of 38.4462%, with a challenge statement and checkable solution. [38.447358% proof and reproduction](palomar-frankl384/REFINED.md) · [38.4462% Lean project](palomar-frankl384/README.md)
 
+For comparison, Galuisss gives a Lean theorem for the same class of finite families, with strict frequency threshold $c_*+0.001636$, or approximately **38.452126%**. This implies the historical 38.4462% and 38.447358% bounds above. The current 38.50905% threshold is higher. Publication priority is undetermined. [Lean theorem and numerical enclosure](https://github.com/Galuisss/frankl-verification/blob/14c879b343409e44bdc7128fb42756f1dab1cc56/README.md#frequent-elements-in-union-closed-families)
+
 The working paper for the 38.50905% bound includes two independent rational replays of the finite certificate. Expert peer review is pending. [Working paper and replay code](frequency-3850905-draft/README.md)
 
 ## Union entropy under a fixed point-frequency cap
@@ -132,3 +134,5 @@ A separate conditional transfer shows that an infinite sequence of fixed-width f
 [The sharp second-term coefficient for the staircase threshold](frequency-ranks/staircase/second-term/README.md) · [Rank, Boolean intervals and partition reductions for balanced pairs](working-notes/balanced-union-pairs/README.md)
 
 [Five reviewed results on balanced union pairs](working-notes/balanced-union-pairs/README.md#further-reviewed-results) · [343-member counterexample to upward injection](finite-obstructions/two-point-injection/README.md) · [Minimax, entropy and compression identities](working-notes/compression-tests/README.md)
+
+[Atom representatives, conditional information and the fibre-complexity bound](working-notes/balanced-union-pairs/README.md#atom-representatives-and-fibre-complexity)

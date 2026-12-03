@@ -1,0 +1,6 @@
+weighted noise tests 1 24 both costs positive 6
+weighted noise tests 2 258 both costs positive 160
+weighted noise tests 3 24198 both costs positive 22426
+flat model 1 rows 24 a,h,L 8 4 1.0
+flat model 2 rows 160 a,h,L 64 16 2.0
+flat model 3 rows 1152 a,h,L 512 64 3.0

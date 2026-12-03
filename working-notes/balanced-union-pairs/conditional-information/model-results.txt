@@ -1,0 +1,10 @@
+before free factor D,A,B,H,mixed: 32 512 512 32 51 extra points per arm 461
+all designated degrees after free factor 4352 auxiliary marker degree 8696
+conditional entropy of charged bit (t=1) 0.2840649425405261
+nonempty subfamilies of 19 patterns 524287
+tensor 1 h 256 a 4096 split lower bound 1385/4 actual mixed 408
+tensor 2 h 65536 a 16777216 split lower bound 1918225/16 actual mixed 166464
+tensor 3 h 16777216 a 68719476736 split lower bound 2656741625/64 actual mixed 67917312
+tensor 8 h 18446744073709551616 a 79228162514264337593543950336 split lower bound 13539361599044606437890625/65536 actual mixed 767858691933644783616
+all-degree control 1 D,H 4 arm 8 actual mixed 16 cut choices 16
+all-degree control 2 D,H 16 arm 64 actual mixed 256 cut choices 256

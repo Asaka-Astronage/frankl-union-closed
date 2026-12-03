@@ -1,0 +1,7 @@
+2 {'pairs': 1, 'several minima': 0, 'all cuts': 2} smallest witness so far None
+3 {'pairs': 1, 'several minima': 0, 'all cuts': 4} smallest witness so far None
+4 {'pairs': 9, 'several minima': 1, 'all cuts': 80, 'one arbitrarily chosen pair per trace insufficient': 0} smallest witness so far None
+5 {'pairs': 13, 'several minima': 4, 'all cuts': 304, 'one arbitrarily chosen pair per trace insufficient': 0} smallest witness so far None
+6 {'pairs': 83, 'several minima': 57, 'all cuts': 4888, 'one arbitrarily chosen pair per trace insufficient': 39} smallest witness so far (7, 6, (5, 6, 7, 11, 15, 127), (56, 80, 96, 112, 120, 127), 8, (59, 61, 62, 85, 86, 91, 101, 102, 107))
+7 {'pairs': 557, 'several minima': 303, 'all cuts': 53104, 'one arbitrarily chosen pair per trace insufficient': 68} smallest witness so far (7, 6, (5, 6, 7, 11, 15, 127), (56, 80, 96, 112, 120, 127), 8, (59, 61, 62, 85, 86, 91, 101, 102, 107))
+8 {'pairs': 2996, 'several minima': 1235, 'all cuts': 320400, 'one arbitrarily chosen pair per trace insufficient': 443} smallest witness so far (7, 6, (5, 6, 7, 11, 15, 127), (56, 80, 96, 112, 120, 127), 8, (59, 61, 62, 85, 86, 91, 101, 102, 107))

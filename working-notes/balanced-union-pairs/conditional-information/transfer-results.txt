@@ -1,0 +1,7 @@
+1 {'five-input cuts': 9, 'equal-sized admissible pairs': 1, 'per-arm transfer checks': 6, 'all complementary cuts': 2, 'ordered overlap checks': 3, 'positive overlap': 1}
+2 {'five-input cuts': 117, 'equal-sized admissible pairs': 16, 'per-arm transfer checks': 288, 'all complementary cuts': 64, 'ordered overlap checks': 160, 'positive overlap': 53}
+3 {'five-input cuts': 3267, 'equal-sized admissible pairs': 296, 'per-arm transfer checks': 15984, 'all complementary cuts': 2368, 'ordered overlap checks': 11248, 'positive overlap': 4914}
+tracewise meet 1 {'cuts': 27, 'more private words from multiple input pairs': 0, 'improve over two fixed-mask directions and product': 1} first nonempty cuts None
+tracewise meet 2 {'cuts': 1521, 'more private words from multiple input pairs': 8, 'improve over two fixed-mask directions and product': 168} first nonempty cuts ((1,), (1,), 2, 1, '1/2', '1', 1)
+strict multi-pair, exactly balanced arms 3 (0, 1, 3, 7) (0, 4, 6, 7) 5 2 6 7
+tracewise meet 3 {'cuts': 395307, 'more private words from multiple input pairs': 8022, 'improve over two fixed-mask directions and product': 75819, 'example': 1} first nonempty cuts ((1,), (1,), 6, 1, '1/4', '1', 1)

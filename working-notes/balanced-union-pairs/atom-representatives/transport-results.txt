@@ -1,0 +1,6 @@
+2 1 exact labels False {'all': 169, 'uniform mask bound applies': 129, 'applies with exterior information': 54}
+2 1 exact labels True {'all': 169, 'uniform mask bound applies': 139, 'applies with exterior information': 70}
+3 1 exact labels False {'all': 14641, 'uniform mask bound applies': 10459, 'applies with exterior information': 8812}
+3 1 exact labels True {'all': 14641, 'uniform mask bound applies': 12127, 'applies with exterior information': 10822}
+3 3 exact labels False {'all': 14641, 'uniform mask bound applies': 10915, 'applies with exterior information': 7509}
+3 3 exact labels True {'all': 14641, 'uniform mask bound applies': 13237, 'applies with exterior information': 10260}
