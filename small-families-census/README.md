@@ -39,3 +39,5 @@ python3 run_longrun.py . --summary
 ~~~
 
 The full run took about 1.5 hours with three worker processes.
+
+[Four ambient labels, including unused labels: code and diagrams](four-labels/README.md)

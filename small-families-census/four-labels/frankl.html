@@ -1,0 +1,104 @@
+<title>和集合で閉じた族の図鑑</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: explainer strip on top, then a card grid of small families drawn as 0/1 tiles */
+:root{
+  --bg:#fbf6f8; --card:#ffffff; --fg:#22161d; --muted:#7a6670; --on:#d93a72; --off:#f1e4ea; --pair:#2f6bff; --half:#13a36b; --line:#ead9e1;
+  --display:"M PLUS Rounded 1c","Hiragino Maru Gothic ProN",system-ui,sans-serif; --num:"Space Grotesk",ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#171116; --card:#221a20; --fg:#f6eef2; --muted:#b39daa; --on:#ff6c9b; --off:#3a2c34; --pair:#7ea2ff; --half:#3ddc97; --line:#3a2c34; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#171116; --card:#221a20; --fg:#f6eef2; --muted:#b39daa; --on:#ff6c9b; --off:#3a2c34; --pair:#7ea2ff; --half:#3ddc97; --line:#3a2c34; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--display);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px}
+.wrap{max-width:900px;margin:0 auto;display:grid;gap:18px}
+h1{margin:0;font-size:clamp(22px,5vw,34px);text-wrap:balance}
+h2{margin:0;font-size:clamp(17px,3.6vw,22px)}
+p{margin:0;line-height:1.7;max-width:65ch}
+.box{background:var(--card);border-radius:14px;padding:16px;display:grid;gap:12px}
+.strip{display:flex;gap:3px;align-items:center}
+.t{width:26px;height:26px;border-radius:6px;display:grid;place-items:center;font-family:var(--num);font-size:12px;font-weight:700}
+.t.on{background:var(--on);color:#fff}.t.off{background:var(--off);color:var(--muted)}
+.lbl{font-family:var(--num);font-size:13px;color:var(--muted);min-width:70px}
+.flip{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.arrow{font-size:22px;color:var(--pair)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.card{background:var(--card);border-radius:14px;padding:12px;display:grid;gap:8px;min-width:0}
+.card h3{margin:0;font-size:14px;font-family:var(--num)}
+.rows{display:grid;gap:3px}
+.row{display:flex;gap:3px;align-items:center}
+.row .t{width:22px;height:22px;font-size:11px}
+.row .tag{font-size:11px;color:var(--pair);font-family:var(--num);margin-left:4px}
+.freq{display:flex;gap:3px;margin-top:4px}
+.freq .f{width:22px;font-family:var(--num);font-size:10px;text-align:center;color:var(--muted)}
+.bar{width:22px;height:34px;background:var(--off);border-radius:4px;position:relative;overflow:hidden}
+.bar i{position:absolute;left:0;right:0;bottom:0;background:var(--on)}
+.bar b{position:absolute;left:0;right:0;bottom:50%;border-top:2px dashed var(--half)}
+.note{font-size:13px;color:var(--muted)}
+.key{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted)}
+</style>
+
+<div class="wrap">
+  <h1>和集合で閉じた族の図鑑</h1>
+
+  <section class="box">
+    <h2>集合を 0/1 の並びで描く</h2>
+    <p>台が {1,2,3,4} のとき、集合は「その要素を含むか」の4マスで描けます。ピンクが含む（1）、薄い色が含まない（0）。</p>
+    <div class="strip"><span class="lbl">{1,3}</span><span class="t on">1</span><span class="t off">2</span><span class="t on">3</span><span class="t off">4</span></div>
+  </section>
+
+  <section class="box">
+    <h2>「ぴったり裏返し」＝補集合</h2>
+    <p>全部のマスの 0 と 1 をひっくり返したものです。{1,3} の裏返しは {2,4}。「ほぼ裏返し」は、ひっくり返したあと数マスだけずれているものです。</p>
+    <div class="flip">
+      <div class="strip"><span class="lbl">{1,3}</span><span class="t on">1</span><span class="t off">2</span><span class="t on">3</span><span class="t off">4</span></div>
+      <span class="arrow">⇄</span>
+      <div class="strip"><span class="lbl">{2,4}</span><span class="t off">1</span><span class="t on">2</span><span class="t off">3</span><span class="t on">4</span></div>
+    </div>
+    <p><b>なぜ裏返しが戻れば勝ちか。</b> 族の全メンバーについて裏返しもメンバーなら、メンバーは「S と S の裏返し」のペアに分かれます。どの要素も、各ペアのちょうど片方に入る。だから<b>どの要素もちょうど半分</b>のメンバーに入り、予想の「半分以上」が成り立ちます。研究で必要なのは全部ではなく「一定の割合のメンバーで、裏返しも入っている」ことで、それでも反例は超巨大でないといけなくなります。</p>
+  </section>
+
+  <section class="box">
+    <h2>台4点で「ちょうど半分」になる族、全11種</h2>
+    <p>台 {1,2,3,4} の上の和集合で閉じた族は 4,958 個あり、そのうち一番出現の多い要素でもちょうど半分、という「ぎりぎりの族」は 51 個、要素の並べ替えで同じものをまとめると 11 種です（空集合も1メンバーと数える）。全部、ベキ集合（全部の組み合わせ）を部品にした形です。下の棒は各要素の出現割合、緑の点線が半分。</p>
+    <div class="key"><span><b style="color:var(--pair)">⇄</b> 裏返しもメンバーに入っている集合</span></div>
+  </section>
+
+  <div class="grid" id="tight"></div>
+
+  <section class="box">
+    <h2>比べる用：ぎりぎりでない族</h2>
+    <p>階段状に大きくなる族（鎖）。要素1は5メンバー中5個に入り、出現割合は 100%。和集合で閉じた族は、ふつうはこのように半分よりずっと偏ります。予想が難しいのは、「全員が半分ぎりぎり」に近い族がありうるかどうかです。</p>
+  </section>
+  <div class="grid" id="loose"></div>
+  <p class="note">数え方: 台 {1,2,3,4} の全 2<sup>16</sup> 通りの族を総当たりで調べました。図の左のマスが要素1。</p>
+</div>
+
+<script>
+const TIGHT=[[0,1],[0,3],[0,7],[0,15],[0,1,2,3],[0,1,6,7],[0,1,14,15],[0,3,12,15],[0,1,2,3,4,5,6,7],[0,1,2,3,12,13,14,15],[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]];
+const LOOSE=[[0,1,3,7,15]];
+const n=4, U=15;
+function card(S,title){
+  const c=document.createElement('div'); c.className='card';
+  const h=document.createElement('h3'); h.textContent=title; c.append(h);
+  const rows=document.createElement('div'); rows.className='rows';
+  const set=new Set(S);
+  [...S].sort((a,b)=>pc(a)-pc(b)||a-b).forEach(s=>{
+    const r=document.createElement('div'); r.className='row';
+    for(let i=0;i<n;i++){const t=document.createElement('span'); t.className='t '+((s>>i)&1?'on':'off'); t.textContent=i+1; r.append(t);}
+    if(set.has(U^s)){const g=document.createElement('span'); g.className='tag'; g.textContent='⇄'; r.append(g);}
+    rows.append(r);
+  });
+  c.append(rows);
+  const fq=document.createElement('div'); fq.className='freq';
+  for(let i=0;i<n;i++){const k=S.filter(s=>(s>>i)&1).length;
+    const w=document.createElement('div'); w.style.display='grid'; w.style.gap='2px';
+    const b=document.createElement('div'); b.className='bar'; const ii=document.createElement('i'); ii.style.height=(k/S.length*100)+'%'; b.append(ii,document.createElement('b'));
+    const f=document.createElement('div'); f.className='f'; f.textContent=k+'/'+S.length; w.append(b,f); fq.append(w);}
+  c.append(fq); return c;
+}
+function pc(x){let c=0;while(x){c+=x&1;x>>=1}return c}
+const tg=document.getElementById('tight'); TIGHT.forEach((S,i)=>tg.append(card(S,'#'+(i+1)+'　メンバー '+S.length+' 個')));
+const lg=document.getElementById('loose'); LOOSE.forEach(S=>lg.append(card(S,'鎖　メンバー '+S.length+' 個')));
+</script>
