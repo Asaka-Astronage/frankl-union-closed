@@ -41,3 +41,5 @@ Thus the assertion that every sequence with $|F|\to\infty$ has $\liminf f_k(F)\g
 To check the finite constructions, run `python3 -B asymptotic/verify_rank.py` from this directory.
 
 An independent enumeration recounts the equality classes (10 for $f_4$, 38 for $f_5$, and 10 for $f_5$ on support 8). [Independent checks](independent-checks/README.md)
+
+[Sharp fixed-support staircase, chain threshold, and exact rank-five certificate](staircase/README.md)

@@ -1,0 +1,28 @@
+degree<=2 essential=1 orbits=2 anchor_partner_pairs=4
+  increasing_orbits 1 max_weight_times_2^d 2 labelled_on_essential_cube 2
+degree<=2 essential=2 orbits=6 anchor_partner_pairs=8
+  increasing_orbits 2 max_weight_times_2^d 4 labelled_on_essential_cube 8
+degree<=2 essential=3 orbits=9 anchor_partner_pairs=42
+  increasing_orbits 1 max_weight_times_2^d 4 labelled_on_essential_cube 29
+degree<=2 essential=4 orbits=6 anchor_partner_pairs=58
+  increasing_orbits 0 max_weight_times_2^d 4 labelled_on_essential_cube 37
+degree<=2 essential=5 orbits=0 anchor_partner_pairs=8
+  increasing_orbits 0 max_weight_times_2^d 0 labelled_on_essential_cube 0
+degree<=3 essential=1 orbits=2 anchor_partner_pairs=4
+  increasing_orbits 1 max_weight_times_2^d 4 labelled_on_essential_cube 2
+degree<=3 essential=2 orbits=6 anchor_partner_pairs=8
+  increasing_orbits 2 max_weight_times_2^d 8 labelled_on_essential_cube 8
+degree<=3 essential=3 orbits=28 anchor_partner_pairs=84
+  increasing_orbits 5 max_weight_times_2^d 8 labelled_on_essential_cube 90
+degree<=3 essential=4 orbits=146 anchor_partner_pairs=1708
+  increasing_orbits 6 max_weight_times_2^d 8 labelled_on_essential_cube 2062
+degree<=3 essential=5 orbits=500 anchor_partner_pairs=22150
+  increasing_orbits 1 max_weight_times_2^d 7 labelled_on_essential_cube 36899
+degree<=3 essential=6 orbits=265 anchor_partner_pairs=27070
+  increasing_orbits 0 max_weight_times_2^d 8
+degree<=3 essential=7 orbits=41 anchor_partner_pairs=2270
+  increasing_orbits 0 max_weight_times_2^d 8
+degree<=3 essential=8 orbits=6 anchor_partner_pairs=160
+  increasing_orbits 0 max_weight_times_2^d 8
+degree<=3 essential=9 orbits=0 anchor_partner_pairs=8
+  increasing_orbits 0 max_weight_times_2^d 0

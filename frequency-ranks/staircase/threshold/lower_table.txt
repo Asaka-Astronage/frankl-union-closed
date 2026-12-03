@@ -1,0 +1,9 @@
+k  last_certified_b  first_unresolved_b
+5 5 6
+6 8 9
+7 13 14
+8 24 25
+9 41 42
+10 71 72
+11 127 128
+12 232 233

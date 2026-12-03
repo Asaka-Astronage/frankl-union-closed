@@ -118,3 +118,11 @@ A separate conditional transfer shows that an infinite sequence of fixed-width f
 | frankl-14-publication.zip | a97f4a705a7096aa44dfa7e240707db60f2c4550a3043382504cb48265c4a634 |
 | frankl-lean-reductions.zip | efd0ad4c0a5c70fec032222f2534a01d6aec40d471f51469650ccf6a9c006e42 |
 | frankl-symmetry-publication.zip | 73bc1e80f80e040c742749387471ea71d425304c5b1645af256b90a442757db3 |
+
+## Fixed-support frequency and transversal results
+
+[Sharp staircase and rank-five certificate](frequency-ranks/staircase/) · [Weighted ground-set and support-size bounds](weighted-min-condition/ground-set-size.ja.md) · [Fractional transversal counterexamples](fractional-transversals/) · [Two-point avoidance and its six-point census](two-point-avoidance/REPORT.md)
+
+[Working manuscripts, proofs, certificates, prior work and verification status](WORKING-NOTES.md)
+
+[Verified Hall and principal-ideal counterexamples, withdrawn variants, and priority corrections](finite-obstructions/)

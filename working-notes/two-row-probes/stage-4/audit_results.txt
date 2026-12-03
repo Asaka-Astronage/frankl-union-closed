@@ -1,0 +1,22 @@
+maximal h diagonal 1 7/15
+maximal h diagonal 2 3/5
+maximal h diagonal 3 4/5
+Boolean / twins / strict gap even for two probes: OK
+independent binomial sum A (12, 20, 16384, 80) upper ceil / 10^9 410495245
+independent binomial sum B (6, 9, 256, 26) upper ceil / 10^9 497875645
+independent binomial sum B (12, 8, 1024, 80) upper ceil / 10^9 487701416
+independent binomial sum B (64, 12, 8192, 512) upper ceil / 10^9 497384855
+actual product A rows 256 q 18 all probes agree; optimized eigenvalue 0.8993225835811253
+actual product B rows 625 q 18 all probes agree; optimized eigenvalue 0.7832883712586295
+two-probe witnesses 4958 labelled families with nonempty ground; 18330 coordinates; birth graph equals local mixing graph throughout
+Cross-checking all scored proposals against the full-column integer matrix.
+control 10 38 0.496101365 (0.5789473684210527, 38)
+hill 10 302 (0.5373134328358209, 67) generators (1, 2, 4, 8, 16, 383, 576, 767)
+control 11 39 0.485821022 (0.5897435897435898, 39)
+hill 11 308 (0.5571428571428574, 70) generators (2, 4, 8, 16, 28, 257, 959, 1023, 1024, 1055, 1535, 1919)
+control 12 40 0.476775148 (0.6, 40)
+hill 12 314 (0.5507246376811601, 69) generators (1, 8, 16, 132, 256, 1983, 2050, 2495, 3071, 3967)
+control 13 41 0.469350884 (0.6097560975609756, 41)
+hill 13 293 (0.5571428571428575, 70) generators (1, 2, 4, 16, 288, 2056, 4095, 6143, 7135, 7551, 8063)
+control 14 42 0.463665087 (0.6190476190476191, 42)
+hill 14 296 (0.563380281690141, 71) generators (1, 2, 4, 8, 16, 4096, 13727, 14335, 15359, 15743, 15871, 16127, 16319)

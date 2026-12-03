@@ -1,0 +1,21 @@
+3-cube all face/subset pairs: 173056 oriented certificate tests: 150
+rare-point control 10 old mean 509/1026 Lambda2 11/19 union-closed one-bit flips 0
+rare-point control 11 old mean 2861/5889 Lambda2 23/39 union-closed one-bit flips 0
+rare-point control 12 old mean 3223/6760 Lambda2 3/5 union-closed one-bit flips 0
+rare-point control 13 old mean 3637/7749 Lambda2 25/41 union-closed one-bit flips 0
+rare-point control 14 old mean 587/1266 Lambda2 13/21 union-closed one-bit flips 0
+sharp example 1 3 M 384 c 1/6 Delta 1/2 eta 1/3 Lambda2 29/48
+sharp example 1 4 M 1536 c 1/6 Delta 3/8 eta 1/4 Lambda2 61/96
+14-point certificates: two faces 3905/6144 previous missing-edge bound 19/36
+sharp example 1 5 M 6144 c 1/6 Delta 1/4 eta 1/6 Lambda2 125/192
+sharp example 2 3 M 40960 c 1/10 Delta 1 eta 4/5 Lambda2 51/80
+reflection 1 2 0 M 30 p* 5/6 h 3/5
+reflection 1 2 1 M 30 p* 5/6 h 0
+all direction-labelled signed edges matched: 60
+reflection 5 5 0 M 50688 p* 5/8 h 31/33
+reflection 5 5 1 M 50688 p* 32/33 h 0
+all direction-labelled signed edges matched: 348288
+two-arm excess 0, majority length 1 full excess 0
+two-arm excess 0, majority length 3 full excess 1/6
+two-arm excess 0, majority length 5 full excess 7/24
+search: all 9000 proposals replayed, every distinct pair checked; 15 best/budget cases expanded and two-probe matrices diagonalized

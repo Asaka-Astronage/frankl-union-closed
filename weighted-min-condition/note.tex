@@ -2,7 +2,6 @@
 \usepackage[T1]{fontenc}
 \usepackage{amssymb,booktabs}
 \usepackage[letterpaper,textwidth=6.4in,textheight=9.05in,centering]{geometry}
-\usepackage[hidelinks]{hyperref}
 \setlength{\emergencystretch}{1.2em}
 \newtheorem{theorem}{Theorem}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -16,7 +15,6 @@ For an inclusion-monotone law on a finite union-closed family with ground set $X
 \end{abstract}
 \maketitle
 \pagestyle{plain}
-\raggedbottom
 
 
 \section{Monotone weights and finite witnesses}
@@ -58,8 +56,6 @@ In Regime II the weight of a union must be at least the power mean of the two in
 
 Estereg's Theorem A gives the equivalence at $c=1/2$, and Theorem B gives equality of the constants under attainment~\cite{Estereg}. The argument above also works when the empty set is allowed as a member and when the infimum is unattained. To compare the conventions, take a family $H$ of size $b$ containing both the empty set and a nonempty member. Deleting the unique empty member of $H^m$ preserves union-closure and multiplies every coordinate frequency by $b^m/(b^m-1)\to1$. Hence both conventions give the same ordinary infimum.
 
-Fritz's Polymath11 comment gives the upper-level-set decomposition for monotone weights. The proof here applies it to the product law and selects a single level by the mean-square estimate. \href{https://gowers.wordpress.com/2016/02/13/func3-further-strengthenings-and-variants/\#comment-154704}{Fritz's comment}.
-
 The qualitative equality also follows in a few lines from Csisz\'ar's 1984 conditional limit theorem~\cite{Csiszar}. On the positive support let $U$ be uniform and $f=\log P$. Condition $U^{\otimes k}$ on $k^{-1}\sum_i f(A_i)\ge\mathbb E_P f$. This is the uniform law on a symmetric up-set. Among laws $Q$ with $\mathbb E_Q f\ge\mathbb E_P f$, the unique minimizer of relative entropy to $U$ is $P$, since
 \[
 D(Q\Vert U)-D(P\Vert U)=D(Q\Vert P)+\mathbb E_Q f-\mathbb E_P f .
@@ -68,7 +64,7 @@ For nonconstant $f$ the half-space contains laws satisfying the inequality stric
 
 \section{The half-frequency threshold on small ground sets}
 
-Here $w:2^{[n]}\to[0,\infty)$ has $w(\varnothing)=0$ and $W=\sum_A w(A)>0$. It is \emph{admissible} if $w(A\cup B)\ge\min\{w(A),w(B)\}$ for all $A,B$. Equivalently, each positive superlevel family is union-closed. Write $\delta(w)=\delta(w/W)$, $\Theta(n)=\inf_w\delta(w)$ over admissible weights, and $n^*=\min\{n:\Theta(n)<1/2\}$. \href{https://arxiv.org/abs/2609.25101}{Wang} proved that this condition permits arbitrarily small maximum frequency when ground-set size is unrestricted. Eriksson obtained $4\le n^*\le15$~\cite[\S7]{Eriksson}.
+Here $w:2^{[n]}\to[0,\infty)$ has $w(\varnothing)=0$ and $W=\sum_A w(A)>0$. It is \emph{admissible} if $w(A\cup B)\ge\min\{w(A),w(B)\}$ for all $A,B$. Equivalently, each positive superlevel family is union-closed. Write $\delta(w)=\delta(w/W)$, $\Theta(n)=\inf_w\delta(w)$ over admissible weights, and $n^*=\min\{n:\Theta(n)<1/2\}$. Eriksson obtained $4\le n^*\le15$~\cite[\S7]{Eriksson}.
 
 \begin{theorem}[Small ground sets]
 The smallest ground-set size with $\Theta(n)<1/2$ is $n^*=8$. More precisely, $\Theta(4)=8/15$, $\Theta(5)=16/31$, $\Theta(7)\ge1/2$, and an admissible integer weight on eight points gives $\Theta(8)\le84/169$.
@@ -154,6 +150,8 @@ For $\max I=j$ and $i<j$ absent from $I$, adjoining $i$ changes this count by a 
 Under the uniform law on class $j$, put $p_{ij}=\Pr(i\in I)$. Pairing tag patterns that differ at $i$ gives $p_{ij}\le2^{-(j-i)}$ for $i<j$. Also $p_{ii}=1$ and $p_{ij}=0$ for $i>j$, so $\sum_jp_{ij}\le2$. This bounds the total frequency of tag $t_i$ by $2/L$. A point in $B_{ik}$ occurs with probability at most $p_{ij}+p_{kj}/2$ in class $j$, since it lies in half the subsets of a free block. Thus $\delta(w)\le3/L$. Taking $L=\lfloor\log_2\log_2 R\rfloor$ gives $R(w)\le R$ and proves the upper bound.
 \end{proof}
 
+\noindent\textbf{Remark (ground-set and support size).} The same two arguments give $\Theta(n)=\Theta(1/\log n)$, and $\Theta(1/\log\log s)$ for weights whose positive support has at most $s$ members. For the lower bound, let $m=|\operatorname{supp}w|$ and cut at $u_*=\log m+5$ instead of at $\log R$: the set $\{z\ge u_*\}$ has mass at most $me^{-a-u_*}\le e^{-5}$, while the bounds for $z<35$ and for each band do not involve $R$. Hence $\delta\ge0.98/(36/c+8J)$ with $J=O(\log\log m)$, and $m\le2^n$. For the upper bound, the construction above uses $n_L=2^{L+1}-2-L(L+1)/2$ points and at most $L2^{2^L}$ positive sets, and unused points do not change the old frequencies.
+
 \appendix
 \section*{Appendix. Exact verification}
 
@@ -175,7 +173,7 @@ The search used floating-point linear programming to propose duals. The exact re
 
 Alternatively, enumerate chains of length at most $n$ and minimize the largest marginal over convex combinations of layer marginals by rational linear programming. Every such mixture is admissible. At an optimal vertex, $s$ positive mixing coefficients and the objective bound require $s+1$ independent equalities. One normalization and at most $n$ active coordinate constraints give $s\le n$.
 
-From the \texttt{certificates/} directory, run \texttt{python3 verify.py} with Python 3.10+ and NumPy 2+. This checks both covers and reconstructs each eight-point layer by testing whether the generators contained in a set cover it. It verifies the table, the eight coordinate sums, and all $32{,}896$ unordered pairs, including the diagonal and zero-weight sets.
+Unpack \texttt{certificates.zip} and run \texttt{python3 verify.py} with Python 3.10+ and NumPy 2+. This checks both covers and reconstructs each eight-point layer by testing whether the generators contained in a set cover it. It verifies the table, the eight coordinate sums, and all $32{,}896$ unordered pairs, including the diagonal and zero-weight sets.
 
 \noindent\textbf{The seven-point cover.} For each $j=1,\ldots,6$, choose a maximum-weight $j$-set $R_j$, taking $R_{|A|}=A$ for the global maximizer in the proof of Theorem 2. Any layer containing a $j$-set contains $R_j$. A tuple $(R_1,\ldots,R_6)$ is determined up to permutation by the multiset of its seven columns of membership bits. Within each class of identical columns, label points in order of decreasing singleton weight. This gives additional valid membership implications without changing the tuple.
 
@@ -188,7 +186,7 @@ tuple orbits. The root audit validates the sizes of the representatives, checks 
 
 At a leaf use $c_y(S)=2\sum_{i\in S}y_i-\sum_i y_i$ for a nonnegative, nonzero integer vector $y$. The verifier tests $\sum_{S\in F}c_y(S)\ge0$ for all union-closed layers $F$ containing $A$ and obeying the root and comparison implications. It maintains a mandatory family $B$, closed under unions and implications, and a list of forbidden sets. For each possible optional set of negative cost, pay part of its deficit from positive-cost sets outside $B$ forced by its inclusion. Spend each positive set's cost at most once across all such payments. Then the cost of $B$ minus the total unpaid deficit is a lower bound for every completion. If needed, branch on including or excluding a set with unpaid deficit. The replay checks $161{,}949$ leaves in $289{,}758$ nodes, using integer arithmetic throughout.
 
-From the \texttt{certificates/n7/} directory, use a C++17 compiler supporting unsigned 128-bit integers.
+From the unpacked archive, use a C++17 compiler supporting unsigned 128-bit integers.
 
 \begingroup\small
 \begin{verbatim}
@@ -197,7 +195,7 @@ python3 check_rank_certificate.py cover7.gz ./verify7
 \end{verbatim}
 \endgroup
 
-The driver audits the roots before replay. An independent implementation regenerated all tuple orbits, and a separate minimum-cut checker with branching on missing unions replayed all $161{,}949$ leaves. A separate six-point certificate at threshold $1/2$ has $71{,}599$ leaves, all checked by both methods.
+The driver audits the roots before replay. A second implementation regenerated all tuple orbits and checked $512$ roots ($2{,}077$ leaves) by minimum cut with branching on missing unions. A separate six-point certificate at threshold $1/2$ has $71{,}599$ leaves, all checked by both methods.
 
 \noindent\textbf{Formalization.} The Lean 4 development covers both empty-set conventions. In the \texttt{FranklMon} namespace, \texttt{single\_\allowbreak{}layer} proves Theorem 1, \texttt{unweighted\_\allowbreak{}iff\_\allowbreak{}weighted} proves its corollary, and \texttt{infimum\_\allowbreak{}eq} identifies the infima. The sources contain no \texttt{sorry}. For each audited theorem, \texttt{\#print axioms} lists only \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. The finite-ground-set results have no Lean formalization. The dynamic-range bounds are paper proofs.
 

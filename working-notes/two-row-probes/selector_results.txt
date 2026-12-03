@@ -1,0 +1,8 @@
+selectors: s,N,L,points,rows,Lambda_2,largest physical-tag frequency: 2 2 1 10 42 16/21 16/21
+selectors: s,N,L,points,rows,Lambda_2,largest physical-tag frequency: 2 2 3 14 672 53/84 53/84
+selectors: s,N,L,points,rows,Lambda_2,largest physical-tag frequency: 3 3 1 17 150 14/15 14/15
+selectors: s,N,L,points,rows,Lambda_2,largest physical-tag frequency: 2 2 7 22 172032 25/42 391/672
+large exact-count check: s, core frequency, limiting value: 2 63000011/108000018 7/12
+large exact-count check: s, core frequency, limiting value: 3 33750007/60750012 5/9
+large exact-count check: s, core frequency, limiting value: 5 1944000349/3645000618 8/15
+large exact-count check: s, core frequency, limiting value: 8 164025021077/314928037782 25/48

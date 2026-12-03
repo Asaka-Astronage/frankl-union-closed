@@ -1,0 +1,34 @@
+four labels closed nonempty families 4959 fair negative pairs {'equality': 48}
+six-point majority example gives strict boundary inequality
+constructed equality families with variable 00 cube 540
+all two-mark supports, weights 1..3 219
+majority lift full enumeration 96 rows [Fraction(1, 2), Fraction(1, 2), Fraction(2, 3)]
+empty-member replacement 96 rows, marked maximum 2/3 cooccurrence 1/2
+m,L 5 1025 00 present False M factor 65 times 2^ 10240 p_mark 33/65 c 1/65 p_aux 0.506327827650
+m,L 5 1025 00 present True M factor 66 times 2^ 10240 p_mark 1/2 c 1/66 p_aux 0.506420798488
+balanced tribes test 7 to 8 influences [Fraction(1, 2), Fraction(1, 4), Fraction(1, 2), Fraction(1, 4)]
+signed compression, nonmonotone 00 1 rows 6 trace defect 8 upward holes 2 Lambda2 2/3
+signed compression, nonmonotone 00 2 rows 10 trace defect 24 upward holes 4 Lambda2 7/10
+signed compression, nonmonotone 00 3 rows 18 trace defect 60 upward holes 6 Lambda2 13/18
+near twins 10 38 old 509/1026 Lambda2 11/19
+near twins 11 39 old 2861/5889 Lambda2 23/39
+near twins 12 40 old 3223/6760 Lambda2 3/5
+near twins 13 41 old 3637/7749 Lambda2 25/41
+near twins 14 42 old 587/1266 Lambda2 13/21
+powerset Lambda2 0.5 strict 4-point control Lambda2 0.7236067977499789 < 4/5; twin quotient recovered
+10 spectral scored 378 distinct 348 M 972 Lambda2 509/972 joint 239/972 gens [1, 4, 11, 16, 66, 72, 78, 89, 96, 128, 148, 200, 221, 222, 241]
+10 joint scored 365 distinct 326 M 404 Lambda2 67/101 joint 18/101 gens [13, 21, 36, 65, 79, 102, 177, 220]
+11 spectral scored 391 distinct 369 M 1712 Lambda2 485/856 joint 203/856 gens [1, 4, 49, 53, 58, 65, 72, 152, 160, 184, 186, 208, 212, 217, 340, 353, 451, 458, 474]
+11 joint scored 342 distinct 320 M 1056 Lambda2 23/33 joint 13/66 gens [4, 257]
+12 spectral scored 389 distinct 367 M 3456 Lambda2 491/864 joint 23/96 gens [1, 4, 10, 46, 66, 168, 200, 275, 306, 308, 448, 540, 631, 689, 827, 966]
+12 joint scored 365 distinct 332 M 1288 Lambda2 103/161 joint 7/46 gens [33, 260]
+13 spectral scored 392 distinct 369 M 6852 Lambda2 1889/3426 joint 403/1713 gens [1, 4, 64, 194, 415, 424, 521, 534, 574, 739, 751, 787, 805, 843, 952, 1206, 1306, 1474]
+13 joint scored 343 distinct 309 M 2576 Lambda2 103/161 joint 7/46 gens [36, 129, 711, 1660]
+14 spectral scored 372 distinct 352 M 13432 Lambda2 934/1679 joint 787/3358 gens [1, 4, 650, 768, 1066, 1076, 1505, 1658, 1845, 2176, 2823, 3597, 3652, 3657]
+14 joint scored 343 distinct 322 M 2370 Lambda2 757/1185 joint 15/158 gens [38, 1408, 3558]
+10 proposals 167 distinct 159 matrix proposals 16 best (0.7692307692307693, 39, [24, 118, 325, 426, 532, 607, 776, 995])
+11 proposals 151 distinct 139 matrix proposals 59 best (np.float64(0.7992222742405213), 36, [83, 466, 941, 972, 1049, 1086, 1087, 1894, 1957])
+12 proposals 145 distinct 140 matrix proposals 47 best (0.8571428571428571, 49, [290, 348, 513, 760, 928, 2471, 3140, 4014])
+13 proposals 130 distinct 124 matrix proposals 69 best (0.8421052631578947, 38, [743, 1068, 1612, 2241, 2558, 3842, 5938])
+14 proposals 135 distinct 130 matrix proposals 84 best (np.float64(0.8758715102864658), 39, [38, 1019, 5138, 5497, 6423, 9993, 15885])
+spectral verification incl. five controls {'exact singleton': 503, 'all matrices': 194}

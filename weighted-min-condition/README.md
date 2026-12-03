@@ -35,3 +35,7 @@ done
 The note also includes the result for inclusion-monotone weights, whose proof is formalized in Lean. [Monotone-weight theorem and Lean project](../monotone-weights/README.md)
 
 Independent programs recompute $\Theta(5)=16/31$ from the definition and replay the five-point cover. [Independent checks](independent-checks/README.md)
+
+### Ground-set size and positive support size
+
+For large $n$, the infimum on an $n$-point universe satisfies $\Theta(n)=\Theta(1/\log n)$. With at most $s$ positive-weight rows the infimum is $\Theta(1/\log\log s)$. These grade B paper results passed internal ChatGPT review. The derivation was checked separately, and the reviewer enumerated all row pairs at four layers. The rates have no Lean formalization here. Wang already quantifies the ground-set size in Lemma 6.3. [Written argument](ground-set-size.ja.md) · [Updated manuscript](note.tex) · [Exact finite-layer calculation](block_exact.py) · [Wang](https://arxiv.org/abs/2609.25101)

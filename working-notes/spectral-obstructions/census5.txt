@@ -1,0 +1,60 @@
+level n families C regular high high_with_empty high_nonBoolean half half_high delta_zero high_missing_at_most_one all_abundant
+support 0 1 1 1 0 0 0 1 0 1 0 1
+support 1 10 10 10 10 5 5 5 5 10 10 10
+support 2 80 60 60 80 40 60 20 20 40 60 60
+support 3 900 420 360 820 410 770 50 50 100 190 420
+support 4 22710 5640 3820 10990 5495 10915 75 75 150 330 7460
+support 5 2747402 453938 170953 91724 45862 91672 52 52 104 254 957222
+total 5 2771103 460069 175204 103624 51812 103422 203 202 405 844 965173
+deg 0 ess 0 : 1
+deg 1 ess 1 : 10
+deg 1 ess 2 : 10
+deg 2 ess 2 : 70
+deg 2 ess 3 : 290
+deg 2 ess 4 : 185
+deg 3 ess 3 : 610
+deg 3 ess 4 : 10125
+deg 3 ess 5 : 36899
+deg 4 ess 4 : 12400
+deg 4 ess 5 : 1324951
+deg 5 ess 5 : 1385552
+high_delta 0 404
+high_delta 1 2580
+high_delta 2 10920
+high_delta 3 31800
+high_delta 4 57920
+C_with_empty 143580 coatomistic 1461023 coatomistic_with_rare 673470
+high_M 1 31
+high_M 2 211
+high_M 3 855
+high_M 4 2400
+high_M 5 4995
+high_M 6 9425
+high_M 7 15905
+high_M 8 14010
+high_M 9 13040
+high_M 10 11440
+high_M 11 8285
+high_M 12 6675
+high_M 13 4030
+high_M 14 3490
+high_M 15 2365
+high_M 16 2240
+high_M 17 1195
+high_M 18 960
+high_M 19 430
+high_M 20 280
+high_M 21 60
+high_M 22 60
+high_M 23 60
+high_M 24 60
+high_M 25 60
+high_M 26 60
+high_M 27 355
+high_M 28 465
+high_M 29 140
+high_M 30 35
+high_M 31 6
+high_M 32 1
+raw_inertia 2771103
+all checks passed
