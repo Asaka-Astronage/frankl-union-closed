@@ -51,3 +51,5 @@ python3 -B far_pairs.py
 6点の再現にはテキスト LRAT を出力できる CaDiCaL と独立の lrat-check が必要。P1でサイズ22–31、P1とP2で18–31の24本を生成して各証明を検査し、一時ファイルを削除する。再公開時にも全24本を検査した。[3–5点の全数](small_census-results.txt) · [6点の検査結果](verify_six-results.txt) · [5–7点の達成例](witnesses.json) · [頻度と影の検算](verify_witnesses-results.txt)
 
 `check_families.py` と `signed_checks.py` は境界恒等式や符号付き隣接行列を検査する。行列ノルムの冪反復は数値標本。面の上界、被覆辺、逸脱対、重み付き Wang 構成の再計算は別証明の補助実験である。[境界と面](check_families-results.txt) · [符号と固有値の検査](signed_checks-results.txt) · [重み付き構成の計算](wang-results.txt) · [影響度の有限表](karpas_parts-results.txt)
+
+[Cartesian powers and the limits of size-layer and projection certificates, with corrected finite counts](product-powers/README.md).

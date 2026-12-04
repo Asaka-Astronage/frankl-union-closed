@@ -1,0 +1,3 @@
+直積の数 19660
+Failed with all pairs alone: 510
+失敗（最良比 < 1） 0 / 19660

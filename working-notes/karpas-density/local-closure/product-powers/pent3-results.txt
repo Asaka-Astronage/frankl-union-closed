@@ -1,0 +1,6 @@
+x= 0 |G0|= 1536 best ratio 0.9375 all 1440
+x= 1 |G0|= 1536 best ratio 0.9375 all 1440
+x= 2 |G0|= 1536 best ratio 0.9375 all 1440
+x= 3 |G0|= 1536 best ratio 0.9375 all 1440
+x= 4 |G0|= 1536 best ratio 0.9375 all 1440
+overall best (0.9375, 'all', 1440)
