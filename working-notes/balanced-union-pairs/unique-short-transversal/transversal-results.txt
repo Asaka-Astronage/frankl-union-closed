@@ -1,0 +1,8 @@
+6-7 points: all labeled one-slot assignments {'assignments': 42, 'hitting_sets_tested_including_nonhits': 4992}
+all actual cells and hitting sets m,k,N,minimal rows,transversal spectrum 2 1 279 6 {3: 1, 4: 3, 5: 3, 6: 1}
+all actual cells and hitting sets m,k,N,minimal rows,transversal spectrum 2 2 61 3 {3: 27}
+all actual cells and hitting sets m,k,N,minimal rows,transversal spectrum 3 1 2863 9 {3: 1, 5: 3, 7: 3, 9: 1}
+all actual cells and hitting sets m,k,N,minimal rows,transversal spectrum 3 2 1216 9 {3: 1, 4: 9, 5: 27, 6: 27}
+all actual cells and hitting sets m,k,N,minimal rows,transversal spectrum 3 3 217 3 {3: 64}
+exact binomial certificate: m,k,N bit length, p_x,data upper,multi/N, smallest other minimal transversal 120 7 8623 0.5555557634683793 0.5275620627620397 1.4969728210396613e-06 230
+exact binomial certificate: m,k,N bit length, p_x,data upper,multi/N, smallest other minimal transversal 240 15 17240 0.5555555555555858 0.5295329061704903 2.1736038563138503e-13 454

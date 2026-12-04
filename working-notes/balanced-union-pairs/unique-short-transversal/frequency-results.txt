@@ -1,0 +1,3 @@
+7 physical points: all triples of principal filters {'tables': 4096, 'total_rows': 98769}
+11 physical points: all nonempty plane menus on 2x2x2 27 min/max rows 62 141
+integer 24x24x24 grid certificate: 0.5555 < p_x < 0.5556, data < 0.542, all multi-tag rows < N/2^1000; N bit length 12680

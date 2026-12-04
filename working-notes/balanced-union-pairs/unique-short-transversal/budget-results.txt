@@ -1,0 +1,5 @@
+finite four-letter certificate: g,f,b,edges per root,max degree 4096 300 4096 8194 6
+ordinary extra + tails < P / 2^1000; both integer targets have drop >= 1/60
+per-class aggregate margin f*eta-1 = 4
+n, dense ell, sparse/dense log2(T/P^(bn)) 31 2 -244652 -7084
+n, dense ell, sparse/dense log2(T/P^(bn)) 103 4 -812876 -1868

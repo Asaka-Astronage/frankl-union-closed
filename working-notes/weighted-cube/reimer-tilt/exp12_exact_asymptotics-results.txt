@@ -1,0 +1,27 @@
+=== 1. Exact binding point of KL-ind + lam * U-Reimer as beta -> 0 ===
+  beta= 0.0001: q_UR=0.3819935, (q_UR-q_ind)/b=0.055566, lam/(b*m0)=0.990, worst (m,q)=(0.61801,0.61801)
+  beta= 0.0010: q_UR=0.3822409, (q_UR-q_ind)/b=0.055449, lam/(b*m0)=0.990, worst (m,q)=(0.61776,0.61776)
+  beta= 0.0100: q_UR=0.3847038, (q_UR-q_ind)/b=0.054191, lam/(b*m0)=0.990, worst (m,q)=(0.61530,0.61787)
+  beta= 0.1000: q_UR=0.4083145, (q_UR-q_ind)/b=0.042275, lam/(b*m0)=0.990, worst (m,q)=(0.59169,0.61627)
+  beta= 0.2000: q_UR=0.4325500, (q_UR-q_ind)/b=0.030183, lam/(b*m0)=0.990, worst (m,q)=(0.56745,0.61374)
+  beta= 0.3000: q_UR=0.4549754, (q_UR-q_ind)/b=0.019403, lam/(b*m0)=0.960, worst (m,q)=(0.54502,0.58915)
+  beta= 0.4000: q_UR=0.4759564, (q_UR-q_ind)/b=0.010099, lam/(b*m0)=0.920, worst (m,q)=(0.52404,0.54474)
+
+=== 2. Weighted Reimer + shared-threshold threshold-sharing coupling at m0 = 0.5 ===
+  beta=0.425 (t=0.65377): best min over {0,q} = +2.701457e-04 at (lam=0.2072, mu=0.0000)
+  beta=0.420 (t=0.65705): best min over {0,q} = -1.245678e-03 at (lam=0.2100, mu=0.0000)
+  beta=0.410 (t=0.66365): best min over {0,q} = -4.426163e-03 at (lam=0.2050, mu=0.0000)
+  beta=0.400 (t=0.67032): best min over {0,q} = -7.797693e-03 at (lam=0.2000, mu=0.0000)
+  beta=0.390 (t=0.67706): best min over {0,q} = -1.134097e-02 at (lam=0.1950, mu=0.0000)
+  beta=0.380 (t=0.68386): best min over {0,q} = -1.501427e-02 at (lam=0.1900, mu=0.0000)
+
+=== 3. Universal CondIID upper bound curve q_wall(beta) from nu_eps = eps*d_0 + (1-eps)*d_{m/(1-eps)} ===
+  beta= 0.00000 (t=1.00000): q_ind=0.381966, q_wall(all k>=2 CondIID) <= 0.010000
+  beta= 0.05000 (t=0.95123): q_ind=0.392983, q_wall(all k>=2 CondIID) <= 0.396561
+  beta= 0.10000 (t=0.90484): q_ind=0.404087, q_wall(all k>=2 CondIID) <= 0.410177
+  beta= 0.20000 (t=0.81873): q_ind=0.426513, q_wall(all k>=2 CondIID) <= 0.437647
+  beta= 0.30000 (t=0.74082): q_ind=0.449154, q_wall(all k>=2 CondIID) <= 0.465297
+  beta= 0.40000 (t=0.67032): q_ind=0.471917, q_wall(all k>=2 CondIID) <= 0.492961
+  beta= 0.42551 (t=0.65344): q_ind=0.477732, q_wall(all k>=2 CondIID) <= 0.500000
+  beta= 0.46322 (t=0.62925): q_ind=0.486328, q_wall(all k>=2 CondIID) <= 0.510383
+  beta= 0.50000 (t=0.60653): q_ind=0.494708, q_wall(all k>=2 CondIID) <= 0.520475

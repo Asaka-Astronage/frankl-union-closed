@@ -1,0 +1,4 @@
+actual ground 2 {'families': 8}
+actual ground 3 {'families': 90}
+actual ground 4 {'families': 4542, 'settings': 720, 'fair_reader': 72, 'sparse': 24}
+actual ground 5 {'families': 2747402, 'settings': 744860, 'sparse': 3195, 'fair_reader': 16780, 'sparse_nonzero': 30}

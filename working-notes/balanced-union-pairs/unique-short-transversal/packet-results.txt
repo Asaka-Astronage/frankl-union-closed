@@ -1,0 +1,5 @@
+7 points: complete two-edge choices and all upper root families {'tables': 270, 'ordered_joins': 446760} largest table 42
+integer table (1, 2, 3, 15) baseline 65536 before roots 103771 after 131072 min drop 14092/524288 normal helper patterns 206
+integer table (1, 2, 3, 15) baseline 65536 before roots 103771 after 126976 min drop 12728/507904 normal helper patterns 206
+integer table (4, 8, 12, 15) baseline 65536 before roots 103771 after 131072 min drop 14092/524288 normal helper patterns 206
+integer table (4, 8, 12, 15) baseline 65536 before roots 103771 after 126976 min drop 12728/507904 normal helper patterns 206

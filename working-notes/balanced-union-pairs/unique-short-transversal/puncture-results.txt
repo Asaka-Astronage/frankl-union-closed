@@ -1,0 +1,3 @@
+4- and 6-point letter tables: all equal-size inputs and all boundary deletions {'block_tables': 280}
+7 physical points: full seven-cell closure, all eligible avoiding sets {'short_set_avoidances': 280, 'families': 12}
+400-position control: log2 lengths M,mixed upper, retained arm ratio, retained (r-1)-layer mass after forcing one empty 432 88 0.960000000005623 0.0002461813701088916

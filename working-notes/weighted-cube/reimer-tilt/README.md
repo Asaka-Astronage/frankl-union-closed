@@ -1,0 +1,9 @@
+# A first-order bound at positive tilt
+
+On a nontrivial union-closed family with Gibbs weights proportional to $e^{\beta |A|}$, $\beta\ge0$, some coordinate has probability at least $1-(\varphi+\beta/(2\log 2))^{-1}$. The gain in slope over the independent-sample bound at zero is about 0.05614. At zero both give $(3-\sqrt5)/2$. This follows from Reimer’s average-size theorem and the independent union inequality. It does not give a new unweighted record. [Proof](proof.md) · [Reimer](https://doi.org/10.1017/S0963548302005230) · [Earlier positive-tilt results](../README.md)
+
+Grade C. ChatGPT mathematical review accepted the bound, the one-output free-energy estimate and the product-law scalar obstruction with their indicated scope. The general weighted Reimer statement is conjectural; its conditional half-frequency threshold is about 0.42411 in inverse temperature. The proposed W3 obstruction is false. Published unweighted scalar tests and the two-point example predate the positive-tilt calculation. [Costa–Sadhu](https://arxiv.org/html/2610.02295v1#S7) · [Jiang](https://arxiv.org/html/2609.08291#S4) · [Earlier two-point example](https://github.com/wustep/maths/blob/main/problems/union-closed/WALKTHROUGH.md)
+
+The separate enumeration and coefficient calculations were rerun. From this directory run `python3 -B check.py` and `python3 -B exp17_check_all_numbers.py`. The finite experiments and rounded numerical roots are distinct from the paper proof. No Lean formalization is recorded. [Independent enumeration](check-results.txt) · [Numerical constants](exp17_check_all_numbers-results.txt)
+
+An actual unweighted family-wise guarantee of 0.3850905 already exceeds the zero-tilt scalar ceiling of approximately 0.383051356. This makes the product-law restriction essential. [Family-wise Lean statement](../../../papers/strict-frequency-bound/README.md)

@@ -1,0 +1,8 @@
+direct construction data,t,actual ground: 2 2 7 {'families_after_deletion': 9, 'ordered_joins': 7629, 'ordered_inputs_and_minima_pair': 1}
+direct construction data,t,actual ground: 3 1 6 {'families_after_deletion': 1320, 'ordered_joins': 289260, 'ordered_inputs_and_minima_pair': 321}
+converse census 3 {'families': 90, 'marked_tests': 33}
+converse census 4 {'families': 4542, 'marked_tests': 5136}
+converse census 5 {'families': 2747402, 'marked_tests': 5345550}
+three-cover control: t,N,b3,d_x,max degree 1 9 3 6 8
+three-cover control: t,N,b3,d_x,max degree 4 155 3 74 136
+three-cover control: t,N,b3,d_x,max degree 8 12305 3 5744 10694

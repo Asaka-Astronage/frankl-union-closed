@@ -1,0 +1,5 @@
+7-point exhaustive two-block census {'deletions_including_zero': 267, 'input_pairs': 35, 'compressing_input_pairs': 2}
+compressing control: t,u,N,b3,h_yz,h_xyz 1 1 21 5 3 1
+compressing control: t,u,N,b3,h_yz,h_xyz 6 2 1001 9 65 1
+compressing control: t,u,N,b3,h_yz,h_xyz 10 5 127041 65 1025 1
+compressing control: t,u,N,b3,h_yz,h_xyz 20 10 4160751617 2049 1048577 1

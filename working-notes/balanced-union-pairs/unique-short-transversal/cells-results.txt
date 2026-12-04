@@ -1,0 +1,4 @@
+physical control: k, pure, 00=11, mandatory11, total, generators, other degree gaps 9 274 512 445 1572 46 (-786, -53)
+physical control: k, pure, 00=11, mandatory11, total, generators, other degree gaps 11 1042 2048 1213 6180 39 (-3090, -49)
+schedule: ell, extra bit lengths by stage, overlap error < 2^-r, r 20 [30847, 30847] 119
+schedule: ell, extra bit lengths by stage, overlap error < 2^-r, r 9 [31023, 31023] 119

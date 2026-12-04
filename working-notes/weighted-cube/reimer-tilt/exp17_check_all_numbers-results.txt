@@ -1,0 +1,25 @@
+=== 1. Exact constants check ===
+phi       = 1.618033988750
+1/phi     = 0.618033988750
+psi       = 0.381966011250
+q_ind'(0) = 0.219389473621
+q_BR'(0)  = 0.275530235109
+diff      = 0.056140761488
+q_BR(beta)=1/2 at beta = 0.529517327535, t = 0.588889141665
+
+=== 2. Check 4-set Reimer-condition counterexample to Weighted Reimer ===
+  Verified: F is a filter and all 4 intervals are pairwise disjoint!
+  beta= 0.0: E|A|=1.750000, (p/log(1+e^b))*logZ=1.000000, diff=+0.750000
+  beta= 0.5: E|A|=1.831824, (p/log(1+e^b))*logZ=1.458731, diff=+0.373093
+  beta= 1.0: E|A|=1.890768, (p/log(1+e^b))*logZ=1.789308, diff=+0.101460
+  beta= 1.5: E|A|=1.930772, (p/log(1+e^b))*logZ=2.003966, diff=-0.073194
+  beta= 2.0: E|A|=1.956835, (p/log(1+e^b))*logZ=2.129695, diff=-0.172859
+
+=== 3. Check 3-set heterogeneous-beta counterexample to E_{pi_beta}|A| >= E_{pi_0}|A| ===
+  F = {{1}, {2,3,4}, {1,2,3,4}}: E_0|A| = 2.666667, E_{beta1=10}|A| = 2.500011 < E_0|A|!
+
+=== 4. Verify Wall W2 witness at beta = 0.425 (just below beta_wall = 0.425509) ===
+  At beta=0.425, q=0.58, eps=0.137931: (1-eps)^2*log(1+e^-b) - (1-eps)*(h(q)-bq) = -1.05023818e-04 < 0!
+
+=== 5. Verify Boppana inequality at 10000 grid points (sanity check) ===
+  min(h(q^2) - phi*q*h(q)) = +6.528263e-16

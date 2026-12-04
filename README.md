@@ -142,3 +142,5 @@ A separate conditional transfer shows that an infinite sequence of fixed-width f
 [Fair lifts, reuse of mixed rows and separation from tag coordinates](working-notes/balanced-union-pairs/README.md#lifts-of-fixed-supports) · [Product tilt and prior thresholds](working-notes/weighted-cube/README.md) · [Distributive and intersecting families](working-notes/lattice-and-intersecting-frequencies/README.md) · [Finite coefficient-11 normal-form check through 57 points](coefficient-11/extension-57.md)
 
 [Dedicated verification package for the 38.494648% result](https://github.com/Asaka-Astronage/frankl-38494648/tree/9836e9067d73d434fc34d89cae2b79a0813af022)
+
+[38.50905% paper and Lean scope](papers/strict-frequency-bound/README.md) · [Unique short transversal](working-notes/balanced-union-pairs/unique-short-transversal/README.md) · [Positive tilt and the Reimer bound](working-notes/weighted-cube/reimer-tilt/README.md) · [Pairwise and higher intersection under admissible weights](working-notes/intersecting-subfamilies/README.md)

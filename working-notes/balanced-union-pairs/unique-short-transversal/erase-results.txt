@@ -1,0 +1,2 @@
+projection: k,N_before,N_projected,losses,b3,all deletion sizes,right patterns 9 1572 1060 [256, 256] 512 10 [4, 4, 522]
+projection: k,N_before,N_projected,losses,b3,all deletion sizes,right patterns 10 3108 2084 [512, 512] 1024 10 [4, 4, 1034]

@@ -1,0 +1,606 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\authorname}{Asaka Astronage}
+\hypersetup{pdftitle={A strict 38.50905 percent frequency bound for union-closed families},pdfauthor={\authorname}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\F}{\mathcal F}
+\newcommand{\E}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\uc}{c_{\mathrm{UC}}}
+\newcommand{\cov}{\operatorname{Cov}}
+\newcommand{\var}{\operatorname{Var}}
+\newcommand{\gh}[2]{\href{https://github.com/#1}{#2}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\cell}[1]{{\raggedright #1\par}}
+\newcommand{\code}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\src}[2]{\href{https://github.com/Asaka-Astronage/frankl-3850905/blob/67375c795007517d947ea4bf97e092bfc8dc4fb9/Lean/#1.lean}{\code{#2}}}
+\newcommand{\clk}[1]{\src{Clock0905/#1}{#1}}
+\setlength{\emergencystretch}{1.5em}
+\title{A strict 38.50905\% frequency bound\\for union-closed families}
+\author{\authorname}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Every finite union-closed family of finite sets containing a nonempty member has an element in strictly more than $770181/2000000=0.3850905$ of its members. The infimum $\uc$ of the maximum frequency also satisfies $\uc>0.3850905$. The family-wise theorem has a Lean~4 proof. We prove the strict statement about the infimum by retaining the uniform slack in the certificate. The bound improves the $0.3828852549667978$ of Costa and Sadhu and the $38.4521\%$ bound reported with a Lean proof by Peng. The proof compares unions of two uniform members after a common random prefix. On a projection, union closure lets us insert several individually addable elements at once. Decoding the original trace in order gives an entropy inequality that charges these insertions to the unread coordinates. A rational certificate combines these inequalities with coupling and martingale constraints over 122 time intervals. We also describe the earlier 96-interval proof of $0.38494648$ and a survival model that locates a limitation of the information used here near $0.385116$.
+\end{abstract}
+
+\section{The frequency constant}
+For a finite family $\F$ of finite sets write $N=|\F|$ and $D=\bigcup\F$.
+Throughout, $D\ne\varnothing$ and $A\cup B\in\F$ for all $A,B\in\F$.
+The empty set is allowed as a member. The one-coordinate frequencies and the universal constant are
+\[
+ p_i=\frac{|\{A\in\F:i\in A\}|}{N},\qquad
+ f(\F)=\max_{i\in D}p_i,\qquad \uc=\inf_{\F} f(\F).
+\]
+Frankl's conjecture asserts $\uc=1/2$. A nontrivial power set realizes $1/2$. The history before the entropy method is surveyed by Bruhn and Schaudt~\cite{BS}.
+
+\begin{theorem}\label{thm:main}
+Put $p_0=770181/2000000$. Every such family contains an element $i$ with
+$|\{A\in\F:i\in A\}|>p_0N$. Moreover, $\uc>p_0$.
+\end{theorem}
+
+The two assertions have different quantifiers. The first compares integer counts in each family, over an arbitrary ambient set. For the second we exhibit a positive loss tolerance common to all families in Section~\ref{sec:strict}. Our earlier proof gives the first assertion with $38494648/100000000$ in place of $p_0$. Both family-wise results have stand-alone formalizations~\cite{r3,r4}.
+
+\subsection*{Earlier bounds}
+Gilmer compared the entropy of a random union with the largest entropy possible on its support~\cite{Gilmer}. For independent samples, a Bernoulli coordinate with occurrence probability $p$ has union entropy $h((1-p)^2)$ and input entropy $h(p)$. At $p=\psi=(3-\sqrt5)/2$ the two are equal. Independent product coordinates attain this equality in the local entropy comparison. Sawin introduced a dependent comparison that breaks it~\cite{Sawin}. Liu's conditionally independent couplings and the product inequalities of Jiang and of Costa and Sadhu refined that comparison~\cite{Liu,Jiang,CS}. Table~\ref{tab:prior} distinguishes Liu's numerical threshold from the lower bound proved there.
+
+\begin{table}[ht]
+\centering\small
+\caption{Selected results for the uniform law. Displayed truncations of lower bounds are downward. Repository and preprint entries give the authors' reported statements.}\label{tab:prior}
+\begin{tabular}{@{}p{.36\linewidth}p{.252\linewidth}p{.285\linewidth}@{}}
+\toprule
+Source & Frequency & Argument or status\\
+\midrule
+\cell{Gilmer~\cite{Gilmer}} & \cell{$0.01$} & \cell{Independent union}\\
+\cell{Alweiss--Huang--Sellke, Chase--Lovett, Pebody, Sawin~\cite{AHS,CL,Pebody,Sawin}} & \cell{$\psi$} & \cell{Sharp independent comparison}\\
+\cell{Yu, Cambie~\cite{Yu,Cambie}} & \cell{$0.38234$} & \cell{Dependent coupling}\\
+\cell{Liu~\cite{Liu}} & \cell{$>0.3823455$} & \cell{Numerical optimum near $0.38271$}\\
+\cell{Jiang~\cite{Jiang}} & \cell{$0.38288525$} & \cell{Computer-assisted proof}\\
+\cell{Costa--Sadhu~\cite{CS}} & \cell{$0.3828852549667978$} & \cell{Product certificate}\\
+\cell{hhmm-umr~\cite{hhmm}, Wei~\cite{Wei}} & \cell{$0.38272$, $0.3830$} & \cell{Lean repositories}\\
+\cell{Quantavane~\cite{Quant}} & \cell{$0.38325025$} & \cell{November update, unrefereed}\\
+\cell{Peng~\cite{Peng}} & \cell{$>0.384521$} & \cell{Hexagon preprint, Lean}\\
+\cell{Present work~\cite{r3,r4}} & \cell{$>0.38494648$, $>0.3850905$} & \cell{Two Lean certificates}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The earlier certificates in this project first gave the family-wise bounds $>0.384462$ and $>0.38447358$. Their public corollaries are included with the two larger proofs~\cite{r3,r4}.
+
+The limiting constant $c_* = 0.38288525996679779\ldots$ belongs to a particular product estimate. Bhattacharjee and Bhattacharya report attaining it~\cite{BB}. Maspero reports $p_{\max}\ge c_*+\kappa/\log N$ for $N\ge2$, with $\kappa>0$~\cite{Maspero}. Moffat studies upper bounds in a single-letter certificate framework~\cite{Moffat}. Sadhu and Ursin use entropy inequalities in fibres and an order obtained by successively removing coordinates~\cite{SU}. Quantavane credits this approach and reports $c_*+2.9\cdot10^{-4}$ in an earlier version and $c_*+73/200000$ in its November 22 update~\cite{Quant}. Wei uses ordered coordinates and frozen fibres. Peng couples unions after a random prefix and compares two observations of the same bit, with a reduction to equal frequencies~\cite{Peng}. Here a nonuniform partition of prefix times permits many such comparisons in the same calculation. The additional inequalities come from the support of a projection, where one can alter a sampled trace and remain in the support.
+
+The recent positive-tilt preprint~\cite{Tilt} treats the law proportional to $\prod_{i\in A}a_i$ on $\F$. For example, it reports a frequency greater than $0.50014$ when all $a_i\ge\exp(0.46370)$. In Theorem~\ref{thm:main} all activities equal one.
+
+\section{Entropy budgets for two samples}\label{sec:couple}
+Use natural logarithms, $h(x)=-x\log x-(1-x)\log(1-x)$, and $0\log0=0$.
+Choose $A$ uniformly from $\F$, and let $X_i=\ind_{\{i\notin A\}}$. A second sample $B$ has the same marginal law, with absence bits $Y_i$. Its dependence on $A$ is at our disposal. For a fixed reading order let $Q_i=\PP(X_i=1\mid X_{<i})$ and $r_i=\PP(X_iY_i=1\mid X_{<i},Y_{<i})$. The union has absence bits $Z_i=X_iY_i$. The chain rule and the effect of conditioning~\cite[Properties 2.10--2.11]{Galvin} give
+\begin{equation}
+ \sum_i\E h(r_i)\le\sum_i H(Z_i\mid Z_{<i})=H(Z)
+ \le\log N=H(X)=\sum_i\E h(Q_i).
+ \label{eq:budget}
+\end{equation}
+Indeed $Z_{<i}$ is determined by the two histories, and $A\cup B\in\F$. Suppose both samples first receive the same trace $K$ on a fixed initial segment. In each positive-mass fibre the remaining word is uniform on a union-closed family because taking a union preserves this trace. Applying \eqref{eq:budget} in that fibre bounds the suffix output by its input, with common upper bound $\log|\F_K|$. Averaging gives a budget for each cut. A random order or cut independent of the sampled family member can be fixed before applying this argument.
+
+\paragraph{Separating coordinates by conditional entropy.}
+Write $e(i\mid P)=H(X_i\mid X_P)$, $w=9/100$, $z=38/100$. Starting with $D$, remove a coordinate $i$ while $e(i\mid D'\setminus\{i\})\le w$ for the current set $D'$. Call these coordinates low. Repeat on what remains with threshold $z$, calling the removed coordinates middle. The remaining coordinates are high. Read the high group in random order, then the middle and low groups each in reverse removal order. At its reading a removed coordinate sees exactly the set left at its deletion. Conditioning on fewer coordinates only increases $e(i\mid P)$. Thus every high input exceeds $z$, every middle input lies in $(w,z]$ and every low input is at most $w$. These statements concern the mean $\E h(Q_i)$, even when individual histories have entropy as large as $\log2$. Denote the numbers of high and middle coordinates by $n,m$, their total input entropies by $H_H,H_M$, and the total low input by $E$. Thus
+\begin{equation} H_H+H_M+E=\log N.\label{eq:chain}\end{equation}
+
+\paragraph{Constructing the coupling.}
+Suppose the two current histories have absence probabilities $x,y$. Choose a vector-valued function $u$ and put
+\[
+ r=xy+\langle u(x),u(y)\rangle,\qquad
+ (P_{11},P_{10},P_{01},P_{00})=(r,x-r,y-r,1-x-y+r).
+\]
+If all four entries are nonnegative, each side has the required transition law. Induction then preserves both uniform marginals. We call a symmetric history law $J$ with marginal $\mu$ controlled at $\rho$ if for every real $f$
+\[
+ 0\le\cov_J(f,f)\le\rho\var_\mu f,\qquad
+ \cov_J(f,g)=\E_J[f(X)g(Y)]-\E_\mu f\,\E_\mu g .
+\]
+This gives a positive semidefinite covariance form and the usual maximal correlation bound by Cauchy--Schwarz.
+
+\begin{lemma}\label{lem:control}
+If $J$ is controlled at $\rho$ and $\|u(x)\|^2\le\rho x(1-x)$, an admissible transition of the above form preserves control at $\rho$.
+\end{lemma}
+\begin{proof}
+For a function on the extended history write $f(a,B)=g(a)+(B-x_a)d(a)$, where $x_a$ is the one-sided rate and $B$ the new bit. The new covariance of $f$ with itself is
+\[
+ \cov_J(g,g)+\sum_k\E_J[(d\,u_k)(a)(d\,u_k)(a')].
+\]
+The matrix $J$ is positive semidefinite since $J-\mu\mu^{\top}$ is, so every summand is nonnegative. Equal marginals and $2ab\le a^2+b^2$ bound their sum by $\E_\mu d^2\|u\|^2$. Adding the bound on $\cov_J(g,g)$ gives $\rho(\var_\mu g+\E_\mu d^2x_a(1-x_a))=\rho\var f$.
+\end{proof}
+
+An independent start allows $\rho=0$ initially and $\rho=53/100$ throughout a suitable sequence of steps. A shared start allows $\rho=1$. Choices depending on the shared trace preserve positive semidefiniteness by taking a weighted block sum over the fibres. The upper bound at $\rho=1$ follows from equal marginals. In particular, after the shared prefix we may choose a different kernel in each fibre and later apply an inequality to the recombined history law.
+
+\paragraph{Grid and pair measures.}
+Replace a rate $q\in[l,r]$ by a draw $V$ on the two adjacent grid nodes with $\PP(V=r\mid q)=(q-l)/(r-l)$. A grid node rounds to itself. Round the two sides independently given their histories. Their mean rates are preserved. Nodewise admissibility of the four transition probabilities implies admissibility after interpolation, since the probabilities themselves are bilinear averages. We integrate out the rounding coins before adjoining the two bits. Concavity gives $h(\E[r_{VV'}\mid x,y])\ge\E[h(r_{VV'})\mid x,y]$, where both expectations condition on the original rates.
+
+For a fixed coordinate and preceding set, let $\mu$ denote the law of its rounded one-sided posterior over all histories. The pair measure in a column is a sum of products $\mu\otimes\mu$, taken before averaging over coordinates and orders. The actual joint history law may be dependent. To see how a product measure can nevertheless pay for its output, suppose a node table satisfies
+\[
+ G(x,y)+\tfrac12\|v'(x)-v'(y)\|^2\le h(r_{xy}),\qquad
+ G(x,y)=c(x)+c(y)-\tfrac12\|v(x)-v(y)\|^2.
+\]
+The expectation of half a squared difference under the rounded joint law is $\var_\mu v-\cov_J(v,v)$, with the components summed. Independent rounding preserves the covariance bounds by conditional expectation and variance decomposition. Lemma~\ref{lem:control} and concavity therefore give the output floor
+\begin{equation}
+ \E_{\mu\otimes\mu}\left[G(x,y)+\tfrac{1-\rho}{2}\|v'(x)-v'(y)\|^2\right].
+ \label{eq:spectral}
+\end{equation}
+Four node kernels give this estimate at $\rho=53/100$. For an ordinary positive semidefinite coupling, $\E_{\mu\otimes\mu}G$ dominates the affine expression $\E_\mu(2c-\|v-d\|^2)$ for every vector $d$, since their difference is $\|\E_\mu v-d\|^2$. Likewise a floor $f(x)f(y)$ gives the affine expression $\E_\mu(2tf-t^2)$. Such expressions permit a choice of kernel after a prefix has been observed.
+
+\section{Two observations of a high coordinate}\label{sec:prefix}
+Give the high coordinates independent uniform priorities on $[0,1]$. For a fixed designated high coordinate $i$ and fixed priorities of the others, let $K_u$ be the other high bits revealed by time $u$, and $Q_u=\PP(X_i=1\mid K_u)$. This is a martingale. The independent priority of $i$ can be integrated out as its reading time. In the formal calculation one first assigns a stage and then averages over the finite orders inside that stage. Conditioning independent continuous priorities on their stages gives exactly these orders. The 122 successive stage lengths are integer multiples of $1/1536$, with counts
+\[
+ 92\times16,\quad 2\times8,\quad 4\times4,\quad
+ 8\times2,\quad 16\times1 .
+\]
+Let $\mu_b$ denote a rounded marginal averaged over the time in stage $b$ for a given designated coordinate, with other priorities fixed as required. For a function $d$ on the nodes write $\mu_b d$ for its expectation. A clock weight $122\ell_b$ multiplies the stage's contribution to a time integral, where $\ell_b$ is the stage length. This convention keeps each high pair measure at mass $n/122$. The middle measure has mass $m$.
+
+\paragraph{A shared prefix and a later kernel.}
+For $u\le v$ the later rounded rate $V_v$ has conditional mean $Q_u$ given $K_u$. Suppose $d$ is a baseline node function and $c$ a correction. On each earlier grid cell the certificate supplies a line $L$ dominating $c$ at both endpoints and an admissible alternative $a$ with $d(x)+L(x)\le a(x)$ at every later node $x$. Interpolate $c$ on that cell. For the conditional later law $\nu$ we have
+\[
+ \E_\nu d+c(Q_u)\le\E_\nu d+L(Q_u)
+ =\E_\nu(d+L)\le\E_\nu a.
+\]
+The coupling may select $a$ using the shared trace. Taking the expectation gives $\E d(V_v)+\E c(V_u)$ as a lower bound. A finite maximum of these bounds and zero is valid for a pair of stages. Each bound comes from one protocol in a real fibre. Using the maximum of the averaged bounds in several inequalities requires only a common numerical lower bound on what their respective protocols can achieve.
+
+There is also a correction when the cut and the read fall in the same interval. Rescale that interval to $[0,1]$. For any piecewise linear baseline $d$, form a convex function $g$ with initial value and slope zero, whose slope jumps are the positive parts of the downward slope jumps of $d$. Then $d+g$ is convex. The expectations of $g(Q_v)$ and $(d+g)(Q_v)$ are nondecreasing and equal their rounded expectations. For nondecreasing $f$,
+\[
+ 0\le\int_0^1(2v-1)f(v)\,dv\le(\sup f-\inf f)/4.
+\]
+Reflection about $1/2$ proves the lower bound. Integrating the positive and negative parts of $2v-1$ proves the upper bound. With $u,v$ independent uniform times this gives, at an interior stage,
+\[
+ 2\iint_{u<v}\E d(V_v)\,du\,dv
+ \ge \mu_b d-(\mu_{b+1}g-\mu_{b-1}g)/4 .
+\]
+The adjacent stages bound the range of $\E g(Q_v)$ by monotonicity. At the initial endpoint one can use $g\ge0$ in place of the preceding stage. Similarly the time-weighted input satisfies $2\int_0^1 v\E h(Q_v)\,dv\le\int_0^1\E h(Q_v)\,dv$. This accounts for the triangular region, including the half-stage input in an interior cut.
+
+\subsection{The cost of inserting elements into a trace}
+In this subsection trace bits denote \emph{presence}. Fix a projection onto a coordinate set $R$, let $S$ be its support, and let $T$ be the trace of a uniform member. Define
+\[
+ J(t)=\{i\in R\setminus t:t\cup\{i\}\in S\}.
+\]
+The projection is union-closed, so $t\cup B\in S$ for every $B\subseteq J(t)$. Take the union of the corresponding one-point extensions, using $t$ itself when $B$ is empty. The law of $T$ can be very far from uniform on $S$.
+
+\begin{lemma}[Ordered insertion]\label{lem:insert}
+Fix an order on $R$. For each $i$ let $0\le b_i<1$ be any function of the original trace strictly before $i$. Then
+\begin{equation}
+ \log|S|-H(T)\ge
+ \sum_{i\in R}\E\big[\ind_{\{i\in J(T)\}}\log(1+b_i)
+                 +\ind_{\{i\in T\}}\log(1-b_i)\big].
+ \label{eq:insert}
+\end{equation}
+\end{lemma}
+\begin{proof}
+Given $T$, insert each $i\in J(T)$ independently with probability $v_i=b_i/(1+b_i)$, and call the result $T'$. The support observation gives $H(T')\le\log|S|$. The forward conditional entropy is $\E\sum_{i\in J(T)}h(v_i)$. Decode $T_i$ given $T_{<i},T'$. If $T'_i=0$ predict zero with probability one. If $T'_i=1$ assign probabilities $b_i,1-b_i$ to original bits zero and one. The reverse conditional entropy is bounded above by the cross-entropy of these predictions, by nonnegativity of relative entropy. The only prediction with probability zero on a potential insertion has $b_i=0$ and insertion probability zero. Subtract the reverse bound from the forward entropy. Each original one contributes $\log(1-b_i)$ and each addable zero contributes $h(v_i)+v_i\log b_i=\log(1+b_i)$, with the continuous convention at zero. The chain rule gives \eqref{eq:insert}.
+\end{proof}
+
+Write $R_t$ for the high coordinates with priority at most $t$. In the next formula average over a uniformly designated high coordinate, the other priorities and the trace, with priorities known in the conditioning. Put $C_t=\ind_{\{Q_t=1\}}$ and $A(u)=\E h(Q_u)$. When the designated point is absent it is addable to its trace precisely when the other observed bits are compatible with a member containing it. Hence its conditional addable probability given $K_u$ for $u\le t$ is $Q_u-\E[C_t\mid K_u]$. Put
+\[
+ G(p,d)=\sup_{0\le b<1}\{d\log(1+b)+p\log(1-b)\}.
+\]
+This is zero if $d\le p$, and otherwise equals
+$d\log(2d/(p+d))+p\log(2p/(p+d))$, by differentiating (or taking a limit at $p=0$).
+Since $|S|\le N$ and the average input read by time $t$ equals $n\int_0^t A(u)\,du$, Lemma~\ref{lem:insert} gives
+\begin{equation}
+ n\int_0^t\E G(1-Q_u,Q_u-\E[C_t\mid K_u])\,du
+ \le n\int_t^1 A(u)\,du+H_M+E.\label{eq:ordered}
+\end{equation}
+Indeed one integrates the priority of the designated coordinate over $[0,t]$ and uses \eqref{eq:chain}. The maximizing bias is allowed to depend on its original past. For $n=0$ the high contribution is zero.
+
+For a stagewise cap $B<1$ replace the unrestricted choice in \eqref{eq:ordered} by the best bias $b\le B$ for the rate before the subtraction of $C_t$. The resulting uncharged value $\Phi_B(x)$ is zero up to $1/2$, equals $\log2-h(x)$ up to $(1+B)/2$, and is $x\log(1+B)+(1-x)\log(1-B)$ thereafter. The charge for certainty of absence is at most $\log(1+B)\PP(C_t=1)$. This remains valid if the rounded mass at node 1 is used as an upper bound for $\PP(C_t=1)$. On a cell of width $d$ the excess of the chord of $\Phi_B$ is bounded by $d^2/[2(1-B^2)]$, since the derivative is continuous and the second derivative where positive is at most $4/(1-B^2)$. Cells on a linear piece have zero excess. To see the resulting row explicitly, average a cut over stage $j\ge1$ and choose caps $B_k$ for $k<j$, using $B_{j-1}$ inside stage $j$. Write $g_k(B)$ for the stage average of $\E\Phi_B(Q)$, $a_k$ for that of $\E h(Q)$, and $d_j$ for an upper bound on the stage average of $\PP(C_t=1)$. Then
+\begin{align*}
+ n\left[\sum_{k<j}\ell_k g_k(B_k)+\tfrac12\ell_jg_{j-1}(B_{j-1})\right]
+ &\le n d_j\!\left[\sum_{k<j}\ell_k\log(1+B_k)+\ell_j\log(1+B_{j-1})\right]\\
+ &\quad+n\left[\tfrac12\ell_ja_j+\sum_{k>j}\ell_k a_k\right]+H_M+E .
+\end{align*}
+Indeed, $\Phi_B$ is convex, so every gain inside stage $j$ dominates the preceding stage's average. A uniform cut leaves half of stage $j$ on average on either side. The unread part carries at most half its input in expectation by monotonicity of conditional entropy. Charging each cut for the whole stage gives the displayed certainty term. The finite rows replace gains by lower enclosures and costs by upper enclosures.
+
+For hinges $(x-a)_+$ with $a$ a grid node, interpolation is exact. Conditional Jensen gives
+$\E(Q_u-a)_+\le\E(Q_v-a)_+$ for $u\le v$, hence the corresponding inequalities between stage averages. These are the order rows used here.
+
+\section{The low-entropy estimate}\label{sec:low}
+Low coordinates can be arbitrarily numerous. A rounding loss per coordinate would therefore be too expensive. The following estimate makes the loss proportional to their total entropy. Set $s_0=1-p_0=1229819/2000000$ and write $s$ for a proposed lower bound on the \emph{unconditional} absence probability of each coordinate.
+
+\begin{lemma}\label{lem:low}
+Let $q$ be a one-sided posterior on a finite history law $\mu$, with $\E_\mu q\ge s$ and $e=\E_\mu h(q)\le w$. Put $U_i=\E_{\mu\otimes\mu}h(xy)$, with $x,y$ denoting the two posterior rates. Given a joint history controlled at $\rho\in\{1,53/100\}$, a choice of one of two transitions preserves control and gives output at least
+\begin{equation}
+ \max\{0,L_\rho(2se-U_i)\},\qquad L_\rho=(a/r_\rho+b)^{-2}.
+ \label{eq:low}
+\end{equation}
+Here $a=.115$, $b=.37$, $M=2.03$, $C=2.46$, and the parameters are
+\[
+\begin{array}{c|cc}
+\rho&t_\rho&r_\rho\\\hline
+1&159764857/50000000&25451121/20000000\\
+53/100&10000/1827&29385429/20000000.
+\end{array}
+\]
+The estimate applies whenever $s>Cw$ and
+\begin{equation}
+ r_\rho^2\le 1+2t_\rho(s-Cw)/M-t_\rho^2\rho/(4M^2).
+ \label{eq:square}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Put $x_0=.82114526$, $u(x)=\min\{(1-x_0)x/x_0,1-x\}$ and
+$f_0(x)=\sqrt{h(x^2+u(x)^2)}$. The two transitions use amplitudes zero and $u$. Both are admissible, since $0\le u(x)\le\min(x,1-x)$, and $u(x)^2\le[(1-x_0)/x_0]x(1-x)$, with $(1-x_0)/x_0<.53$.
+
+We first record the two pointwise inequalities
+\[
+ h(xy)\ge\sqrt{h(x^2)h(y^2)},\qquad
+ h(xy+u(x)u(y))\ge f_0(x)f_0(y).
+\]
+For the first, $e^t h(e^{-t})=t+1-\sum_{k\ge1}e^{-kt}/[k(k+1)]$ is positive and concave for $t>0$. Taking its logarithm and subtracting $t$ proves concavity of $v\mapsto\log h(e^v)$ for $v<0$. Apply midpoint concavity at $2\log x,2\log y$. For the second, split the square at $x_0$ in each variable. Write $r=xy+u(x)u(y)$. In the lower and mixed rectangles $r$ is a product of two positive increasing functions, since $u$ is proportional to $x$ on its lower branch. In the upper rectangle $2r-1=(2x-1)(2y-1)$. Here $v\mapsto\log h((1+e^v)/2)$ is concave by the expansion $h((1+z)/2)=\log2-\sum_{k\ge1}z^{2k}/[2k(2k-1)]$. Thus $\log h(r)$ has nonpositive mixed differences on each rectangle. Add the four-corner inequalities across the breakpoints inside $[x,y]^2$ and use symmetry and continuity. Exponentiating gives the claim.
+
+Set $d(x)=2xh(x)-h(x^2)$, $\alpha(x)=\min(1,Ch(x)/x)$ for $x>0$, with $\alpha(0)=1$, and
+\[
+ f(x)=\alpha(x)\sqrt{h(x^2)},\qquad g(x)=(1-\alpha(x))x/M.
+\]
+The one-variable interval certificate proves on $[0,1]$ that
+\begin{equation}
+ 2f(x)\le M(1+\alpha(x))h(x),\qquad
+ d(x)\le (af(x)+bf_0(x))^2.\label{eq:scalar}
+\end{equation}
+For specificity, the central cover has 2,828 leaves on $[10^{-6},1-10^{-6}]$. Each compares a lower interval endpoint on the right with an upper endpoint on the left. For $h$ the extrema on a cell are bounded by the endpoints and the possible maximum at $1/2$. Logarithms can be range-reduced by powers of two and bounded by
+\begin{equation}
+ \log y=2\sum_{k=0}^{49}\frac{z^{2k+1}}{2k+1}+R,\quad
+ z=\frac{y-1}{y+1},\quad
+ 0\le R\le\frac{2(1/3)^{101}}{101(1-1/9)}
+ \quad(1\le y\le2).\label{eq:log}
+\end{equation}
+This follows by integrating the geometric series. The endpoint checks can also be seen directly. The expansion
+\begin{equation}
+ xh(y)+yh(x)-h(xy)=\sum_{k\ge1}
+ \frac{x(1-x^k)y(1-y^k)}{k(k+1)}\label{eq:deficit}
+\end{equation}
+gives $0\le d(x)\le x^2$. For $0<x\le10^{-6}$ write $T=\log(1/x)>13$.
+Then $\sqrt{h(x^2)}/h(x)\le\sqrt{1+2T}/T<M$ and
+$f_0(x)^2\ge h(x^2)\ge 2Tx^2$. These imply \eqref{eq:scalar}.
+For $0<y=1-x\le10^{-6}$ we have $h(x^2)\le30\cdot10^{-6}$ and
+$2f(x)/h(x)\le2C\sqrt{30\cdot10^{-6}}/x<M$.
+Also $1-x^2-u(x)^2=2xy\in[1.99y,2y]$. Hence
+$f_0(x)^2\ge1.99y(\log(1/y)-.7)$. The identity
+$d(x)=(1-x)^2\log(1-x)+(1-x^2)\log(1+x)$ gives $d(x)\le2y\log2<b^2f_0(x)^2$ there. Both inequalities hold at $0,1$ by continuity.
+
+Combine the first pointwise product bound with $h(xy)\ge yh(x)$ and $h(xy)\ge xh(y)$, using weights $\alpha_x\alpha_y$, $(1+\alpha_x)(1-\alpha_y)/2$, $(1+\alpha_y)(1-\alpha_x)/2$. These weights sum to one. By \eqref{eq:scalar},
+\[
+ h(xy)\ge f(x)f(y)+f(x)g(y)+g(x)f(y).
+\]
+Put $A=\E_\mu f$, $\sigma^2=\cov_J(f,f)$ and $\beta=(s-Cw)/M$. We have $A\le Mw$, $\E_\mu g\ge\beta$, $0\le g\le1/M$. Thus $\var_\mu g\le1/(4M^2)$ and
+$\E_J f(x)g(y)\ge\max(0,A\beta-\sigma\sqrt\rho/(2M))$.
+With $t=t_\rho$ we have $0\le tA\le tMw\le1$. Bound this maximum below by $tA(A\beta-\sigma\sqrt\rho/(2M))$. Completing the square in $\sigma$ now gives $\E_Jh(xy)\ge r_\rho^2 A^2$ by \eqref{eq:square}. The other transition gives at least $(\E_\mu f_0)^2$ by the second pointwise inequality and positive semidefiniteness.
+
+Finally \eqref{eq:deficit} follows by expanding $h$. Its terms form an inner product, bounded by $\sqrt{d(x)d(y)}$. Integrate against independent histories and apply \eqref{eq:scalar}. If $V^*$ is the better of the two output bounds, then
+\[
+ 2se-U_i\le(\E_\mu\sqrt{d})^2
+ \le(aA+b\E_\mu f_0)^2\le(a/r_\rho+b)^2V^* .
+\]
+This proves \eqref{eq:low}. The choice compares expectations for the whole current law. In particular the mean hypothesis is imposed after recombining shared-prefix fibres.
+\end{proof}
+
+\section{The finite certificate and the strict inequality}\label{sec:certificate}
+The input to the numerical proof is a list of inequality multipliers (nonnegative integers), equality multipliers (signed integers), grid nodes and kernel data. The price scale for the multipliers is $10^{11}$. A proposed counterexample provides a collection of nonnegative pair measures and a low input $E$. The certificate prices valid inequalities so their total is nonpositive. Column by column the same total has a positive lower bound. We give the calculation in the unnormalized units used in the formal proof.
+
+\paragraph{Local inequalities and interpolation.}
+The 233 node positions are integers divided by $10^8$. Write $L(x)\le h(x)\le H(x)$ for their directed entropy enclosures. On a cell of width $d$, let
+\[
+ \epsilon_I=\min\{2d,d^2/(8\min_{x\in I}x(1-x))\},
+\]
+omitting the second term at an endpoint singularity. The curvature bound follows from $-h''(x)=1/[x(1-x)]$. For $-x\log x$ the chord error for a fixed width and interpolation fraction $t$ decreases as the cell moves to the right, by concavity of $\log$. At the left endpoint it is $-dt\log t\le d$. Reflect to treat the other term of $h$. Thus $D(x)=H(x)+\max_{I\ni x}\epsilon_I$ is an upper input table after interpolation. If $w_b,z_b$ are the group input bounds from Section~\ref{sec:couple}, enlarged to closed intervals, then for every one-sided law $\mu$ contributing to column $b$,
+\begin{equation}
+ \E_\mu(s-x),\quad \E_\mu(x-1),\quad
+ \E_\mu(w_b-D(x)),\quad \E_\mu(L(x)-z_b)\quad\le0 .
+ \label{eq:locals}
+\end{equation}
+Here $z_b=.693148$ is sufficient in high columns. Multiplying any of these means by the expectation of a nonnegative node function gives a linear pair inequality under $\mu\otimes\mu$. Also $\E_{\mu\otimes\mu}f(x)f(y)=(\E_\mu f)^2\ge0$. For a fixed high coordinate, the first moment of $\mu$ and the product moment $\E_{\mu\otimes\mu}xy$ are its unconditional absence probability and its square, independently of stage. These observations justify the local, square and moment rows.
+
+For an independent union, the output minus input uses the same two rounding cells. At fixed $y$ the quotient of second derivatives of $h(xy)$ and $h(x)$ is $y(1-x)/(1-xy)$. A lower bound $\alpha$ on that quotient makes $h(xy)-\alpha h(x)$ concave. Thus if a certified profile pays $a_x^2$ for the input chord error at a node, a sufficient debit for the $x$ half of the input in the pair average is $(1/2-\alpha)_+a_x^2$ in rounded expectation. Repeat in $y$. On a cell $[l,r]$ with $d=r-l$, the profile suffices if $\min(a_l,a_r)^2\ge2d$ or $2\min_{[l,r]}x(1-x)(a_l+a_r)^2\ge d^2$. For the latter use $(1-t)a_l^2+ta_r^2\ge t(1-t)(a_l+a_r)^2$. These tests and the outward corrections $H-L$ give the independent output row. The spectral output uses \eqref{eq:spectral} with independently verified nodewise entropy floors.
+
+\paragraph{Inventory.}
+Table~\ref{tab:rows} lists every priced row in the 122-stage certificate. The relative prices may be found by reading the \code{leq} and \code{eq} arrays. The use of the numerical data is summarized in Lemma~\ref{lem:cert}. Its constants are integers in the units of that lemma.
+
+\begin{table}[ht]
+\centering\small
+\caption{The 49,374 multipliers in \code{clock0905}. The first eight lines are inequalities and the last three are equalities.}\label{tab:rows}
+\begin{tabular}{@{}lrl@{}}
+\toprule
+Identifier(s) & Count & Mathematical meaning\\\midrule
+\code{row} &39,893& Local mean and entropy tests \eqref{eq:locals}\\
+\code{square} &116& Squares of means\\
+\code{pairOrder} &80& Monotonicity of a posterior hinge\\
+\code{adaptiveCharge} &72& Ordered insertion, with a cap on the bias\\
+\code{affineTail} &8,886& Affine lower bounds after observing a prefix\\
+\code{affineBudget}, \code{insideBudget} & $2+77$ & Boundary and interior cuts\\
+\code{finiteG} &2& Middle-coordinate kernels\\
+\code{blend}, \code{meshUcurve}, \code{mesh} &$1+1+1$& Low, independent and spectral comparisons\\
+\code{same} &121& Equal first moments over high stages\\
+\code{same2} &121& Equal product moments over high stages\\
+\code{entropy} &1& Entropy normalization in the input file\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{lemma}[Certificate inequality]\label{lem:cert}
+Suppose that $\E X_i\ge s_0$ at every coordinate. The measures from the uniform family satisfy
+\begin{equation}
+ \frac{14658525}{122}n+120712m+9998E\le0.
+ \label{eq:contradict}
+\end{equation}
+\end{lemma}
+\begin{proof}
+Here are the finite checks and the passage from them to \eqref{eq:contradict}. Write $W_b$ for the pair measure in column $b$ and $\pi_b$ for its one-sided marginal. For $b<122$ their common mass is $n/122$, and for $b=122$ it is $m$. Each row from a coupling or an insertion is written as output minus allowed input, so its integral against the data of the actual family is nonpositive. The tail rows use a common guaranteed output for each cut and later stage. Group the 8,886 tail entries by the cut and stage to which they refer. In the 6,557 occupied groups the sums of the prices agree exactly with the amounts allowed by the 79 cut budgets. The two middle-kernel prices $4309016964$ and $5951765475$ sum to the total budget price $10260782439$. The order, insertion and entropy comparisons above justify the resulting upper bound
+\begin{equation}
+ \sum_b \int K_b\,dW_b+P+S_{s_0}(E,U,V)\le0.\label{eq:bill}
+\end{equation}
+Here $K_b$ is the priced common pair kernel (including its clock weight), and $P$ is the sum of the resulting one-node contributions. In the notation of the repository these are \code{commonAmount} integrated per column and the amount of \code{physicalBook}. The low-group variables are $U=\sum U_i$ and $V=\sum_i\max(0,L_1(2s_0e_i-U_i))$. In particular $V\ge0$ and $U\le2E$, since the entropy of a product of two binary variables is bounded by their joint entropy. For a general $s$ the scalar expression is
+\begin{align}
+ S_s(E,U,V)={}&90002082342(U-E)+9997917658[L_{.53}(2sE-U)-E]\notag\\
+ &+8530124712[L_1(2sE-U)-V]+10260782439(V-E)
+       -425478465E.\label{eq:scalarbill}
+\end{align}
+Inserting the two rational $L_\rho$ from Lemma~\ref{lem:low} gives $S_{s_0}\ge9998E$ for every $E\ge0$, $U\le2E$, $V\ge0$. The coefficient of $U$ is nonpositive and that of $V$ nonnegative, so substitute $U=2E,V=0$. This rational comparison is also checked in \clk{LowFloor}.
+
+For clarity we specify the column test. With $\overline f(x,y)=(f(x)+f(y))/2$ and $\operatorname{sym}$ denoting the average under interchange of $x,y$, the tested inequality has the form
+\begin{align}
+ F_b\le{}&K_b(x,y)+\overline{N_b}(x,y)
+     +a_b\overline x+b_bxy-\sum_k\lambda_{bk}f_k(x)f_k(y)\notag\\
+ &+\sum_{t=0}^3\operatorname{sym}\{u_{bt}(x)\phi_{bt}(y)\}.
+ \label{eq:col}
+\end{align}
+Here $\overline x=(x+y)/2$, $N_b$ is the integer node table, $a_b,b_b$ are signed moment prices, $\lambda_{bk},u_{bt}\ge0$, and $\phi_{bt}$ are the four local expressions in \eqref{eq:locals} at $s_0$. Four shared matrices bound the pair kernels from below. Once denominators are cleared, \eqref{eq:col} is checked for every node pair in each of 123 columns. In the packed integer test the common denominator is $2\cdot10^{16}\cdot768$. A second comparison, in 31 batches of node contributions, verifies
+\[
+ \sum_b\int (N_b-64)\,d\pi_b\le P .
+\]
+The integer 64 pays for all directed rounding in this comparison. The two certified raw floors are
+\[
+ \sum_{b<122} F_b=14666333,\qquad F_{122}=120776 .
+\]
+See \clk{PhysicalFloor}, \clk{Discharge} and \clk{FinalSum} for the integer tests, batch assembly and totals. These are componentwise comparisons, independent of the input family.
+
+Integrate \eqref{eq:col} against $W_b$. The local and signed-square terms together are nonpositive under the hypothesis, by \eqref{eq:locals} and the product representation of $W_b$. The high moment terms have common integrals and their respective prices sum to zero, while the two middle prices vanish. Summing, allowing the debit of $64$ in each column and using \eqref{eq:bill}, gives
+\[
+ (14666333-122\cdot64)n/122+(120776-64)m+S_{s_0}(E,U,V)\le0 .
+\]
+This proves \eqref{eq:contradict}.
+\end{proof}
+
+\begin{proof}[Proof of the family-wise assertion of Theorem~\ref{thm:main}]
+For $N=1$, an element of the nonempty member has frequency one. For $N>1$, suppose every $p_i\le p_0$. Then every mean absence is at least $s_0$. Lemma~\ref{lem:cert} forces $n=m=E=0$, whereas \eqref{eq:chain} gives $E=\log N>0$ when $n=m=0$. This contradiction yields the strict inequality. Numbering the finite union of the members preserves unions, the size $N$, and every occurrence count, so there is no finiteness assumption on the ambient type.
+\end{proof}
+
+\subsection{Uniform slack and the infimum}\label{sec:strict}
+A strict bound for each finite family alone yields a weak bound on the infimum. We now keep track of the dependence on the marginal threshold in the same certificate.
+
+\begin{proof}[Proof that $\uc>p_0$]
+Let $s=s_0-\eta$ and keep all the integer tables fixed. In \eqref{eq:square}, at $s=s_0$ the right side minus $r_\rho^2$ is, in the order $\rho=1,.53$,
+\[
+ \frac{2387759}{400000000000000},\qquad
+ \frac{715583318874883399}{55021086464400000000000000}.
+\]
+Both are positive. Thus for all sufficiently small $\eta>0$, the same $t_\rho,r_\rho,L_\rho$ work at $s$ with all other parameters of Lemma~\ref{lem:low} fixed. Use its new guarantee in each low step, including those after a cut, and put $V=\sum_i\max(0,L_1(2se_i-U_i))$. The proof of \eqref{eq:bill} then gives the same inequality with $S_s$. Indeed the independent budget uses $U$, the spectral budget uses $L_{.53}(2sE-U)$, the cut budgets use $V$, and the low comparison is $L_1(2sE-U)\le V$. The adaptive charge uses $E$ alone. In particular no change of a node table or a tail price is required. By \eqref{eq:scalarbill},
+\[
+ S_s(E,U,V)=S_{s_0}(E,U,V)-\eta K E,\qquad
+ K=2(9997917658L_{.53}+8530124712L_1).
+\]
+The estimate $S_{s_0}\ge9998E$ applies to this new $V$ as well.
+
+The remaining use of the frequency threshold is the first local inequality of \eqref{eq:locals}. Its old integrand $s_0-y$ now has mean at most $\eta$ in each one-sided law. Let $W=\max_{b,x}u_{b0}(x)$, a finite absolute constant from \eqref{eq:col}. For each context, independence of the auxiliary pair bounds this local term by $W\eta$. The total mass of the 123 columns is $n+m$. All other local inequalities, the square rows and the moment cancellations hold as before. Repeating the summation with these two losses gives
+\[
+ (14658525/122-\eta W)n+(120712-\eta W)m+(9998-\eta K)E\le0 .
+\]
+One can take $\eta=10^{-12}$. Indeed $2t_\rho/M<6$ in both cases, so reducing $s$ by $\eta$ preserves both displayed square margins. From the two rational $L_\rho$ one obtains $K<1.81\cdot10^{11}$. The largest of the $123\cdot233$ entries $u_{b0}(x)$ is $182040593309$, at stage 91 and node 55 (zero-based). To reproduce it, maximize the price over JSON keys $(\mathrm{row},b,i,0)$, taking missing prices as zero. Equivalently, read the first of the four local tables in each \code{TailData/Column} file. Thus $\eta W<1$ and $\eta K<1$. All three coefficients are positive independently of $\F$. Every family would give the same contradiction if all its frequencies were at most $p_0+\eta$. The singleton case still has frequency one. Taking the infimum gives $\uc\ge p_0+\eta>p_0$.
+\end{proof}
+
+\subsection{The earlier certificate at 0.38494648}
+The earlier argument has 96 equal stages and uses only boundary cuts~\cite{r3}. For a fixed coordinate one conditions on its stage and on the stages of the other high coordinates, breaking ties by index. The same-histories comparison uses the same assignments to the other points under both reads. The grid has 141 nodes, the certificate 33,810 rows, and the number of affine tail offers is 6,112. This proof predates the ordered insertion rows. Its strict conclusion follows from a different final margin, which is worth recording for reproducibility.
+
+In its raw units write $h_*=n/96$, let $N_*>0$ be the normalizer (the sum of the lower nodal input estimates and the true low input), and put $T=-15091042h_*+7106267m$. The lower nodal input bounds give
+\[
+ 96(379633/10^6)h_*+(89633/10^6)m+E\le N_* .
+\]
+The positivity follows from this inequality and \eqref{eq:chain} for $N>1$. Under mean absence at least $61505352/100000000$, the 97 columns imply
+\[
+ T\le-414369N_*+333944E+234h_* .
+\]
+The last term is the allowance for positive tail-price overspends. Multiplying the normalization inequality by $414369-282$ shows
+$282N_*\le T+414369N_*-333944E-234h_*$ by direct rational comparison of the three coefficients. The right side is nonpositive. This proves the earlier strict bound, with certified normalized slack at least $282/10^{11}$. The newer theorem also implies this bound by rational comparison.
+
+\section{Formalization and reproduction}\label{sec:formal}
+The two public declarations compare a rational multiple of the family size with the number of members containing a witness.
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}\toprule
+Public declaration & Underlying theorem\\\midrule
+\code{FranklFrequency.union_closed_3850905} & \code{Frankl.frankl_3850905}\\
+\code{FranklFrequency.union_closed_38494648} & \code{Frankl.frankl_38494648}\\
+\bottomrule\end{tabular}
+\end{center}
+The public interface assumes a finite family of finite sets over a type with decidable equality, closure under binary union and existence of a nonempty member. Section~\ref{sec:strict} is a paper deduction from the certificate. The model calculations in Section~\ref{sec:ceiling} have separate numerical and analytic checks.
+
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\textbf{Replaying the proof.} The following commands select the published 122-stage snapshot and its pinned dependencies~\cite{r4}.
+\begin{verbatim}
+git clone https://github.com/Asaka-Astronage/frankl-3850905
+cd frankl-3850905
+git checkout 67375c795007517d947ea4bf97e092bfc8dc4fb9
+lake exe cache get
+lake build
+lake env lean Solution.lean
+lake comparator --config comparator.json
+\end{verbatim}
+\end{minipage}\par\medskip
+For the earlier proof the same Lake commands apply after checking out revision \gh{Asaka-Astronage/frankl-38494648/tree/9836e9067d73d434fc34d89cae2b79a0813af022}{\code{9836e9067d73}} of the 96-stage repository~\cite{r3}. Both projects use Lean~4.37.0-rc1. Their manifests pin Mathlib, at revision \gh{leanprover-community/mathlib4/tree/31ce06eaadf4a200c0e1407c5f10953cf606b8f8}{\code{31ce06eaadf4}} for the larger project. The build checks the materialized integer tables against rational bounds in the kernel. The three axiom dependencies are \code{propext}, \code{Classical.choice} and \code{Quot.sound}. The challenge files state the targets separately from the solutions.
+
+The SHA-256 digests are for the uncompressed JSON bytes. Run the first command in the 122-stage package and the second in the 96-stage package.
+{\small
+\begin{verbatim}
+gzip -dc certificate/clock0905.json.gz | shasum -a 256
+# 8a00e5ceb95ac345b3eeb73dddd8208b988e04e8c78731c6ab049b01fc7bdde9
+shasum -a 256 certificate/frankl-38494648.json
+# 99b629221a5ee80a4260a874f13d0358dfb047648e53ad90a077187c6e5156c5
+\end{verbatim}
+}
+Counting entries by identifier in the two multiplier arrays, checking the clock total and summing the price fields identifies the inputs in Table~\ref{tab:rows}. For the mathematical checks the larger package includes \clk{SupportLines} for affine offers, \clk{ActualInside} for cuts, \clk{ChargeColumns} for insertion, \clk{ActualSpectral} for the correlation bound, and \clk{Batches} for accumulation. Independent binary fixed-point and decimal-interval evaluations of the original certificates also accept both targets.
+
+\paragraph{Kernel and registry status (4 December 2026).}
+For the stronger theorem the project records a clean stock Lake build of 3,177 project modules. The stock statement and axiom comparisons passed. The verified con-ron kernel accepted all 216,087 declarations in the solution export, and LeanChecker replayed the 3,176 solution modules against their imported environments. The local official Comparator run reached its time limit in the final serial replay. The hosted \href{https://github.com/Asaka-Astronage/frankl-3850905/actions/runs/46812167110}{Palomar preflight for the larger proof} also exhausted its runner budget. For the earlier proof the local stock Comparator, con-ron and NanoDa all completed successfully. Its \href{https://github.com/Asaka-Astronage/frankl-38494648/actions/runs/47202791140}{Palomar preflight} is pending. The \href{https://palomar-registry.org/}{Palomar registry} publishes completed registrations. Human expert review of the two packages is pending.
+
+\section{What the retained information can certify}\label{sec:ceiling}
+A relaxation records necessary constraints on the histories of a designated high coordinate, its middle and low entropy allowances, and the outputs guaranteed by the permitted protocols. An assignment satisfying all these constraints at frequency $p$ obstructs a contradiction from those constraints at that cap. A true family must additionally realize all the coordinates, including every auxiliary signal, with bounded frequencies under the same uniform law.
+
+\begin{table}[ht]
+\centering\small
+\caption{Information retained at successive stages. A model frequency bounds the corresponding relaxation from above.}\label{tab:ladder}
+\begin{tabular}{@{}p{.39\linewidth}p{.26\linewidth}p{.26\linewidth}@{}}
+\toprule
+Information & Lower bound & Model or ceiling\\\midrule
+Independent union & $\psi$ & Equal-rate product bits\\
+Dependent protocols with a product lower estimate~\cite{Jiang,CS} & $0.3828852549667978$ & $c_*=0.3828852599\ldots$\\
+Three high stages and two shared boundaries & $0.384476116$ & $0.384476189179$\\
+Many boundaries, fibre-dependent affine bounds & $0.38494648$ & $0.384989484951$\\
+Cuts within stages, ordered insertion and posterior order & $0.3850905$ & $0.385106872529$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The last three model entries in Table~\ref{tab:ladder} come from numerical certificates for the respective relaxations~\cite{ladder}. The three-stage model has a nested live branch at each stage. Sharing more cuts tests this branch at more times. The last model permits a positive terminal probability of learning with certainty that the designated point is absent. To locate the ideal ceiling near $0.385116$, first remove that terminal atom.
+
+\subsection{The single survival process}
+Write $s=1-p$, $M_2=\log2$. At a time with parameter $q\ge s$ the posterior absence probability is $q$ with probability $s/q$ (the live branch), and zero otherwise. Make the live events nested as $q$ increases. Take a uniform variable $U_0$ on $[0,1]$, declare the point absent for $U_0<s$, and reveal whether $U_0<s/q$. The input and independent output at this time are
+\[
+ (s/q)h(q),\qquad (s/q)^2h(q^2).
+\]
+A cut at parameter $c\le q$ gives a live pair in two conditionally independent continuations with probability $(s/c)(c/q)^2=sc/q^2$. Every admissible lower kernel for the shared experiment must also be valid on an independent pair of histories within that fibre. Its entropy guarantee is bounded by zero when either rate is zero and by $M_2$ on the live pair. The initial cut bounds the corresponding whole-sequence comparison as well. In \eqref{eq:ordered}, $C_t=0$ and a live previous rate $q>1/2$ incurs the cost $M_2-h(q)$. The terminal constraint is strongest since the charge is nonnegative and the remaining high input decreases.
+
+Allow middle coordinates with posterior rates $0,r$ of mean $s$, with $r^2\ge1/2$ and $s h(r)/r\in[w,z]$. Their independent output is $(s/r)^2h(r^2)$. It also bounds their kernel guarantees. On two live histories with independent rounding, the mean joint absence after a Gram perturbation is $r^2+\|\E u\|^2\ge r^2$. Use concavity and the decreasing branch of $h$. A zero rate forces joint absence probability zero.
+
+For the low group the ideal costs are independent output $2s$ times its input and zero dependent guarantee. They arise as limits from rates $1/2,1,0$ with probabilities $\mu=(a,s-a/2,p-a/2)$. Their input is $aM_2$ and their independent output is $2saM_2+O(a^2)$. For the dependent output use the comparison law $\mu\mu^{\top}+vv^{\top}$ with $v=(4a,-\mu_2/4,\mu_2/4-4a)$, where $\mu_2=s-a/2$. For small $a$ at our parameters it is nonnegative, has the given marginals and is controlled at $.53$, since $\sum v_i^2/\mu_i\to s/(16p)<.53$. The ambiguous--one entry vanishes. Only the ambiguous--ambiguous entry, of mass $17a^2$, can contribute entropy. Rescaling the total amount of low input gives the claimed limit.
+
+Let $\nu$ be the distribution of time spent at the successive live rates. Define
+\[
+ A(q)=h(q)/q,\quad B(q)=h(q^2)/q^2,\quad C(q)=M_2/q^2,
+ \quad g(q)=(M_2-h(q))/q .
+\]
+The mean independent surplus divided by $s$ is $\int(sB-A)\,d\nu$.
+Write $G=\int g\,d\nu$ and let $T$ be the maximum of zero and
+$\sup_{s\le c\le1}\int_{[c,1]}(cC-A)\,d\nu$.
+At an atom a cut just after the flag is revealed and before any of the dwell time is read gives its maximal contribution, since $qC(q)-A(q)=g(q)\ge0$. Write the low and middle inputs per high coordinate as $se,sm'$. For a middle type $r$ put
+$\delta=s h(r^2)/(r h(r))-1$ and $\gamma=2s-1$.
+The independent, shared and ordered constraints reduce to
+\begin{equation}
+ \int(sB-A)\,d\nu+\gamma e+\delta m'\le0,\qquad
+ T+\delta m'\le e,\qquad G\le e+m'.\label{eq:model}
+\end{equation}
+For a mixture of middle types use their input-weighted value of $\delta$.
+
+\paragraph{An explicit obstruction at $0.3852$.}
+Take $p=.3852$, $r=.803$ and $q_j=s+j(.68842-s)/23$ for $0\le j\le23$. Write $A_j=A(q_j)$ and similarly for $B_j,C_j$. Starting at $d_{23}=1$, set
+\[
+ d_j=\frac{q_{j+1}-q_j}{q_jC_j-A_j}\sum_{k>j}d_kC_k
+ \quad(j=22,\ldots,0).
+\]
+Normalize the $d_j$ to sum to one and use them as the masses of $\nu$. The denominator is $g(q_j)>0$. Subtracting the cut expressions at successive nodes shows that they are equal. Between nodes the expression increases with $c$ until the next node. Hence $T=d_{23}g(q_{23})$ with the normalized weight. Take
+\[
+ e=(T+\delta G)/(1+\delta),\qquad m'=(G-T)/(1+\delta).
+\]
+The shared and ordered constraints are equalities. Outward bounds sufficient to verify the remaining assertions are
+\[
+\begin{array}{c|c@{\qquad}c|c}
+ s h(r)/r &( .37991,.37992)&s A_{23}&(.55401,.55402)\\
+ T&(.02058,.02059)&G&(.06784,.06786)\\
+ e&(.02076,.02077)&m'&(.04708,.04710).
+\end{array}
+\]
+The left side of the independent inequality in \eqref{eq:model} is in
+$(-.00002528,-.00002527)$. To reproduce the bounds, enclose each logarithm by \eqref{eq:log} after range reduction, round each arithmetic operation outward to multiples of $10^{-36}$, run the displayed backward recurrence, and divide all weights by their sum. Raising $e$ slightly makes the last two inequalities strict while preserving the first. Finite approximations of the ideal costs then preserve feasibility. This example also works at slightly smaller $p$ by continuity. Thus even at $0.3852$ these comparisons permit a model.
+
+\subsection{The ideal threshold and the larger relaxation}
+For the full-support, single-survival model in \eqref{eq:model} the ideal threshold $p_*$ satisfies
+\begin{equation}
+ .38511608560606707524 < p_* < .38511608560606707526 .
+ \label{eq:ideal}
+\end{equation}
+Here the threshold is the infimum of feasible caps in this model, allowing arbitrary dwell distributions, the best two-atom middle types, the ideal low costs, and the $\log2$ envelope for a live pair.
+
+Near the root the cheapest middle type satisfies $s h(r)/r=.38$. Indeed $h(r)/r$ is strictly decreasing, and $K(r)=h(r^2)/(r h(r))$ increases on the allowed interval, which lies in $(.8,.99)$ for $s\in[.6148,.6150]$. Thus $\delta=sK(r)-1$ is minimal at that endpoint, also among mixtures. Since $0\le T\le G$ and $0<\delta<\gamma$, minimizing $\gamma e+\delta m'$ gives precisely the intersection of constraints used above. The inequality $T\le G$ follows from $c\le q$ in each tail. Set
+\[
+ \lambda=(\gamma-\delta)/(1+\delta),\qquad \kappa=\gamma-\lambda .
+\]
+The minimum independent surplus at fixed $\nu$ is $\int(sB-A+\kappa g)\,d\nu+\lambda T$.
+
+We give matching distributions for the minimization over $\nu$ and the maximization over cuts. Write $L(q)=qh(q)$, $J(q)=h(q^2)$, $D(q)=q(M_2-h(q))$, and $\alpha=\kappa/s$. Choose $b\in(.687,.690)$ from $J'(b)-2L'(b)+\alpha M_2=0$. The lower endpoint condition of this scalar boundary problem determines $s$:
+\begin{equation}
+ Z(b)=2,\qquad
+ D Z'=L'Z-J'-\alpha M_2,\qquad
+ s Z(s)(M_2-h(s))=M_2-h(s^2).
+ \label{eq:root}
+\end{equation}
+Take a cut distribution with cumulative function
+$U(q)=(sZ(q)-1-\kappa)/\lambda$ on $[s,b]$, with its initial atom at $s$. Let $V(q)=\int_{[s,q]} c\,dU(c)$. The potential of the averaged cut, multiplied by $q^2$, is
+\[
+ P(q)=sJ(q)-(1+\kappa+\lambda U(q))L(q)
+                  +\kappa M_2 q+\lambda M_2 V(q).
+\]
+The endpoint equation gives $P(s)=0$. On $[s,b]$ the differential equation gives $P'=0$, and above $b$, $P'/s=J'-2L'+\alpha M_2>0$. To verify the cut is a probability distribution, $U(s)>0$ follows from the boundary equation and $(M_2-h(s^2))/(M_2-h(s))>1+\kappa$. Also $U(b)=1$. On $[s,b]$ one has $L'>0$, $L''<0$ and $J''L'-J'L''>0$. Hence $R=(J'+\alpha M_2)/L'$ increases there. Solving the linear equation for $Z-R$, with terminal value zero, gives
+\[
+ Z(q)-R(q)=\int_q^b R'(x)\exp\left(-\int_q^x L'(v)/D(v)\,dv\right)dx\ge0.
+\]
+Thus $U$ is nondecreasing. The sign above $b$ follows since $(J'-2L')/2=(1-q)\log(1-q)+q\log(1+q)$ has positive derivative there. Integrating $P(q)/q^2$ yields a lower bound of zero on the minimized surplus.
+
+Conversely put unit mass at $b$ and density $qN(q)/(M_2-h(q))$ below $b$ on $[s,b]$, where
+\[
+ N(q)=\frac{M_2}{b^2}\exp\left(\int_q^b\frac{M_2}{v(M_2-h(v))}\,dv\right).
+\]
+Normalize the total mass. Before normalization $N$ is the tail integral of $C$ against this measure, by its derivative and its value at $b$. Differentiating the cut expression now gives zero on $[s,b]$, so every cut charged by $U$ attains $T$. As $P$ vanishes on the support of $\nu$, the independent surplus is zero as well. The boundary is unique near this root. For fixed $\nu$ the reduced surplus is $\int(sB-A)\,d\nu+\gamma G+\lambda(T-G)$. As $s$ increases, $r$ increases, $\lambda=2/K(r)-1$ decreases, and $q\ge s$ becomes more restrictive. The surplus increases strictly, since cuts below the support cannot improve $T$.
+
+For numerical details, the signs of $K'$ and $J''L'-J'L''$ can be checked by interval substitution on $[.8,.99]$ with width $1/40000$ and on $[.61,.69]$ with width $.00008$, respectively. The derivative numerator and determinant have lower bounds $982983/10^8$ and $9760328/10^8$. To enclose the root, bracket $r,b$ by bisection at the two rational endpoints of \eqref{eq:ideal}. A backward interval Taylor integration of \eqref{eq:root} of order 26 gives enclosures for $sZ(s)(M_2-h(s))-(M_2-h(s^2))$ contained respectively in $(1.00,1.02)10^{-20}$ and $(-1.66,-1.65)10^{-20}$. The normalized Taylor variable is $256(q-q_{\rm start})$, of absolute value at most $1/16$ per step. The truncation allowance is $16|v|^{27}/(1-|v|)$ at normalized step $v$. A forward integrating-factor calculation of order 23 on 400 subintervals independently gives the same signs.
+
+A finite model at $.385116085620$ uses 1,024 cubic Bernstein pieces for the cumulative dwell law, $10^{16}$ subdivisions per piece, and a final dwell atom. For the realization of a flag at time $\tau$, use $L=\lceil\tau^{-k}\rceil$ disjoint records of $k$ signal coordinates, with the records independent conditional on the flag. Each record is, with probability $\alpha_0=3/8$, a uniform word with that parity. Otherwise it is a word of independent Bernoulli presence bits of rate $r_0=(p-\alpha_0/2)/(1-\alpha_0)$. Incomplete records give no information about the flag, since a proper subset of a parity word is uniform. By time $t$ the probability of seeing any complete record is at most $Lt^k$. After $\tau$ the sum of parity signs over complete records distinguishes the two flag values. Its two conditional means differ by $2\alpha_0Lt^k$ and its variance under either value is at most $Lt^k$. The midpoint test has error at most $1/(\alpha_0^2Lt^k)$. Thus the early information and the late error can be made arbitrarily small outside a small time window. Each signal has presence probability $p$, and even conditional on the other signals its entropy is at least $(1-\alpha_0)h(r_0)>.38$ by conditioning further on its background choice and the flags. The background words give full visible support. In a shared experiment conditional Jensen bounds the joint live probability by that obtained by giving both histories all the flags up to the end of the window. The short window itself costs at most its length times a uniform entropy bound.
+
+A rational probability law with finite union-closed support $S$ can be realized by uniform sampling. Clear denominators to obtain positive integer multiplicities $k_x$. Give each $a\in S$ a private ordered block of $k_a-1$ elements. A lift of visible word $x$ uses the empty part of that block if $x\subsetneq a$, an arbitrary initial segment if $x=a$, and the whole block if $x\not\subseteq a$. Only the block at $a=x$ varies, so there are exactly $k_x$ lifts. For a union with visible word outside $a$ at least one input already fills the block. For a union strictly inside $a$ both parts are empty. For a union equal to $a$ the two parts are initial segments, possibly empty. This proves closure block by block. Each private bit has conditional entropy at most $\PP(x=a)\log2$ after reading the visible word. For example, the chance of any fixed pattern on eight bits of one incomplete record is at most $\max(1/2,r_0,1-r_0)^8$. With $k>8$ this makes every private conditional entropy less than $.09$ at the parameters above. Rational approximation preserves this strict margin. The finite model at the frequency quoted above has lower margins $14470970$, $2901718$ and $4717557$, in units of $10^{-18}$, for the independent, all shared and all ordered inequalities, after the discretization and flag allowances.
+
+Permitting terminal certainty of absence gives a smaller obstruction for the ordered rows. If $\ell$ is the mass still live when the last phase starts and $m_t$ the mass revealed to have absence probability one, the three posterior atoms have probabilities
+\[
+ (Q,\PP)=(0,1-\ell),\quad ((s-m_t)/(\ell-m_t),\ell-m_t),\quad(1,m_t).
+\]
+These probabilities preserve the mean $s$. In \eqref{eq:ordered} the newly certain mass reduces the probability that a zero can be changed to a one. For example, if a past rate was $q$ in the first phase, the addable and present masses on its live branch, including the branch probability, are $s-m_t$ and $s/q-s$. The positive homogeneity of $G(p,d)$ gives its ordered contribution $G(s/q-s,s-m_t)$. On a past live branch in the last phase this becomes $G(\ell-s,s-m_t)$. Evaluating these functions on each constant-rate phase and checking the cuts just before its end gives the finite three-atom bound $.385106872529$ in Table~\ref{tab:ladder}. Thus \eqref{eq:ideal} is an optimum in the one-survival class, while the ordered relaxation admits other models below it. Subsequent calculations in this project using the same ordered inequalities report a paper certificate at $.38509615$~\cite{ladder}. Allowing several missing points to be inserted together even when individual insertions fail gives a different collection of constraints. The associated, as yet unrefereed, paper certificate reports that every finite union-closed family with a nonempty member has an element of frequency greater than $.3851086$. The two Lean theorems presented here use the certificates in Section~\ref{sec:formal}.
+
+The obstruction concerns the retained information about a designated coordinate. A union-closed family would have to satisfy the frequency hypothesis again when every signal coordinate in turn is designated.
+
+\section*{Authorship and use of AI}
+OpenAI Codex (GPT-6.2 series) and Anthropic Claude produced the mathematics and the text of this paper. They were also used to develop the numerical certificates, prepare the Lean formalizations, and check the arguments and computations. Lean~4 verified the two family-wise frequency theorems. The uniform-slack argument and the ceiling calculations have the respective checks described above. No human has checked the mathematics of this paper; the checks described above are machine checks (Lean, independent certificate replays) and AI reviews. The human submitting author, \authorname, takes responsibility for the submission, the references and this disclosure.
+
+\begin{thebibliography}{99}\small
+\bibitem{AHS} R. Alweiss, B. Huang and M. Sellke, Improved lower bound for Frankl's union-closed sets conjecture, \emph{Electron. J. Combin.} 31 (2024), P3.35. \href{https://doi.org/10.37236/12232}{doi:10.37236/12232}.
+\bibitem{BB} D. Bhattacharjee and U. Bhattacharya, Attaining the entropy limit for union-closed families, preprint (2026). \href{https://zenodo.org/records/23645724}{Zenodo, version 1.2.1}.
+\bibitem{BS} H. Bruhn and O. Schaudt, The journey of the union-closed sets conjecture, \emph{Graphs Combin.} 31 (2015), 2043--2074. \arx{1309.3297}.
+\bibitem{Cambie} S. Cambie, Better bounds for the union-closed sets conjecture using the entropy approach (2022). \arx{2212.12500}.
+\bibitem{CL} Z. Chase and S. Lovett, Approximate union closed conjecture (2022). \arx{2211.11689}.
+\bibitem{CS} S. Costa and A. Sadhu, Beyond Liu's 0.382709 threshold for the union-closed sets conjecture, Theorem 1.2 and Section 7 (2026). \arx{2610.02295}.
+\bibitem{Galvin} D. Galvin, Three tutorial lectures on entropy and counting (2014). \arx{1406.7872}.
+\bibitem{Gilmer} J. Gilmer, A constant lower bound for the union-closed sets conjecture (2022). \arx{2211.09055}.
+\bibitem{hhmm} hhmm-umr, Frankl's union-closed sets conjecture in Lean~4, formalization of the $0.38272$ bound (2026). \gh{hhmm-umr/union-closed-lean}{GitHub repository}.
+\bibitem{Jiang} Y. Jiang, Entropy bounds and global couplings for union-closed families (2026). \arx{2609.08291}.
+\bibitem{Liu} J. Liu, Improving the lower bound for the union-closed sets conjecture via conditionally IID coupling, \emph{CISS} (2024). \arx{2306.08824}.
+\bibitem{Maspero} G. Maspero, A refined entropy bound for union-closed families, manuscript and computational certificates (2026). \gh{gregomaspero/union-closed-entropy-bound}{GitHub repository}.
+\bibitem{Moffat} A. Moffat, The ceiling of the single-letter entropy method for the union-closed sets conjecture, and a protocol that reaches it, preprint, v1.2 (2026). \gh{moffatstudio/union-closed-constant}{Manuscript and verification files}.
+\bibitem{Pebody} L. Pebody, Extension of a method of Gilmer (2022). \arx{2211.13139}.
+\bibitem{Peng} X. Peng (contributor), Frequent elements in union-closed families via random prefixes and coupled unions (2026). \href{https://hexagonmath.org/2612.00255v1}{Hexagon:2612.00255v1}. \gh{Galuisss/frankl-verification}{Lean formalization}.
+\bibitem{Quant} Quantavane, The union-closed sets conjecture, November 2026, including the November 22 update. \gh{arhancanli/quantavane-union-closed}{Proof, version history and certificates}.
+\bibitem{SU} A. Sadhu and T. Ursin, An improved lower bound for union-closed families, preprint (2026). \href{https://zenodo.org/records/23322347}{Zenodo 23322347}.
+\bibitem{Sawin} W. Sawin, An improved lower bound for the union-closed set conjecture (2022). \arx{2211.11504}.
+\bibitem{Tilt} F. Alderliefste (contributor), Frankl's frequency inequality at positive tilt, after Gilmer and Sawin (2026). \href{https://hexagonmath.org/pdf/2612.00261v1}{Hexagon:2612.00261v1}.
+\bibitem{Wei} F. Wei (GitHub: nuki019), Breaking the single-coordinate barrier for the union-closed sets conjecture, Lean 4 formalization (2026). \gh{nuki019/union-closed-03830}{GitHub repository}.
+\bibitem{Yu} L. Yu, Dimension-free bounds for the union-closed sets conjecture, \emph{Entropy} 25 (2023), 767. \href{https://doi.org/10.3390/e25050767}{doi:10.3390/e25050767}.
+\bibitem{ladder} \authorname, \emph{Entropy ladder for union-closed families}, unpublished computational notes (November--December 2026). See the dated ladder table and the notes on ordered insertion, the continuum optimum and three-atom models. The numerical files for the checks cited here are \nolinkurl{clock244-09615}, \nolinkurl{pool1086}, \nolinkurl{ordered-120k} and \nolinkurl{full-support-spline}.
+\bibitem{r3} \authorname, A strict 38.494648\% frequency bound, Lean proof, certificate and verification records (2026). \gh{Asaka-Astronage/frankl-38494648/tree/9836e9067d73d434fc34d89cae2b79a0813af022}{96-stage proof package}.
+\bibitem{r4} \authorname, A strict 38.50905\% frequency bound for finite union-closed families, Lean proof and certificate (2026). \gh{Asaka-Astronage/frankl-3850905/tree/67375c795007517d947ea4bf97e092bfc8dc4fb9}{122-stage proof package}.
+\end{thebibliography}
+
+\end{document}
