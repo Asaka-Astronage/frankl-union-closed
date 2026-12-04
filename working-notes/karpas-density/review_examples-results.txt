@@ -1,0 +1,5 @@
+Wang: members, size sum, internal edges, point degrees: 536447 11375172 4791936 [403326, 403326, 141279, 141279]
+S1 holds; L4 would require 2 log2(N) > 45; in fact it is < 40.
+五角形16（密度 1/2） disjoint: True sum of interval sizes: 21
+8点27（密度 0.105） disjoint: False sum of interval sizes: 239
+Z/11 の343（密度 0.167） disjoint: False sum of interval sizes: 2500
