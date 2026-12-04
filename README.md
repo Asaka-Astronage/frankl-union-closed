@@ -146,3 +146,5 @@ A separate conditional transfer shows that an infinite sequence of fixed-width f
 [38.50905% paper and Lean scope](papers/strict-frequency-bound/README.md) · [Unique short transversal](working-notes/balanced-union-pairs/unique-short-transversal/README.md) · [Positive tilt and the Reimer bound](working-notes/weighted-cube/reimer-tilt/README.md) · [Pairwise and higher intersection under admissible weights](working-notes/intersecting-subfamilies/README.md)
 
 [Half frequency at density 127/256 and a matching for the upper shadow](working-notes/karpas-density/README.md) · [Karpas Conjecture 6.1 through five points and L4 counterexamples](working-notes/karpas-density/normalized-bounds.md) · [Corrected weighted samples with and without the empty set](working-notes/weighted-cube/reimer-tilt/README.md)
+
+[Local union closure, the external shadow and finite rare-coordinate families (including the complete six-point bound)](working-notes/karpas-density/local-closure/README.md) · [Forty sixth-frequency search runs](working-notes/sixth-frequency-search/README.md). Exact finite results and the separate heuristic search have individual review and reproduction notes.

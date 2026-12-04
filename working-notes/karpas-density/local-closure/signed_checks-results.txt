@@ -1,0 +1,11 @@
+F2 n 2 families 82 max ||S_W||/sqrt(n-1) 1.0 max |W|/2^(n-1) 1.0
+F2 n 3 families 148 max ||S_W||/sqrt(n-1) 1.0 max |W|/2^(n-1) 1.0
+F2 n 4 families 193 max ||S_W||/sqrt(n-1) 1.0 max |W|/2^(n-1) 1.0
+F2 n 5 families 198 max ||S_W||/sqrt(n-1) 1.0 max |W|/2^(n-1) 1.0
+F2 n 6 families 200 max ||S_W||/sqrt(n-1) 1.0 max |W|/2^(n-1) 0.84375
+F2 n 7 families 200 max ||S_W||/sqrt(n-1) 0.990073 max |W|/2^(n-1) 0.703125
+F2 n 8 families 40 max ||S_W||/sqrt(n-1) 1.0 max |W|/2^(n-1) 0.5859375
+五角形16（密度 1/2） ['0', '9/8', '9/8', '5/2', '5', '5']
+8点27（密度 0.105） ['-101/128', '6873/8192', '-13/32', '59/64', '43', '43']
+Z/11 の343（密度 0.167） ['-681/1024', '992145/524288', '129/128', '1419/512', '121', '121']
+F1 identity ok on random (non-closed) families
