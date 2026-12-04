@@ -11,7 +11,7 @@ For a separating union-closed family with exactly $n=k-1+b$ support points and $
 | First strict improvement on the chain | $b^*(k)=\min\{b:m_k(k-1+b)<t\}\sim 2^{k-1}/(k-1)$ | Paper proof with finite rational certificates and independently reconstructed witnesses. |
 | Rank five | $m_5(10)=6/23$, $m_5(11)=7/24$, $m_5(12)=8/25$, and $b^*(5)=9$. At $b=9$ a 29-row family gives $10/29<9/26$. | Written reduction, integer enumeration in C++17, and explicit families. An internal ChatGPT reviewer reproduced the enumeration separately. A second replay reproduced the tables and independently checked the $b=7$ outside count. |
 
-These are grade B partial results. The internal ChatGPT reviews accepted A–C (with the rank-four dependency), A+, the asymptotic theorem and the rank-five proof. Lean coverage is specified above. At rank four, a concrete eight-point family gives $7/20<5/14$; the global minimum on eight points is undetermined here. The reviewed finite ranges at higher ranks are $12\le b^*(6)\le17$, $14\le b^*(7)\le31$, and $25\le b^*(8)\le60$.
+These are grade B partial results. The internal ChatGPT reviews accepted A–C (with the rank-four dependency), A+, the asymptotic theorem and the rank-five proof. Lean coverage is specified above. At rank four, a concrete eight-point family gives $7/20<5/14$; [the degree-by-degree MILP evidence](rank-four-milp/README.md) supports equality, with the lower bound at solver level. The reviewed finite ranges at higher ranks are $12\le b^*(6)\le17$, $14\le b^*(7)\le31$, and $25\le b^*(8)\le60$.
 
 [English manuscript v2](paper_stairs_v2.tex) · [Rank-five proof](rank-five/REPORT.md) · [Lean inequality](LemmaE.lean) · [Rank-specific Lean theorems](../third-fifth/README.md)
 

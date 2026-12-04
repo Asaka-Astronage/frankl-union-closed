@@ -49,3 +49,5 @@ The [frequency-bound comparison](README.md) now includes the public Lean thresho
 [Local union closure, the external shadow and finite rare-coordinate families (including the complete six-point bound)](working-notes/karpas-density/local-closure/README.md) · [Forty sixth-frequency search runs](working-notes/sixth-frequency-search/README.md). Exact finite results and the separate heuristic search have individual review and reproduction notes.
 
 [Cartesian powers and the limits of size-layer and projection certificates, with corrected finite counts](working-notes/karpas-density/local-closure/product-powers/README.md).
+
+- [Fourth frequency on eight points](frequency-ranks/staircase/rank-four-milp/README.md). A verified 20-set witness and 89 mixed-integer solver queries, with the different verification levels recorded.

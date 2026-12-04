@@ -150,3 +150,5 @@ A separate conditional transfer shows that an infinite sequence of fixed-width f
 [Local union closure, the external shadow and finite rare-coordinate families (including the complete six-point bound)](working-notes/karpas-density/local-closure/README.md) · [Forty sixth-frequency search runs](working-notes/sixth-frequency-search/README.md). Exact finite results and the separate heuristic search have individual review and reproduction notes.
 
 [Cartesian powers and the limits of size-layer and projection certificates, with corrected finite counts](working-notes/karpas-density/local-closure/product-powers/README.md).
+
+[Eight-point fourth-frequency solver evidence](frequency-ranks/staircase/rank-four-milp/README.md) accompanies the exact 20-set witness for $7/20$.
