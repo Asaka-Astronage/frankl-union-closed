@@ -17,6 +17,8 @@ Koňařík and Teska reported in 2025 that Frankl’s conjecture holds for arbit
 
 The [14-element proof package and verification materials](RESEARCH-2026-11-28.md) are available in the research update.
 
+A comparison with Chen and Zhang evaluates four entropy constraints on the single-survivor model for the frequency bound. It gives separate numerical margins for the explicit and limiting models and records the unresolved joint-distribution condition. [Comparison and independent decimal check](working-notes/chen-zhang-comparison/README.md)
+
 ## Downloads
 
 - [At most 13 elements](frankl-13-publication.zip) includes an English proof overview and the full Japanese manuscript.
