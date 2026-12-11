@@ -1,5 +1,7 @@
 # Two-point avoidance, cube boundaries and a frequency-bound audit
 
+[Follow-up audit of Yang–Zhang and independently checked integer-boundary results](../entropy-and-boundary/README.md)
+
 Weighted pair avoidance and the integer upper-boundary inequality remain open in general. At seven points two finite methods check the boundary result. At eight points a single branch-and-bound implementation underlies the reported calculation. The frequency implication has additional size or fibre hypotheses. The separate audit of Yang and Zhang’s claimed strict 0.38880 bound checks selected steps, including the weakest final numerical row. Appendix-wide verification remains open. [Earlier two-point calculations](../two-point-avoidance/REPORT.md)
 
 - [Weighted two-point avoidance](weighted-pair/README.md)

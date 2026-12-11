@@ -1,0 +1,18 @@
+sub53_four_state_exterior_038880_mixed.json 135 cells 8833 least normalized 4.5216942728872613229629671928050297447223E-7 site >= 0.00000405936227306036245346185932325616090899577
+sub53_mixed_adaptive_038880_original_feature.json 135 cells 5576 least normalized 0.000001378460291710752261416986687343292090174 site >= 0.0000123751615332218758735846577012379723381256
+
+.61120 .8524 7699 6.52287020030443965662004480165451574464E-9
+.8524 .91324 395 0.00055809225124654040062265059799020470641412
+
+arity 2 grouped fibre formal residual 0
+arity 2 endpoint info and prefix formal residual 0
+arity 3 grouped fibre formal residual 0
+arity 3 endpoint info and prefix formal residual 0
+B.3 full allocation formal residual 0
+B.4 full allocation formal residual 0
+net lambda coefficient 5904083272783859/6950000000000000 after transfer 31783859/6950000000000000
+
+release manifest 77 matches
+32 tiles compact leaves 93947 minimum positive bound 0.00000289473072691317214279327852581685831036
+early and plane floors reconciled; six exact original transcript comparisons
+audit Python sources parse

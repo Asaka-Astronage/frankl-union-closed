@@ -1,0 +1,668 @@
+{
+ "7": {
+  "evaluations": 882,
+  "distinct_generator_lists": 783,
+  "seed_scores": {
+   "plane": [
+    37,
+    21
+   ],
+   "sharp": [
+    6,
+    0
+   ],
+   "fixture": [
+    26,
+    18
+   ],
+   "plane_complements": [
+    16,
+    8
+   ]
+  },
+  "best": {
+   "N": 6,
+   "S": 0,
+   "pair": [
+    6,
+    4
+   ],
+   "generators": [
+    18,
+    54,
+    73
+   ]
+  }
+ },
+ "8": {
+  "evaluations": 890,
+  "distinct_generator_lists": 834,
+  "seed_scores": {
+   "plane": [
+    37,
+    21
+   ],
+   "sharp": [
+    6,
+    0
+   ],
+   "fixture": [
+    35,
+    27
+   ],
+   "plane_complements": [
+    16,
+    8
+   ]
+  },
+  "best": {
+   "N": 6,
+   "S": 0,
+   "pair": [
+    7,
+    6
+   ],
+   "generators": [
+    73,
+    146,
+    182
+   ]
+  }
+ },
+ "9": {
+  "evaluations": 867,
+  "distinct_generator_lists": 810,
+  "seed_scores": {
+   "plane": [
+    37,
+    21
+   ],
+   "sharp": [
+    6,
+    0
+   ],
+   "fixture": [
+    35,
+    27
+   ],
+   "plane_complements": [
+    16,
+    8
+   ]
+  },
+  "best": {
+   "N": 6,
+   "S": 0,
+   "pair": [
+    7,
+    6
+   ],
+   "generators": [
+    73,
+    146,
+    438
+   ]
+  }
+ },
+ "10": {
+  "evaluations": 882,
+  "distinct_generator_lists": 841,
+  "seed_scores": {
+   "plane": [
+    37,
+    21
+   ],
+   "sharp": [
+    6,
+    0
+   ],
+   "fixture": [
+    35,
+    27
+   ],
+   "plane_complements": [
+    16,
+    8
+   ]
+  },
+  "best": {
+   "N": 6,
+   "S": 0,
+   "pair": [
+    9,
+    7
+   ],
+   "generators": [
+    146,
+    438,
+    585
+   ]
+  }
+ },
+ "11": {
+  "evaluations": 860,
+  "distinct_generator_lists": 810,
+  "seed_scores": {
+   "plane": [
+    37,
+    21
+   ],
+   "sharp": [
+    6,
+    0
+   ],
+   "fixture": [
+    35,
+    27
+   ],
+   "plane_complements": [
+    16,
+    8
+   ]
+  },
+  "best": {
+   "N": 6,
+   "S": 0,
+   "pair": [
+    10,
+    9
+   ],
+   "generators": [
+    585,
+    1170,
+    1462
+   ]
+  }
+ },
+ "12": {
+  "evaluations": 907,
+  "distinct_generator_lists": 859,
+  "seed_scores": {
+   "plane": [
+    37,
+    21
+   ],
+   "sharp": [
+    6,
+    0
+   ],
+   "fixture": [
+    35,
+    27
+   ],
+   "plane_complements": [
+    16,
+    8
+   ]
+  },
+  "best": {
+   "N": 6,
+   "S": 0,
+   "pair": [
+    10,
+    9
+   ],
+   "generators": [
+    585,
+    1170,
+    3510
+   ]
+  }
+ },
+ "13": {
+  "evaluations": 873,
+  "distinct_generator_lists": 842,
+  "seed_scores": {
+   "plane": [
+    704,
+    496
+   ],
+   "sharp": [
+    6,
+    0
+   ],
+   "fixture": [
+    35,
+    27
+   ],
+   "plane_complements": [
+    28,
+    20
+   ]
+  },
+  "best": {
+   "N": 6,
+   "S": 0,
+   "pair": [
+    12,
+    10
+   ],
+   "generators": [
+    1170,
+    3510,
+    4681
+   ]
+  }
+ },
+ "14": {
+  "evaluations": 876,
+  "distinct_generator_lists": 848,
+  "seed_scores": {
+   "plane": [
+    704,
+    496
+   ],
+   "sharp": [
+    6,
+    0
+   ],
+   "fixture": [
+    35,
+    27
+   ],
+   "plane_complements": [
+    28,
+    20
+   ]
+  },
+  "best": {
+   "N": 6,
+   "S": 0,
+   "pair": [
+    13,
+    12
+   ],
+   "generators": [
+    4681,
+    9362,
+    11702
+   ]
+  }
+ },
+ "15": {
+  "evaluations": 893,
+  "distinct_generator_lists": 859,
+  "seed_scores": {
+   "plane": [
+    704,
+    496
+   ],
+   "sharp": [
+    6,
+    0
+   ],
+   "fixture": [
+    35,
+    27
+   ],
+   "plane_complements": [
+    28,
+    20
+   ]
+  },
+  "best": {
+   "N": 6,
+   "S": 0,
+   "pair": [
+    13,
+    12
+   ],
+   "generators": [
+    4681,
+    9362,
+    28086
+   ]
+  }
+ },
+ "16": {
+  "evaluations": 1097,
+  "distinct_generator_lists": 1067,
+  "seed_scores": {
+   "plane": [
+    704,
+    496
+   ],
+   "sharp": [
+    6,
+    0
+   ],
+   "fixture": [
+    35,
+    27
+   ],
+   "plane_complements": [
+    28,
+    20
+   ],
+   "tensor": [
+    1225,
+    945
+   ]
+  },
+  "best": {
+   "N": 6,
+   "S": 0,
+   "pair": [
+    15,
+    13
+   ],
+   "generators": [
+    9362,
+    28086,
+    37449
+   ]
+  }
+ },
+ "17": {
+  "evaluations": 1136,
+  "distinct_generator_lists": 1108,
+  "seed_scores": {
+   "plane": [
+    704,
+    496
+   ],
+   "sharp": [
+    6,
+    0
+   ],
+   "fixture": [
+    35,
+    27
+   ],
+   "plane_complements": [
+    28,
+    20
+   ],
+   "tensor": [
+    1225,
+    945
+   ]
+  },
+  "best": {
+   "N": 6,
+   "S": 0,
+   "pair": [
+    16,
+    15
+   ],
+   "generators": [
+    37449,
+    74898,
+    93622
+   ]
+  }
+ },
+ "18": {
+  "evaluations": 1138,
+  "distinct_generator_lists": 1111,
+  "seed_scores": {
+   "plane": [
+    704,
+    496
+   ],
+   "sharp": [
+    6,
+    0
+   ],
+   "fixture": [
+    35,
+    27
+   ],
+   "plane_complements": [
+    28,
+    20
+   ],
+   "tensor": [
+    1225,
+    945
+   ]
+  },
+  "best": {
+   "N": 6,
+   "S": 0,
+   "pair": [
+    16,
+    15
+   ],
+   "generators": [
+    37449,
+    74898,
+    224694
+   ]
+  }
+ },
+ "19": {
+  "evaluations": 1121,
+  "distinct_generator_lists": 1093,
+  "seed_scores": {
+   "plane": [
+    704,
+    496
+   ],
+   "sharp": [
+    6,
+    0
+   ],
+   "fixture": [
+    35,
+    27
+   ],
+   "plane_complements": [
+    28,
+    20
+   ],
+   "tensor": [
+    1225,
+    945
+   ]
+  },
+  "best": {
+   "N": 6,
+   "S": 0,
+   "pair": [
+    18,
+    16
+   ],
+   "generators": [
+    74898,
+    224694,
+    299593
+   ]
+  }
+ },
+ "20": {
+  "evaluations": 1134,
+  "distinct_generator_lists": 1112,
+  "seed_scores": {
+   "plane": [
+    704,
+    496
+   ],
+   "sharp": [
+    6,
+    0
+   ],
+   "fixture": [
+    35,
+    27
+   ],
+   "plane_complements": [
+    28,
+    20
+   ],
+   "tensor": [
+    1225,
+    945
+   ]
+  },
+  "best": {
+   "N": 6,
+   "S": 0,
+   "pair": [
+    19,
+    18
+   ],
+   "generators": [
+    299593,
+    599186,
+    748982
+   ]
+  }
+ },
+ "21": {
+  "evaluations": 860,
+  "distinct_generator_lists": 838,
+  "seed_scores": {
+   "plane": [
+    25237,
+    19341
+   ],
+   "sharp": [
+    6,
+    0
+   ],
+   "fixture": [
+    35,
+    27
+   ],
+   "plane_complements": [
+    44,
+    36
+   ],
+   "tensor": [
+    1225,
+    945
+   ]
+  },
+  "best": {
+   "N": 6,
+   "S": 0,
+   "pair": [
+    19,
+    18
+   ],
+   "generators": [
+    299593,
+    599186,
+    1797558
+   ]
+  }
+ },
+ "22": {
+  "evaluations": 896,
+  "distinct_generator_lists": 876,
+  "seed_scores": {
+   "plane": [
+    25237,
+    19341
+   ],
+   "sharp": [
+    6,
+    0
+   ],
+   "fixture": [
+    35,
+    27
+   ],
+   "plane_complements": [
+    44,
+    36
+   ],
+   "tensor": [
+    1225,
+    945
+   ]
+  },
+  "best": {
+   "N": 6,
+   "S": 0,
+   "pair": [
+    21,
+    19
+   ],
+   "generators": [
+    599186,
+    1797558,
+    2396745
+   ]
+  }
+ },
+ "23": {
+  "evaluations": 873,
+  "distinct_generator_lists": 861,
+  "seed_scores": {
+   "plane": [
+    25237,
+    19341
+   ],
+   "sharp": [
+    6,
+    0
+   ],
+   "fixture": [
+    35,
+    27
+   ],
+   "plane_complements": [
+    44,
+    36
+   ],
+   "tensor": [
+    1225,
+    945
+   ]
+  },
+  "best": {
+   "N": 6,
+   "S": 0,
+   "pair": [
+    22,
+    21
+   ],
+   "generators": [
+    2396745,
+    4793490,
+    5991862
+   ]
+  }
+ },
+ "24": {
+  "evaluations": 627,
+  "distinct_generator_lists": 608,
+  "seed_scores": {
+   "plane": [
+    25237,
+    19341
+   ],
+   "sharp": [
+    6,
+    0
+   ],
+   "fixture": [
+    35,
+    27
+   ],
+   "plane_complements": [
+    44,
+    36
+   ],
+   "tensor": [
+    42875,
+    33075
+   ]
+  },
+  "best": {
+   "N": 6,
+   "S": 0,
+   "pair": [
+    22,
+    21
+   ],
+   "generators": [
+    2396745,
+    4793490,
+    14380470
+   ]
+  }
+ }
+}

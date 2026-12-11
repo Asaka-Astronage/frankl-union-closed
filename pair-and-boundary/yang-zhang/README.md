@@ -1,5 +1,7 @@
 # Partial independent audit of Yang and Zhang
 
+This note records the initial audit. The [follow-up audit of the full v1 source](../../entropy-and-boundary/yz_exterior_audit/README.md) checks the exterior account, early and lower covers, and all six replay transcripts.
+
 Partial independent audit. Yang and Zhang state a strict 0.38880 bound in their December 10 preprint. The balance identities, selected numerical reductions and the archive comparison were checked. The full proof and upstream certificate chain have not been independently verified here. The repository’s own formalized bound is 0.3850905. No Lean proof or external ChatGPT review of this audit is recorded. [Yang and Zhang, v1](https://hexagonmath.org/2612.01098v1) · [Ancillary source](https://hexagonmath.org/src/2612.01098v1/files)
 
 ## The theorem and three experiments

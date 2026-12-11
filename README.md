@@ -1,5 +1,7 @@
 # Frankl’s union-closed sets conjecture
 
+[Yang–Zhang v1 audit, limitations of pointwise tests, pair avoidance and integer-boundary certificates](entropy-and-boundary/README.md)
+
 Let `F` be a finite union-closed family containing a nonempty set. Both results assert that some element belongs to at least half of the members of `F`.
 
 | Result | Scope | Verification |

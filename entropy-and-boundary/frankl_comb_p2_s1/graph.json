@@ -1,0 +1,7 @@
+{
+ "graphs": 5005,
+ "all_multivariate": 3640,
+ "edge_insertions": 3752,
+ "empty_removed": 4596,
+ "distinct_labelled_inputs": 3066
+}

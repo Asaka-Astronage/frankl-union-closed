@@ -1,5 +1,7 @@
 # The integer upper-boundary inequality
 
+[Independent eight-point certificate, graph argument and private-generator extension](../../entropy-and-boundary/frankl_comb_p2_s1/README.md)
+
 Research note. A separate Claude review checked the scope of these results. No formal A/B/C grade, Lean formalization or separate ChatGPT web review is recorded for these claims. The seven-point result has an independent gluing check. Eight points rely on branch-and-bound and lack an independent implementation. Global Integer S1 remains open.
 
 **Verdict. Both the unrestricted first sparse interval and unrestricted Integer S1 are PARTIAL.** We prove the inequality for **every family on at most eight points, at every cardinality**, and characterize all its equality families in those dimensions. The seven- and eight-point steps are computer-assisted proofs. We also obtain dimension-independent sufficient conditions for the first interval and for general intervals. The high-dimensional search found zero violations in **56,891** targeted evaluations. The first dimension outside the finite proof is nine. [Finite certificate](finite.json) · [Equality counts](equality_orbits.json) · [Search audit](audit.json)
