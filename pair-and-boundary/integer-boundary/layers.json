@@ -1,0 +1,125 @@
+{
+ "counts": {
+  "small_orbits_padded/1": 97932,
+  "small_orbits_padded/2": 97932,
+  "small_orbits_padded/3": 97932,
+  "search_witnesses/1": 393,
+  "search_witnesses/2": 393,
+  "search_witnesses/3": 393
+ },
+ "minima": {
+  "small_orbits_padded/1": 0,
+  "small_orbits_padded/2": 0,
+  "small_orbits_padded/3": 0,
+  "search_witnesses/1": 0,
+  "search_witnesses/2": 0,
+  "search_witnesses/3": 0
+ },
+ "witness": {
+  "small_orbits_padded/1": [
+   3,
+   [
+    0,
+    3
+   ],
+   [
+    2,
+    4,
+    2,
+    0,
+    0,
+    0
+   ]
+  ],
+  "small_orbits_padded/2": [
+   4,
+   [
+    0,
+    3
+   ],
+   [
+    2,
+    6,
+    6,
+    2,
+    0,
+    0
+   ]
+  ],
+  "small_orbits_padded/3": [
+   5,
+   [
+    0,
+    3
+   ],
+   [
+    2,
+    8,
+    12,
+    8,
+    2,
+    0
+   ]
+  ],
+  "search_witnesses/1": [
+   7,
+   [
+    1,
+    1,
+    2,
+    2,
+    4,
+    4,
+    8,
+    8,
+    64
+   ],
+   [
+    32,
+    64,
+    32,
+    0,
+    0,
+    0
+   ]
+  ],
+  "search_witnesses/2": [
+   7,
+   [
+    1,
+    2,
+    2,
+    2,
+    32,
+    32,
+    32,
+    64,
+    64
+   ],
+   [
+    16,
+    48,
+    48,
+    16,
+    0,
+    0
+   ]
+  ],
+  "search_witnesses/3": [
+   7,
+   [
+    1,
+    2,
+    16
+   ],
+   [
+    8,
+    32,
+    48,
+    32,
+    8,
+    0
+   ]
+  ]
+ }
+}

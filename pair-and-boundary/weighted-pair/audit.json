@@ -1,0 +1,176 @@
+{
+ "groups": {
+  "algebra": {
+   "proposed": 12691,
+   "eligible": 7731,
+   "zero": 8,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 7692
+  },
+  "anneal": {
+   "proposed": 66420,
+   "eligible": 54698,
+   "zero": 7512,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 38147
+  },
+  "wang": {
+   "proposed": 1942,
+   "eligible": 1232,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 1232
+  },
+  "focused": {
+   "proposed": 91005,
+   "eligible": 91005,
+   "zero": 1832,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 74382
+  }
+ },
+ "by_dimension": {
+  "7": {
+   "proposed": 13387,
+   "eligible": 11457,
+   "zero": 1358,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 6244
+  },
+  "8": {
+   "proposed": 13517,
+   "eligible": 12060,
+   "zero": 1049,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 7549
+  },
+  "9": {
+   "proposed": 13813,
+   "eligible": 12265,
+   "zero": 1126,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 8033
+  },
+  "10": {
+   "proposed": 13751,
+   "eligible": 12054,
+   "zero": 1142,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 8487
+  },
+  "11": {
+   "proposed": 13805,
+   "eligible": 12331,
+   "zero": 949,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 8888
+  },
+  "12": {
+   "proposed": 13843,
+   "eligible": 12360,
+   "zero": 950,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 9222
+  },
+  "13": {
+   "proposed": 14052,
+   "eligible": 12599,
+   "zero": 665,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 10298
+  },
+  "14": {
+   "proposed": 14001,
+   "eligible": 12563,
+   "zero": 706,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 10609
+  },
+  "15": {
+   "proposed": 15533,
+   "eligible": 14067,
+   "zero": 676,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 12237
+  },
+  "16": {
+   "proposed": 14402,
+   "eligible": 12936,
+   "zero": 729,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 11206
+  },
+  "17": {
+   "proposed": 8606,
+   "eligible": 8162,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 7768
+  },
+  "18": {
+   "proposed": 8325,
+   "eligible": 7851,
+   "zero": 1,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 7502
+  },
+  "19": {
+   "proposed": 8152,
+   "eligible": 7623,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 7283
+  },
+  "20": {
+   "proposed": 6871,
+   "eligible": 6338,
+   "zero": 1,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 6127
+  }
+ },
+ "unique_witnesses_checked": 242,
+ "small_height_configurations": 577,
+ "fixtures": {
+  "triple": {
+   "generators": [
+    7,
+    64,
+    72,
+    80,
+    96,
+    113,
+    106,
+    92
+   ],
+   "N": 27,
+   "S": 3,
+   "leader": 1,
+   "plain": 23
+  },
+  "quadruple": {
+   "N": 27,
+   "S": 3,
+   "leader": 1,
+   "plain": 23
+  }
+ }
+}

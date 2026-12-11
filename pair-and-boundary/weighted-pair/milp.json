@@ -1,0 +1,23 @@
+[
+ {
+  "n": 7,
+  "mode": "all",
+  "status": 1,
+  "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+  "constraints": 6244
+ },
+ {
+  "n": 7,
+  "mode": "leader",
+  "status": 1,
+  "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+  "constraints": 6229
+ },
+ {
+  "n": 8,
+  "mode": "all",
+  "status": 1,
+  "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+  "constraints": 26595
+ }
+]

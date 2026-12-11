@@ -11,6 +11,8 @@ The 13- and 14-element statements were previously announced by Koňařík and Te
 
 These AI-assisted research preprints give computer-assisted proofs. Each package contains the manuscript, exact integer certificates, reproduction commands, and an independently written checker. The 68-set proof uses the 13-element result. The full arguments include mathematical reductions and published inputs. They remain open for external review.
 
+See the [two-point and upper-boundary results, including the partial Yang–Zhang audit](pair-and-boundary/README.md).
+
 ## Prior work on the 13- and 14-element cases
 
 Koňařík and Teska reported in 2025 that Frankl’s conjecture holds for arbitrary finite union-closed families on ground sets of at most 14 elements, covering both the 13- and 14-element cases. Theorem 2.7.1 of Koňařík’s 2024 bachelor’s thesis states the 14-element result and credits it as joint work with Jana Chrastinová, Adam Kabela, and Jakub Teska. Our 13- and 14-element packages are independently developed proofs with integer certificates and checking code. [2025 article, pp. 6–9](https://www.dml.cz/bitstream/handle/10338.dmlcz/152929/PokrokyMFA_70-2025-1_1.pdf#page=7) · [2024 thesis record](https://dspace.zcu.cz/items/603f1fe0-eb71-4a91-b6e5-be0af5d82396/full)

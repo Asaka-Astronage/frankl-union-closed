@@ -1,0 +1,326 @@
+{
+ "counts": {
+  "anneal/7": {
+   "proposed": 6639,
+   "eligible": 5075,
+   "zero": 926,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 2768
+  },
+  "anneal/8": {
+   "proposed": 6644,
+   "eligible": 5541,
+   "zero": 740,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 3430
+  },
+  "anneal/9": {
+   "proposed": 6641,
+   "eligible": 5475,
+   "zero": 789,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 3523
+  },
+  "anneal/10": {
+   "proposed": 6633,
+   "eligible": 5297,
+   "zero": 821,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 3716
+  },
+  "anneal/11": {
+   "proposed": 6639,
+   "eligible": 5514,
+   "zero": 772,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 3933
+  },
+  "anneal/12": {
+   "proposed": 6634,
+   "eligible": 5473,
+   "zero": 690,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 4011
+  },
+  "anneal/13": {
+   "proposed": 6642,
+   "eligible": 5546,
+   "zero": 665,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 4069
+  },
+  "anneal/14": {
+   "proposed": 6640,
+   "eligible": 5584,
+   "zero": 706,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 4259
+  },
+  "anneal/15": {
+   "proposed": 6654,
+   "eligible": 5593,
+   "zero": 675,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 4206
+  },
+  "anneal/16": {
+   "proposed": 6654,
+   "eligible": 5600,
+   "zero": 728,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 4232
+  }
+ },
+ "witness": {
+  "anneal/7/best": {
+   "name": "restart 0 step 69",
+   "gens": [
+    37,
+    74,
+    90
+   ],
+   "N": 6,
+   "S": 0,
+   "leader": 0,
+   "plain": 2
+  },
+  "anneal/7/leader": {
+   "name": "restart 0 step 69",
+   "gens": [
+    37,
+    74,
+    90
+   ],
+   "N": 6,
+   "S": 0,
+   "leader": 0,
+   "plain": 2
+  },
+  "anneal/8/best": {
+   "name": "start",
+   "gens": [
+    26,
+    69,
+    186
+   ],
+   "N": 6,
+   "S": 0,
+   "leader": 0,
+   "plain": 2
+  },
+  "anneal/8/leader": {
+   "name": "start",
+   "gens": [
+    26,
+    69,
+    186
+   ],
+   "N": 6,
+   "S": 0,
+   "leader": 0,
+   "plain": 2
+  },
+  "anneal/9/best": {
+   "name": "start",
+   "gens": [
+    73,
+    276,
+    438
+   ],
+   "N": 6,
+   "S": 0,
+   "leader": 0,
+   "plain": 2
+  },
+  "anneal/9/leader": {
+   "name": "start",
+   "gens": [
+    73,
+    276,
+    438
+   ],
+   "N": 6,
+   "S": 0,
+   "leader": 0,
+   "plain": 2
+  },
+  "anneal/10/best": {
+   "name": "restart 0 step 81",
+   "gens": [
+    404,
+    554,
+    587
+   ],
+   "N": 8,
+   "S": 0,
+   "leader": 0,
+   "plain": 4
+  },
+  "anneal/10/leader": {
+   "name": "restart 0 step 81",
+   "gens": [
+    404,
+    554,
+    587
+   ],
+   "N": 8,
+   "S": 0,
+   "leader": 0,
+   "plain": 4
+  },
+  "anneal/11/best": {
+   "name": "start",
+   "gens": [
+    580,
+    1282,
+    1467
+   ],
+   "N": 6,
+   "S": 0,
+   "leader": 0,
+   "plain": 2
+  },
+  "anneal/11/leader": {
+   "name": "start",
+   "gens": [
+    580,
+    1282,
+    1467
+   ],
+   "N": 6,
+   "S": 0,
+   "leader": 0,
+   "plain": 2
+  },
+  "anneal/12/best": {
+   "name": "start",
+   "gens": [
+    324,
+    1033,
+    3062
+   ],
+   "N": 6,
+   "S": 0,
+   "leader": 0,
+   "plain": 2
+  },
+  "anneal/12/leader": {
+   "name": "start",
+   "gens": [
+    324,
+    1033,
+    3062
+   ],
+   "N": 6,
+   "S": 0,
+   "leader": 0,
+   "plain": 2
+  },
+  "anneal/13/best": {
+   "name": "start",
+   "gens": [
+    262,
+    1535,
+    6656
+   ],
+   "N": 6,
+   "S": 0,
+   "leader": 0,
+   "plain": 2
+  },
+  "anneal/13/leader": {
+   "name": "start",
+   "gens": [
+    262,
+    1535,
+    6656
+   ],
+   "N": 6,
+   "S": 0,
+   "leader": 0,
+   "plain": 2
+  },
+  "anneal/14/best": {
+   "name": "start",
+   "gens": [
+    138,
+    1284,
+    16245
+   ],
+   "N": 6,
+   "S": 0,
+   "leader": 0,
+   "plain": 2
+  },
+  "anneal/14/leader": {
+   "name": "start",
+   "gens": [
+    138,
+    1284,
+    16245
+   ],
+   "N": 6,
+   "S": 0,
+   "leader": 0,
+   "plain": 2
+  },
+  "anneal/15/best": {
+   "name": "start",
+   "gens": [
+    6152,
+    8288,
+    24479
+   ],
+   "N": 6,
+   "S": 0,
+   "leader": 0,
+   "plain": 2
+  },
+  "anneal/15/leader": {
+   "name": "start",
+   "gens": [
+    6152,
+    8288,
+    24479
+   ],
+   "N": 6,
+   "S": 0,
+   "leader": 0,
+   "plain": 2
+  },
+  "anneal/16/best": {
+   "name": "start",
+   "gens": [
+    265,
+    8708,
+    65270
+   ],
+   "N": 6,
+   "S": 0,
+   "leader": 0,
+   "plain": 2
+  },
+  "anneal/16/leader": {
+   "name": "start",
+   "gens": [
+    265,
+    8708,
+    65270
+   ],
+   "N": 6,
+   "S": 0,
+   "leader": 0,
+   "plain": 2
+  }
+ }
+}

@@ -1,0 +1,3681 @@
+{
+ "counts": {
+  "orbit/7": {
+   "proposed": 10,
+   "eligible": 10,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 10
+  },
+  "broken_orbit/7": {
+   "proposed": 10,
+   "eligible": 10,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 10
+  },
+  "uniform/7": {
+   "proposed": 260,
+   "eligible": 180,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 166
+  },
+  "layers/7": {
+   "proposed": 400,
+   "eligible": 133,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 133
+  },
+  "orbit/8": {
+   "proposed": 17,
+   "eligible": 17,
+   "zero": 1,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 17
+  },
+  "broken_orbit/8": {
+   "proposed": 16,
+   "eligible": 15,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 15
+  },
+  "uniform/8": {
+   "proposed": 260,
+   "eligible": 172,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 167
+  },
+  "layers/8": {
+   "proposed": 400,
+   "eligible": 154,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 154
+  },
+  "orbit/9": {
+   "proposed": 24,
+   "eligible": 24,
+   "zero": 1,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 24
+  },
+  "broken_orbit/9": {
+   "proposed": 23,
+   "eligible": 23,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 23
+  },
+  "uniform/9": {
+   "proposed": 260,
+   "eligible": 161,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 161
+  },
+  "layers/9": {
+   "proposed": 400,
+   "eligible": 159,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 159
+  },
+  "orbit/10": {
+   "proposed": 34,
+   "eligible": 34,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 34
+  },
+  "broken_orbit/10": {
+   "proposed": 34,
+   "eligible": 32,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 32
+  },
+  "uniform/10": {
+   "proposed": 260,
+   "eligible": 174,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 174
+  },
+  "layers/10": {
+   "proposed": 400,
+   "eligible": 162,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 162
+  },
+  "orbit/11": {
+   "proposed": 45,
+   "eligible": 45,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 45
+  },
+  "broken_orbit/11": {
+   "proposed": 45,
+   "eligible": 45,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 45
+  },
+  "uniform/11": {
+   "proposed": 260,
+   "eligible": 173,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 173
+  },
+  "layers/11": {
+   "proposed": 400,
+   "eligible": 180,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 180
+  },
+  "orbit/12": {
+   "proposed": 62,
+   "eligible": 62,
+   "zero": 2,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 62
+  },
+  "broken_orbit/12": {
+   "proposed": 61,
+   "eligible": 60,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 60
+  },
+  "uniform/12": {
+   "proposed": 260,
+   "eligible": 196,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 196
+  },
+  "layers/12": {
+   "proposed": 400,
+   "eligible": 188,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 188
+  },
+  "orbit/13": {
+   "proposed": 77,
+   "eligible": 77,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 77
+  },
+  "broken_orbit/13": {
+   "proposed": 77,
+   "eligible": 77,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 77
+  },
+  "uniform/13": {
+   "proposed": 260,
+   "eligible": 192,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 192
+  },
+  "layers/13": {
+   "proposed": 400,
+   "eligible": 186,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 186
+  },
+  "orbit/14": {
+   "proposed": 99,
+   "eligible": 99,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 99
+  },
+  "broken_orbit/14": {
+   "proposed": 99,
+   "eligible": 98,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 98
+  },
+  "uniform/14": {
+   "proposed": 260,
+   "eligible": 179,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 179
+  },
+  "layers/14": {
+   "proposed": 400,
+   "eligible": 157,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 157
+  },
+  "orbit/15": {
+   "proposed": 122,
+   "eligible": 122,
+   "zero": 1,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 122
+  },
+  "broken_orbit/15": {
+   "proposed": 122,
+   "eligible": 121,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 121
+  },
+  "uniform/15": {
+   "proposed": 260,
+   "eligible": 162,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 162
+  },
+  "layers/15": {
+   "proposed": 400,
+   "eligible": 169,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 169
+  },
+  "orbit/16": {
+   "proposed": 151,
+   "eligible": 151,
+   "zero": 1,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 151
+  },
+  "broken_orbit/16": {
+   "proposed": 151,
+   "eligible": 148,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 148
+  },
+  "uniform/16": {
+   "proposed": 260,
+   "eligible": 172,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 172
+  },
+  "layers/16": {
+   "proposed": 400,
+   "eligible": 147,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 147
+  },
+  "orbit/17": {
+   "proposed": 180,
+   "eligible": 180,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 180
+  },
+  "broken_orbit/17": {
+   "proposed": 180,
+   "eligible": 180,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 180
+  },
+  "uniform/17": {
+   "proposed": 260,
+   "eligible": 142,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 142
+  },
+  "layers/17": {
+   "proposed": 400,
+   "eligible": 146,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 146
+  },
+  "orbit/18": {
+   "proposed": 218,
+   "eligible": 218,
+   "zero": 1,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 218
+  },
+  "broken_orbit/18": {
+   "proposed": 218,
+   "eligible": 216,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 216
+  },
+  "uniform/18": {
+   "proposed": 260,
+   "eligible": 143,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 143
+  },
+  "layers/18": {
+   "proposed": 400,
+   "eligible": 111,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 111
+  },
+  "orbit/19": {
+   "proposed": 255,
+   "eligible": 255,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 255
+  },
+  "broken_orbit/19": {
+   "proposed": 255,
+   "eligible": 255,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 255
+  },
+  "uniform/19": {
+   "proposed": 260,
+   "eligible": 132,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 132
+  },
+  "layers/19": {
+   "proposed": 400,
+   "eligible": 90,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 90
+  },
+  "orbit/20": {
+   "proposed": 302,
+   "eligible": 302,
+   "zero": 1,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 302
+  },
+  "broken_orbit/20": {
+   "proposed": 302,
+   "eligible": 300,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 300
+  },
+  "uniform/20": {
+   "proposed": 260,
+   "eligible": 102,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 102
+  },
+  "layers/20": {
+   "proposed": 400,
+   "eligible": 91,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 91
+  },
+  "projective/7": {
+   "proposed": 1,
+   "eligible": 1,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 1
+  },
+  "projective/13": {
+   "proposed": 1,
+   "eligible": 1,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 1
+  },
+  "Steiner/7": {
+   "proposed": 1,
+   "eligible": 1,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 1
+  },
+  "partial_STS/7": {
+   "proposed": 50,
+   "eligible": 48,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 30
+  },
+  "Steiner/9": {
+   "proposed": 1,
+   "eligible": 1,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 1
+  },
+  "partial_STS/9": {
+   "proposed": 50,
+   "eligible": 40,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 38
+  },
+  "Steiner/13": {
+   "proposed": 1,
+   "eligible": 1,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 1
+  },
+  "partial_STS/13": {
+   "proposed": 50,
+   "eligible": 34,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 34
+  },
+  "Steiner/15": {
+   "proposed": 1,
+   "eligible": 1,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 1
+  },
+  "partial_STS/15": {
+   "proposed": 50,
+   "eligible": 40,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 40
+  },
+  "Steiner/19": {
+   "proposed": 1,
+   "eligible": 1,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 1
+  },
+  "partial_STS/19": {
+   "proposed": 50,
+   "eligible": 28,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 28
+  },
+  "Kneser/10": {
+   "proposed": 1,
+   "eligible": 1,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 1
+  },
+  "Johnson/10": {
+   "proposed": 1,
+   "eligible": 1,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 1
+  },
+  "Kneser/15": {
+   "proposed": 1,
+   "eligible": 1,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 1
+  },
+  "Johnson/15": {
+   "proposed": 1,
+   "eligible": 1,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 1
+  },
+  "Johnson/20": {
+   "proposed": 1,
+   "eligible": 1,
+   "zero": 0,
+   "negative": 0,
+   "negative_leader": 0,
+   "distinct_labelled": 1
+  }
+ },
+ "witness": {
+  "orbit/7/best": {
+   "name": "cyclic 4",
+   "gens": [
+    23,
+    46,
+    57,
+    75,
+    92,
+    101,
+    114
+   ],
+   "N": 16,
+   "S": 8,
+   "leader": 8,
+   "plain": 8
+  },
+  "orbit/7/leader": {
+   "name": "cyclic 4",
+   "gens": [
+    23,
+    46,
+    57,
+    75,
+    92,
+    101,
+    114
+   ],
+   "N": 16,
+   "S": 8,
+   "leader": 8,
+   "plain": 8
+  },
+  "broken_orbit/7/best": {
+   "name": "delete two/3",
+   "gens": [
+    97,
+    67,
+    112,
+    14,
+    56
+   ],
+   "N": 17,
+   "S": 9,
+   "leader": 9,
+   "plain": 13
+  },
+  "broken_orbit/7/leader": {
+   "name": "delete two/4",
+   "gens": [
+    114,
+    92,
+    23,
+    101,
+    57
+   ],
+   "N": 13,
+   "S": 9,
+   "leader": 5,
+   "plain": 9
+  },
+  "uniform/7/best": {
+   "name": "k=3",
+   "gens": [
+    11,
+    35,
+    44,
+    81
+   ],
+   "N": 12,
+   "S": 4,
+   "leader": 4,
+   "plain": 8
+  },
+  "uniform/7/leader": {
+   "name": "k=3",
+   "gens": [
+    11,
+    35,
+    44,
+    81
+   ],
+   "N": 12,
+   "S": 4,
+   "leader": 4,
+   "plain": 8
+  },
+  "layers/7/best": {
+   "name": "pivot 0",
+   "gens": [
+    41,
+    84,
+    85,
+    126,
+    127
+   ],
+   "N": 7,
+   "S": 1,
+   "leader": 1,
+   "plain": 3
+  },
+  "layers/7/leader": {
+   "name": "pivot 0",
+   "gens": [
+    41,
+    84,
+    85,
+    126,
+    127
+   ],
+   "N": 7,
+   "S": 1,
+   "leader": 1,
+   "plain": 3
+  },
+  "orbit/8/best": {
+   "name": "cyclic 4",
+   "gens": [
+    85,
+    170
+   ],
+   "N": 4,
+   "S": 0,
+   "leader": 0,
+   "plain": 0
+  },
+  "orbit/8/leader": {
+   "name": "cyclic 4",
+   "gens": [
+    85,
+    170
+   ],
+   "N": 4,
+   "S": 0,
+   "leader": 0,
+   "plain": 0
+  },
+  "broken_orbit/8/best": {
+   "name": "delete two/3",
+   "gens": [
+    42,
+    168,
+    162,
+    81,
+    138,
+    21
+   ],
+   "N": 24,
+   "S": 12,
+   "leader": 12,
+   "plain": 16
+  },
+  "broken_orbit/8/leader": {
+   "name": "delete two/3",
+   "gens": [
+    42,
+    168,
+    162,
+    81,
+    138,
+    21
+   ],
+   "N": 24,
+   "S": 12,
+   "leader": 12,
+   "plain": 16
+  },
+  "uniform/8/best": {
+   "name": "k=3",
+   "gens": [
+    7,
+    13,
+    14,
+    19,
+    21,
+    41,
+    42,
+    74,
+    81,
+    82,
+    97,
+    100,
+    104,
+    131,
+    145,
+    161,
+    193
+   ],
+   "N": 108,
+   "S": 46,
+   "leader": 40,
+   "plain": 92
+  },
+  "uniform/8/leader": {
+   "name": "k=3",
+   "gens": [
+    7,
+    13,
+    38,
+    97,
+    100,
+    146,
+    148
+   ],
+   "N": 30,
+   "S": 14,
+   "leader": 10,
+   "plain": 22
+  },
+  "layers/8/best": {
+   "name": "pivot 0",
+   "gens": [
+    37,
+    88,
+    138,
+    223,
+    248,
+    251
+   ],
+   "N": 13,
+   "S": 5,
+   "leader": 3,
+   "plain": 9
+  },
+  "layers/8/leader": {
+   "name": "pivot 0",
+   "gens": [
+    37,
+    88,
+    138,
+    223,
+    248,
+    251
+   ],
+   "N": 13,
+   "S": 5,
+   "leader": 3,
+   "plain": 9
+  },
+  "orbit/9/best": {
+   "name": "cyclic 3",
+   "gens": [
+    73,
+    146,
+    292
+   ],
+   "N": 8,
+   "S": 0,
+   "leader": 0,
+   "plain": 0
+  },
+  "orbit/9/leader": {
+   "name": "cyclic 3",
+   "gens": [
+    73,
+    146,
+    292
+   ],
+   "N": 8,
+   "S": 0,
+   "leader": 0,
+   "plain": 0
+  },
+  "broken_orbit/9/best": {
+   "name": "delete two/3",
+   "gens": [
+    21,
+    84,
+    322,
+    168,
+    161,
+    266,
+    42
+   ],
+   "N": 43,
+   "S": 27,
+   "leader": 27,
+   "plain": 27
+  },
+  "broken_orbit/9/leader": {
+   "name": "delete two/4",
+   "gens": [
+    300,
+    201,
+    402,
+    356,
+    75,
+    150,
+    178
+   ],
+   "N": 27,
+   "S": 19,
+   "leader": 11,
+   "plain": 19
+  },
+  "uniform/9/best": {
+   "name": "k=6",
+   "gens": [
+    215,
+    366,
+    427,
+    489
+   ],
+   "N": 8,
+   "S": 4,
+   "leader": 4,
+   "plain": 4
+  },
+  "uniform/9/leader": {
+   "name": "k=3",
+   "gens": [
+    70,
+    73,
+    74,
+    76,
+    81,
+    164,
+    224,
+    296,
+    324,
+    352
+   ],
+   "N": 81,
+   "S": 45,
+   "leader": 35,
+   "plain": 77
+  },
+  "layers/9/best": {
+   "name": "pivot 0",
+   "gens": [
+    1,
+    9,
+    33,
+    129,
+    149,
+    268,
+    371,
+    382,
+    415,
+    445
+   ],
+   "N": 30,
+   "S": 12,
+   "leader": 12,
+   "plain": 26
+  },
+  "layers/9/leader": {
+   "name": "pivot 0",
+   "gens": [
+    1,
+    9,
+    33,
+    129,
+    149,
+    268,
+    371,
+    382,
+    415,
+    445
+   ],
+   "N": 30,
+   "S": 12,
+   "leader": 12,
+   "plain": 26
+  },
+  "orbit/10/best": {
+   "name": "cyclic 4",
+   "gens": [
+    99,
+    198,
+    396,
+    561,
+    792
+   ],
+   "N": 17,
+   "S": 9,
+   "leader": 9,
+   "plain": 9
+  },
+  "orbit/10/leader": {
+   "name": "cyclic 4",
+   "gens": [
+    99,
+    198,
+    396,
+    561,
+    792
+   ],
+   "N": 17,
+   "S": 9,
+   "leader": 9,
+   "plain": 9
+  },
+  "broken_orbit/10/best": {
+   "name": "delete two/4",
+   "gens": [
+    340,
+    170,
+    337,
+    650,
+    554,
+    674,
+    85,
+    680
+   ],
+   "N": 35,
+   "S": 21,
+   "leader": 21,
+   "plain": 27
+  },
+  "broken_orbit/10/leader": {
+   "name": "delete two/3",
+   "gens": [
+    140,
+    560,
+    70,
+    529,
+    97,
+    280,
+    35,
+    194
+   ],
+   "N": 71,
+   "S": 45,
+   "leader": 37,
+   "plain": 55
+  },
+  "uniform/10/best": {
+   "name": "k=5",
+   "gens": [
+    214,
+    391,
+    654,
+    872
+   ],
+   "N": 13,
+   "S": 5,
+   "leader": 5,
+   "plain": 9
+  },
+  "uniform/10/leader": {
+   "name": "k=3",
+   "gens": [
+    19,
+    21,
+    88,
+    200,
+    224,
+    274,
+    532,
+    552,
+    656
+   ],
+   "N": 111,
+   "S": 79,
+   "leader": 41,
+   "plain": 103
+  },
+  "layers/10/best": {
+   "name": "pivot 0",
+   "gens": [
+    1,
+    38,
+    43,
+    129,
+    222,
+    257,
+    325,
+    513,
+    553,
+    711,
+    757
+   ],
+   "N": 72,
+   "S": 34,
+   "leader": 34,
+   "plain": 68
+  },
+  "layers/10/leader": {
+   "name": "pivot 0",
+   "gens": [
+    1,
+    33,
+    133,
+    373,
+    410,
+    580,
+    873,
+    971
+   ],
+   "N": 34,
+   "S": 20,
+   "leader": 14,
+   "plain": 26
+  },
+  "orbit/11/best": {
+   "name": "cyclic 3",
+   "gens": [
+    7,
+    14,
+    28,
+    56,
+    112,
+    224,
+    448,
+    896,
+    1027,
+    1537,
+    1792
+   ],
+   "N": 200,
+   "S": 132,
+   "leader": 132,
+   "plain": 132
+  },
+  "orbit/11/leader": {
+   "name": "cyclic 3",
+   "gens": [
+    7,
+    14,
+    28,
+    56,
+    112,
+    224,
+    448,
+    896,
+    1027,
+    1537,
+    1792
+   ],
+   "N": 200,
+   "S": 132,
+   "leader": 132,
+   "plain": 132
+  },
+  "broken_orbit/11/best": {
+   "name": "delete two/4",
+   "gens": [
+    1066,
+    680,
+    645,
+    85,
+    673,
+    1346,
+    533,
+    1290,
+    340
+   ],
+   "N": 66,
+   "S": 38,
+   "leader": 38,
+   "plain": 50
+  },
+  "broken_orbit/11/leader": {
+   "name": "delete two/4",
+   "gens": [
+    1066,
+    680,
+    645,
+    85,
+    673,
+    1346,
+    533,
+    1290,
+    340
+   ],
+   "N": 66,
+   "S": 38,
+   "leader": 38,
+   "plain": 50
+  },
+  "uniform/11/best": {
+   "name": "k=3",
+   "gens": [
+    7,
+    42,
+    97,
+    148,
+    324,
+    518,
+    1544
+   ],
+   "N": 77,
+   "S": 45,
+   "leader": 45,
+   "plain": 69
+  },
+  "uniform/11/leader": {
+   "name": "k=3",
+   "gens": [
+    200,
+    274,
+    322,
+    515,
+    529,
+    530,
+    584,
+    784,
+    800,
+    1057,
+    1156,
+    1568
+   ],
+   "N": 183,
+   "S": 113,
+   "leader": 95,
+   "plain": 155
+  },
+  "layers/11/best": {
+   "name": "pivot 0",
+   "gens": [
+    3,
+    5,
+    33,
+    65,
+    322,
+    345,
+    513,
+    1029,
+    1256,
+    1283,
+    1291,
+    1488
+   ],
+   "N": 167,
+   "S": 99,
+   "leader": 99,
+   "plain": 163
+  },
+  "layers/11/leader": {
+   "name": "pivot 0",
+   "gens": [
+    1,
+    9,
+    17,
+    33,
+    52,
+    133,
+    177,
+    205,
+    393,
+    408,
+    921,
+    1027,
+    1089
+   ],
+   "N": 142,
+   "S": 86,
+   "leader": 58,
+   "plain": 138
+  },
+  "orbit/12/best": {
+   "name": "cyclic 3",
+   "gens": [
+    273,
+    546,
+    1092,
+    2184
+   ],
+   "N": 16,
+   "S": 0,
+   "leader": 0,
+   "plain": 0
+  },
+  "orbit/12/leader": {
+   "name": "cyclic 3",
+   "gens": [
+    273,
+    546,
+    1092,
+    2184
+   ],
+   "N": 16,
+   "S": 0,
+   "leader": 0,
+   "plain": 0
+  },
+  "broken_orbit/12/best": {
+   "name": "delete two/4",
+   "gens": [
+    390,
+    2145,
+    780,
+    1560
+   ],
+   "N": 14,
+   "S": 6,
+   "leader": 6,
+   "plain": 6
+  },
+  "broken_orbit/12/leader": {
+   "name": "delete two/3",
+   "gens": [
+    321,
+    1284,
+    1041,
+    2208,
+    138,
+    1104,
+    276,
+    69,
+    552,
+    642
+   ],
+   "N": 187,
+   "S": 119,
+   "leader": 75,
+   "plain": 139
+  },
+  "uniform/12/best": {
+   "name": "k=3",
+   "gens": [
+    38,
+    145,
+    161,
+    176,
+    193,
+    532,
+    642,
+    776,
+    832,
+    1030,
+    1042,
+    1216,
+    2084,
+    2561,
+    2816
+   ],
+   "N": 591,
+   "S": 399,
+   "leader": 399,
+   "plain": 547
+  },
+  "uniform/12/leader": {
+   "name": "k=6",
+   "gens": [
+    1198,
+    1427,
+    1607,
+    1752,
+    1764,
+    2095,
+    2892,
+    3123,
+    3480,
+    3888
+   ],
+   "N": 66,
+   "S": 60,
+   "leader": 36,
+   "plain": 62
+  },
+  "layers/12/best": {
+   "name": "pivot 0",
+   "gens": [
+    1,
+    5,
+    9,
+    13,
+    33,
+    530,
+    1153,
+    2101,
+    3119,
+    3733,
+    3944
+   ],
+   "N": 67,
+   "S": 29,
+   "leader": 23,
+   "plain": 63
+  },
+  "layers/12/leader": {
+   "name": "pivot 0",
+   "gens": [
+    1,
+    5,
+    9,
+    13,
+    33,
+    530,
+    1153,
+    2101,
+    3119,
+    3733,
+    3944
+   ],
+   "N": 67,
+   "S": 29,
+   "leader": 23,
+   "plain": 63
+  },
+  "orbit/13/best": {
+   "name": "cyclic 3",
+   "gens": [
+    19,
+    38,
+    76,
+    152,
+    304,
+    608,
+    1216,
+    1537,
+    2432,
+    3074,
+    4105,
+    4864,
+    6148
+   ],
+   "N": 938,
+   "S": 590,
+   "leader": 590,
+   "plain": 590
+  },
+  "orbit/13/leader": {
+   "name": "cyclic 3",
+   "gens": [
+    19,
+    38,
+    76,
+    152,
+    304,
+    608,
+    1216,
+    1537,
+    2432,
+    3074,
+    4105,
+    4864,
+    6148
+   ],
+   "N": 938,
+   "S": 590,
+   "leader": 590,
+   "plain": 590
+  },
+  "broken_orbit/13/best": {
+   "name": "delete two/3",
+   "gens": [
+    2561,
+    168,
+    42,
+    84,
+    672,
+    2053,
+    5122,
+    21,
+    4106,
+    2688,
+    1344
+   ],
+   "N": 299,
+   "S": 211,
+   "leader": 211,
+   "plain": 223
+  },
+  "broken_orbit/13/leader": {
+   "name": "delete two/3",
+   "gens": [
+    529,
+    1090,
+    1058,
+    2116,
+    4368,
+    2184,
+    546,
+    4360,
+    2180,
+    4232,
+    545
+   ],
+   "N": 317,
+   "S": 249,
+   "leader": 201,
+   "plain": 249
+  },
+  "uniform/13/best": {
+   "name": "k=3",
+   "gens": [
+    35,
+    104,
+    137,
+    400,
+    448,
+    530,
+    1041,
+    1089,
+    1600,
+    1792,
+    2051,
+    2053,
+    2305,
+    2568,
+    4113,
+    4144,
+    5124,
+    5248
+   ],
+   "N": 1503,
+   "S": 1023,
+   "leader": 1023,
+   "plain": 1351
+  },
+  "uniform/13/leader": {
+   "name": "k=5",
+   "gens": [
+    426,
+    1669,
+    3337,
+    4816
+   ],
+   "N": 16,
+   "S": 12,
+   "leader": 8,
+   "plain": 12
+  },
+  "layers/13/best": {
+   "name": "pivot 0",
+   "gens": [
+    1,
+    65,
+    307,
+    769,
+    1036,
+    4193,
+    6314
+   ],
+   "N": 44,
+   "S": 26,
+   "leader": 24,
+   "plain": 40
+  },
+  "layers/13/leader": {
+   "name": "pivot 0",
+   "gens": [
+    33,
+    204,
+    513,
+    585,
+    1025,
+    1027,
+    1089,
+    1679,
+    1809,
+    4099,
+    4133,
+    4416,
+    6056,
+    6919
+   ],
+   "N": 220,
+   "S": 172,
+   "leader": 110,
+   "plain": 212
+  },
+  "orbit/14/best": {
+   "name": "cyclic 4",
+   "gens": [
+    387,
+    774,
+    1548,
+    3096,
+    6192,
+    8385,
+    12384
+   ],
+   "N": 51,
+   "S": 23,
+   "leader": 23,
+   "plain": 23
+  },
+  "orbit/14/leader": {
+   "name": "cyclic 4",
+   "gens": [
+    387,
+    774,
+    1548,
+    3096,
+    6192,
+    8385,
+    12384
+   ],
+   "N": 51,
+   "S": 23,
+   "leader": 23,
+   "plain": 23
+  },
+  "broken_orbit/14/best": {
+   "name": "delete two/3",
+   "gens": [
+    1540,
+    12320,
+    770,
+    262,
+    385,
+    4192,
+    6160,
+    524,
+    2096,
+    8257,
+    1048,
+    3080
+   ],
+   "N": 461,
+   "S": 287,
+   "leader": 231,
+   "plain": 341
+  },
+  "broken_orbit/14/leader": {
+   "name": "delete two/4",
+   "gens": [
+    5185,
+    674,
+    337,
+    5392,
+    8360,
+    10784,
+    8714,
+    2090,
+    10370,
+    1045,
+    2696,
+    1348
+   ],
+   "N": 208,
+   "S": 144,
+   "leader": 102,
+   "plain": 168
+  },
+  "uniform/14/best": {
+   "name": "k=3",
+   "gens": [
+    134,
+    145,
+    161,
+    200,
+    224,
+    262,
+    522,
+    1288,
+    2564,
+    2624,
+    4144,
+    4225,
+    4226,
+    4232,
+    5248,
+    8216,
+    8321
+   ],
+   "N": 1464,
+   "S": 950,
+   "leader": 796,
+   "plain": 1408
+  },
+  "uniform/14/leader": {
+   "name": "k=4",
+   "gens": [
+    284,
+    326,
+    594,
+    1440,
+    5440,
+    8353,
+    10504,
+    13568
+   ],
+   "N": 117,
+   "S": 101,
+   "leader": 61,
+   "plain": 109
+  },
+  "layers/14/best": {
+   "name": "pivot 0",
+   "gens": [
+    2049,
+    2219,
+    2854,
+    3618,
+    4933,
+    13392
+   ],
+   "N": 29,
+   "S": 19,
+   "leader": 17,
+   "plain": 25
+  },
+  "layers/14/leader": {
+   "name": "pivot 0",
+   "gens": [
+    3,
+    161,
+    257,
+    521,
+    1025,
+    2113,
+    2177,
+    3405,
+    4389,
+    6429,
+    7520,
+    8198,
+    13652
+   ],
+   "N": 388,
+   "S": 284,
+   "leader": 226,
+   "plain": 380
+  },
+  "orbit/15/best": {
+   "name": "cyclic 3",
+   "gens": [
+    1057,
+    2114,
+    4228,
+    8456,
+    16912
+   ],
+   "N": 32,
+   "S": 0,
+   "leader": 0,
+   "plain": 0
+  },
+  "orbit/15/leader": {
+   "name": "cyclic 3",
+   "gens": [
+    1057,
+    2114,
+    4228,
+    8456,
+    16912
+   ],
+   "N": 32,
+   "S": 0,
+   "leader": 0,
+   "plain": 0
+  },
+  "broken_orbit/15/best": {
+   "name": "delete two/4",
+   "gens": [
+    3105,
+    8968,
+    1121,
+    4236,
+    16913,
+    2242,
+    1059,
+    6210,
+    24840,
+    12420,
+    2118,
+    17936,
+    16944
+   ],
+   "N": 335,
+   "S": 203,
+   "leader": 195,
+   "plain": 243
+  },
+  "broken_orbit/15/leader": {
+   "name": "delete two/3",
+   "gens": [
+    18688,
+    4609,
+    4105,
+    146,
+    4672,
+    9218,
+    1168,
+    8210,
+    292,
+    2336,
+    18436,
+    9344,
+    16420
+   ],
+   "N": 1008,
+   "S": 672,
+   "leader": 432,
+   "plain": 816
+  },
+  "uniform/15/best": {
+   "name": "k=3",
+   "gens": [
+    522,
+    1036,
+    1184,
+    2065,
+    4360,
+    8768,
+    16642,
+    24640
+   ],
+   "N": 172,
+   "S": 108,
+   "leader": 84,
+   "plain": 140
+  },
+  "uniform/15/leader": {
+   "name": "k=3",
+   "gens": [
+    522,
+    1036,
+    1184,
+    2065,
+    4360,
+    8768,
+    16642,
+    24640
+   ],
+   "N": 172,
+   "S": 108,
+   "leader": 84,
+   "plain": 140
+  },
+  "layers/15/best": {
+   "name": "pivot 0",
+   "gens": [
+    1,
+    129,
+    257,
+    790,
+    1025,
+    1185,
+    4225,
+    5546,
+    8285,
+    9281,
+    12292,
+    16481,
+    18433,
+    22817
+   ],
+   "N": 338,
+   "S": 218,
+   "leader": 148,
+   "plain": 330
+  },
+  "layers/15/leader": {
+   "name": "pivot 0",
+   "gens": [
+    1,
+    129,
+    257,
+    790,
+    1025,
+    1185,
+    4225,
+    5546,
+    8285,
+    9281,
+    12292,
+    16481,
+    18433,
+    22817
+   ],
+   "N": 338,
+   "S": 218,
+   "leader": 148,
+   "plain": 330
+  },
+  "orbit/16/best": {
+   "name": "cyclic 4",
+   "gens": [
+    4369,
+    8738,
+    17476,
+    34952
+   ],
+   "N": 16,
+   "S": 0,
+   "leader": 0,
+   "plain": 0
+  },
+  "orbit/16/leader": {
+   "name": "cyclic 4",
+   "gens": [
+    4369,
+    8738,
+    17476,
+    34952
+   ],
+   "N": 16,
+   "S": 0,
+   "leader": 0,
+   "plain": 0
+  },
+  "broken_orbit/16/best": {
+   "name": "delete two/4",
+   "gens": [
+    3084,
+    33153,
+    1542,
+    24672,
+    6168,
+    12336
+   ],
+   "N": 42,
+   "S": 26,
+   "leader": 26,
+   "plain": 26
+  },
+  "broken_orbit/16/leader": {
+   "name": "delete two/3",
+   "gens": [
+    18440,
+    9220,
+    32900,
+    2120,
+    16450,
+    33920,
+    4240,
+    36880,
+    2305,
+    1060,
+    265,
+    8225,
+    8480,
+    530
+   ],
+   "N": 1174,
+   "S": 732,
+   "leader": 588,
+   "plain": 870
+  },
+  "uniform/16/best": {
+   "name": "k=3",
+   "gens": [
+    140,
+    262,
+    273,
+    4132,
+    7168,
+    8209,
+    8212,
+    9217,
+    12352,
+    16401,
+    16897,
+    20736,
+    32788,
+    33088,
+    34848,
+    49156
+   ],
+   "N": 1928,
+   "S": 1410,
+   "leader": 1188,
+   "plain": 1808
+  },
+  "uniform/16/leader": {
+   "name": "k=7",
+   "gens": [
+    3538,
+    29962,
+    41700,
+    50227
+   ],
+   "N": 16,
+   "S": 12,
+   "leader": 8,
+   "plain": 12
+  },
+  "layers/16/best": {
+   "name": "pivot 0",
+   "gens": [
+    73,
+    257,
+    1025,
+    2049,
+    4105,
+    6217,
+    8769,
+    22795,
+    25633,
+    32769,
+    34501,
+    37888,
+    38464,
+    55600,
+    61466
+   ],
+   "N": 345,
+   "S": 233,
+   "leader": 179,
+   "plain": 341
+  },
+  "layers/16/leader": {
+   "name": "pivot 0",
+   "gens": [
+    65,
+    4105,
+    8325,
+    8753,
+    16880,
+    19011,
+    32775,
+    39947,
+    45100
+   ],
+   "N": 122,
+   "S": 98,
+   "leader": 62,
+   "plain": 118
+  },
+  "orbit/17/best": {
+   "name": "cyclic 3",
+   "gens": [
+    19,
+    38,
+    76,
+    152,
+    304,
+    608,
+    1216,
+    2432,
+    4864,
+    9728,
+    19456,
+    24577,
+    38912,
+    49154,
+    65545,
+    77824,
+    98308
+   ],
+   "N": 7193,
+   "S": 4453,
+   "leader": 4453,
+   "plain": 4453
+  },
+  "orbit/17/leader": {
+   "name": "cyclic 3",
+   "gens": [
+    19,
+    38,
+    76,
+    152,
+    304,
+    608,
+    1216,
+    2432,
+    4864,
+    9728,
+    19456,
+    24577,
+    38912,
+    49154,
+    65545,
+    77824,
+    98308
+   ],
+   "N": 7193,
+   "S": 4453,
+   "leader": 4453,
+   "plain": 4453
+  },
+  "broken_orbit/17/best": {
+   "name": "delete two/3",
+   "gens": [
+    896,
+    7168,
+    56,
+    224,
+    1792,
+    14336,
+    112,
+    7,
+    98305,
+    114688,
+    14,
+    28,
+    3584,
+    448,
+    28672
+   ],
+   "N": 2018,
+   "S": 1314,
+   "leader": 1314,
+   "plain": 1462
+  },
+  "broken_orbit/17/leader": {
+   "name": "delete two/3",
+   "gens": [
+    24577,
+    38,
+    4864,
+    9728,
+    98308,
+    77824,
+    19456,
+    38912,
+    76,
+    608,
+    19,
+    65545,
+    1216,
+    49154,
+    304
+   ],
+   "N": 4056,
+   "S": 2780,
+   "leader": 2564,
+   "plain": 3044
+  },
+  "uniform/17/best": {
+   "name": "k=6",
+   "gens": [
+    8525,
+    10064,
+    10886,
+    42034,
+    118916
+   ],
+   "N": 30,
+   "S": 22,
+   "leader": 22,
+   "plain": 26
+  },
+  "uniform/17/leader": {
+   "name": "k=6",
+   "gens": [
+    8674,
+    10056,
+    11538,
+    12994,
+    17222,
+    21156,
+    81943,
+    83979,
+    102450
+   ],
+   "N": 157,
+   "S": 145,
+   "leader": 103,
+   "plain": 153
+  },
+  "layers/17/best": {
+   "name": "pivot 0",
+   "gens": [
+    1,
+    9,
+    208,
+    1674,
+    2211,
+    13393,
+    18433,
+    20553,
+    33281,
+    35075,
+    42016,
+    67885,
+    69637,
+    102566
+   ],
+   "N": 684,
+   "S": 492,
+   "leader": 410,
+   "plain": 676
+  },
+  "layers/17/leader": {
+   "name": "pivot 0",
+   "gens": [
+    1,
+    9,
+    208,
+    1674,
+    2211,
+    13393,
+    18433,
+    20553,
+    33281,
+    35075,
+    42016,
+    67885,
+    69637,
+    102566
+   ],
+   "N": 684,
+   "S": 492,
+   "leader": 410,
+   "plain": 676
+  },
+  "orbit/18/best": {
+   "name": "cyclic 3",
+   "gens": [
+    4161,
+    8322,
+    16644,
+    33288,
+    66576,
+    133152
+   ],
+   "N": 64,
+   "S": 0,
+   "leader": 0,
+   "plain": 0
+  },
+  "orbit/18/leader": {
+   "name": "cyclic 3",
+   "gens": [
+    4161,
+    8322,
+    16644,
+    33288,
+    66576,
+    133152
+   ],
+   "N": 64,
+   "S": 0,
+   "leader": 0,
+   "plain": 0
+  },
+  "broken_orbit/18/best": {
+   "name": "delete two/3",
+   "gens": [
+    517,
+    2561,
+    81952,
+    40976,
+    2068,
+    5122,
+    4136,
+    10244,
+    8272,
+    1034,
+    163904,
+    20488,
+    66176,
+    33088,
+    16544,
+    65665
+   ],
+   "N": 2692,
+   "S": 1514,
+   "leader": 1514,
+   "plain": 1916
+  },
+  "broken_orbit/18/leader": {
+   "name": "delete two/3",
+   "gens": [
+    65554,
+    18688,
+    2336,
+    584,
+    147460,
+    149504,
+    292,
+    73,
+    4672,
+    32777,
+    131108,
+    36865,
+    37376,
+    9344,
+    73730,
+    146
+   ],
+   "N": 4400,
+   "S": 3520,
+   "leader": 1800,
+   "plain": 3520
+  },
+  "uniform/18/best": {
+   "name": "k=7",
+   "gens": [
+    13936,
+    43188,
+    96388,
+    149716,
+    172299
+   ],
+   "N": 28,
+   "S": 20,
+   "leader": 20,
+   "plain": 24
+  },
+  "uniform/18/leader": {
+   "name": "k=7",
+   "gens": [
+    13936,
+    43188,
+    96388,
+    149716,
+    172299
+   ],
+   "N": 28,
+   "S": 20,
+   "leader": 20,
+   "plain": 24
+  },
+  "layers/18/best": {
+   "name": "pivot 0",
+   "gens": [
+    8709,
+    9249,
+    39296,
+    41473,
+    66665,
+    90114,
+    119316,
+    147523
+   ],
+   "N": 109,
+   "S": 79,
+   "leader": 77,
+   "plain": 101
+  },
+  "layers/18/leader": {
+   "name": "pivot 0",
+   "gens": [
+    5,
+    17,
+    1027,
+    4097,
+    4145,
+    11266,
+    16385,
+    22528,
+    58976,
+    67372,
+    67649,
+    133155,
+    163969
+   ],
+   "N": 735,
+   "S": 563,
+   "leader": 445,
+   "plain": 727
+  },
+  "orbit/19/best": {
+   "name": "cyclic 3",
+   "gens": [
+    259,
+    518,
+    1036,
+    2072,
+    4144,
+    6145,
+    8288,
+    12290,
+    16576,
+    24580,
+    33152,
+    49160,
+    66304,
+    98320,
+    132608,
+    196640,
+    262273,
+    265216,
+    393280
+   ],
+   "N": 19629,
+   "S": 11289,
+   "leader": 11289,
+   "plain": 11289
+  },
+  "orbit/19/leader": {
+   "name": "cyclic 3",
+   "gens": [
+    259,
+    518,
+    1036,
+    2072,
+    4144,
+    6145,
+    8288,
+    12290,
+    16576,
+    24580,
+    33152,
+    49160,
+    66304,
+    98320,
+    132608,
+    196640,
+    262273,
+    265216,
+    393280
+   ],
+   "N": 19629,
+   "S": 11289,
+   "leader": 11289,
+   "plain": 11289
+  },
+  "broken_orbit/19/best": {
+   "name": "delete two/3",
+   "gens": [
+    327682,
+    21,
+    131077,
+    163841,
+    86016,
+    2688,
+    84,
+    1344,
+    21504,
+    336,
+    168,
+    672,
+    10752,
+    262154,
+    172032,
+    43008,
+    5376
+   ],
+   "N": 5285,
+   "S": 3413,
+   "leader": 3413,
+   "plain": 3817
+  },
+  "broken_orbit/19/leader": {
+   "name": "delete two/3",
+   "gens": [
+    295168,
+    1153,
+    32840,
+    262720,
+    65680,
+    66049,
+    18448,
+    4105,
+    264196,
+    36896,
+    4612,
+    8210,
+    16420,
+    73792,
+    131360,
+    2306,
+    147584
+   ],
+   "N": 11546,
+   "S": 8144,
+   "leader": 7192,
+   "plain": 8698
+  },
+  "uniform/19/best": {
+   "name": "k=8",
+   "gens": [
+    105491,
+    128576,
+    397682,
+    459405
+   ],
+   "N": 16,
+   "S": 12,
+   "leader": 12,
+   "plain": 12
+  },
+  "uniform/19/leader": {
+   "name": "k=7",
+   "gens": [
+    5926,
+    29028,
+    49274,
+    84868,
+    98475,
+    102700,
+    172712,
+    199237,
+    239652,
+    267427,
+    276515,
+    393457,
+    411176
+   ],
+   "N": 567,
+   "S": 523,
+   "leader": 405,
+   "plain": 563
+  },
+  "layers/19/best": {
+   "name": "pivot 0",
+   "gens": [
+    1,
+    17,
+    265,
+    9728,
+    16897,
+    17409,
+    19008,
+    36193,
+    70017,
+    99464,
+    143372,
+    200897,
+    327843,
+    426032
+   ],
+   "N": 967,
+   "S": 689,
+   "leader": 661,
+   "plain": 935
+  },
+  "layers/19/leader": {
+   "name": "pivot 0",
+   "gens": [
+    5,
+    3073,
+    8193,
+    16601,
+    33985,
+    34853,
+    51456,
+    115713,
+    129032,
+    200745,
+    271777,
+    328451
+   ],
+   "N": 477,
+   "S": 379,
+   "leader": 293,
+   "plain": 473
+  },
+  "orbit/20/best": {
+   "name": "cyclic 4",
+   "gens": [
+    33825,
+    67650,
+    135300,
+    270600,
+    541200
+   ],
+   "N": 32,
+   "S": 0,
+   "leader": 0,
+   "plain": 0
+  },
+  "orbit/20/leader": {
+   "name": "cyclic 4",
+   "gens": [
+    33825,
+    67650,
+    135300,
+    270600,
+    541200
+   ],
+   "N": 32,
+   "S": 0,
+   "leader": 0,
+   "plain": 0
+  },
+  "broken_orbit/20/best": {
+   "name": "delete two/3",
+   "gens": [
+    16528,
+    9217,
+    589888,
+    262402,
+    73736,
+    66112,
+    18434,
+    8264,
+    294944,
+    1033,
+    147472,
+    264448,
+    33056,
+    36868,
+    524804,
+    4132,
+    528896,
+    2066
+   ],
+   "N": 6856,
+   "S": 3856,
+   "leader": 3856,
+   "plain": 4880
+  },
+  "broken_orbit/20/leader": {
+   "name": "delete two/3",
+   "gens": [
+    139776,
+    546,
+    8736,
+    279552,
+    65553,
+    278532,
+    524424,
+    273,
+    17472,
+    559104,
+    4368,
+    262212,
+    2184,
+    1092,
+    34944,
+    557064,
+    139266,
+    131106
+   ],
+   "N": 12096,
+   "S": 8064,
+   "leader": 5184,
+   "plain": 9792
+  },
+  "uniform/20/best": {
+   "name": "k=3",
+   "gens": [
+    268,
+    648,
+    1064,
+    8226,
+    8228,
+    16408,
+    17410,
+    36896,
+    65680,
+    133128,
+    279040,
+    525313,
+    786496
+   ],
+   "N": 2786,
+   "S": 2362,
+   "leader": 2362,
+   "plain": 2658
+  },
+  "uniform/20/leader": {
+   "name": "k=6",
+   "gens": [
+    435,
+    41991,
+    47680,
+    61464,
+    131623,
+    132528,
+    154144,
+    394337,
+    397388,
+    426065,
+    463874,
+    655635,
+    770176,
+    870432
+   ],
+   "N": 1123,
+   "S": 1085,
+   "leader": 841,
+   "plain": 1107
+  },
+  "layers/20/best": {
+   "name": "pivot 0",
+   "gens": [
+    1,
+    3,
+    1025,
+    1848,
+    3697,
+    24855,
+    32769,
+    67594,
+    73729,
+    131073,
+    266625,
+    530433,
+    589857
+   ],
+   "N": 1008,
+   "S": 772,
+   "leader": 524,
+   "plain": 1004
+  },
+  "layers/20/leader": {
+   "name": "pivot 0",
+   "gens": [
+    1,
+    3,
+    1025,
+    1848,
+    3697,
+    24855,
+    32769,
+    67594,
+    73729,
+    131073,
+    266625,
+    530433,
+    589857
+   ],
+   "N": 1008,
+   "S": 772,
+   "leader": 524,
+   "plain": 1004
+  },
+  "projective/7/best": {
+   "name": "PG(2,2)",
+   "gens": [
+    42,
+    25,
+    76,
+    7,
+    82,
+    97,
+    52
+   ],
+   "N": 37,
+   "S": 21,
+   "leader": 21,
+   "plain": 21
+  },
+  "projective/7/leader": {
+   "name": "PG(2,2)",
+   "gens": [
+    42,
+    25,
+    76,
+    7,
+    82,
+    97,
+    52
+   ],
+   "N": 37,
+   "S": 21,
+   "leader": 21,
+   "plain": 21
+  },
+  "projective/13/best": {
+   "name": "PG(2,3)",
+   "gens": [
+    1170,
+    113,
+    2584,
+    4372,
+    15,
+    4674,
+    2338,
+    7169,
+    1352,
+    1572,
+    897,
+    2244,
+    4264
+   ],
+   "N": 704,
+   "S": 496,
+   "leader": 496,
+   "plain": 496
+  },
+  "projective/13/leader": {
+   "name": "PG(2,3)",
+   "gens": [
+    1170,
+    113,
+    2584,
+    4372,
+    15,
+    4674,
+    2338,
+    7169,
+    1352,
+    1572,
+    897,
+    2244,
+    4264
+   ],
+   "N": 704,
+   "S": 496,
+   "leader": 496,
+   "plain": 496
+  },
+  "Steiner/7/best": {
+   "name": "STS",
+   "gens": [
+    7,
+    25,
+    42,
+    52,
+    76,
+    82,
+    97
+   ],
+   "N": 37,
+   "S": 21,
+   "leader": 21,
+   "plain": 21
+  },
+  "Steiner/7/leader": {
+   "name": "STS",
+   "gens": [
+    7,
+    25,
+    42,
+    52,
+    76,
+    82,
+    97
+   ],
+   "N": 37,
+   "S": 21,
+   "leader": 21,
+   "plain": 21
+  },
+  "partial_STS/7/best": {
+   "name": "",
+   "gens": [
+    7,
+    42,
+    52,
+    76
+   ],
+   "N": 15,
+   "S": 7,
+   "leader": 7,
+   "plain": 11
+  },
+  "partial_STS/7/leader": {
+   "name": "",
+   "gens": [
+    7,
+    42,
+    52,
+    76
+   ],
+   "N": 15,
+   "S": 7,
+   "leader": 7,
+   "plain": 11
+  },
+  "Steiner/9/best": {
+   "name": "STS",
+   "gens": [
+    7,
+    56,
+    73,
+    84,
+    98,
+    140,
+    146,
+    161,
+    266,
+    273,
+    292,
+    448
+   ],
+   "N": 197,
+   "S": 105,
+   "leader": 105,
+   "plain": 105
+  },
+  "Steiner/9/leader": {
+   "name": "STS",
+   "gens": [
+    7,
+    56,
+    73,
+    84,
+    98,
+    140,
+    146,
+    161,
+    266,
+    273,
+    292,
+    448
+   ],
+   "N": 197,
+   "S": 105,
+   "leader": 105,
+   "plain": 105
+  },
+  "partial_STS/9/best": {
+   "name": "",
+   "gens": [
+    161,
+    7,
+    98,
+    146,
+    266
+   ],
+   "N": 30,
+   "S": 14,
+   "leader": 14,
+   "plain": 26
+  },
+  "partial_STS/9/leader": {
+   "name": "",
+   "gens": [
+    140,
+    266,
+    292,
+    161,
+    84
+   ],
+   "N": 27,
+   "S": 19,
+   "leader": 11,
+   "plain": 19
+  },
+  "Steiner/13/best": {
+   "name": "STS",
+   "gens": [
+    19,
+    38,
+    76,
+    133,
+    152,
+    266,
+    304,
+    321,
+    532,
+    608,
+    642,
+    1064,
+    1216,
+    1284,
+    1537,
+    2081,
+    2128,
+    2432,
+    2568,
+    3074,
+    4105,
+    4162,
+    4256,
+    4864,
+    5136,
+    6148
+   ],
+   "N": 4032,
+   "S": 1552,
+   "leader": 1552,
+   "plain": 1552
+  },
+  "Steiner/13/leader": {
+   "name": "STS",
+   "gens": [
+    19,
+    38,
+    76,
+    133,
+    152,
+    266,
+    304,
+    321,
+    532,
+    608,
+    642,
+    1064,
+    1216,
+    1284,
+    1537,
+    2081,
+    2128,
+    2432,
+    2568,
+    3074,
+    4105,
+    4162,
+    4256,
+    4864,
+    5136,
+    6148
+   ],
+   "N": 4032,
+   "S": 1552,
+   "leader": 1552,
+   "plain": 1552
+  },
+  "partial_STS/13/best": {
+   "name": "",
+   "gens": [
+    6148,
+    2432,
+    38,
+    4105,
+    321,
+    133,
+    1284,
+    2128,
+    19,
+    532,
+    4864,
+    304,
+    266,
+    2081,
+    642,
+    4162,
+    1537,
+    152,
+    76,
+    608,
+    3074,
+    2568,
+    1064,
+    1216,
+    5136
+   ],
+   "N": 3781,
+   "S": 1649,
+   "leader": 1649,
+   "plain": 1653
+  },
+  "partial_STS/13/leader": {
+   "name": "",
+   "gens": [
+    19,
+    1284,
+    4256,
+    4864,
+    3074,
+    608,
+    532,
+    2081,
+    266,
+    4162,
+    5136,
+    133,
+    1216,
+    1537,
+    642,
+    1064,
+    4105,
+    6148,
+    76,
+    321,
+    38,
+    2128,
+    2432,
+    304,
+    2568
+   ],
+   "N": 3790,
+   "S": 1656,
+   "leader": 1648,
+   "plain": 1658
+  },
+  "Steiner/15/best": {
+   "name": "STS",
+   "gens": [
+    7,
+    25,
+    42,
+    52,
+    76,
+    82,
+    97,
+    385,
+    642,
+    772,
+    1156,
+    1282,
+    1537,
+    2184,
+    2320,
+    2592,
+    3136,
+    4240,
+    4360,
+    4672,
+    5152,
+    6145,
+    8352,
+    8512,
+    8712,
+    9232,
+    10242,
+    12292,
+    16576,
+    16672,
+    16912,
+    17416,
+    18436,
+    20482,
+    24577
+   ],
+   "N": 18680,
+   "S": 5964,
+   "leader": 5964,
+   "plain": 5964
+  },
+  "Steiner/15/leader": {
+   "name": "STS",
+   "gens": [
+    7,
+    25,
+    42,
+    52,
+    76,
+    82,
+    97,
+    385,
+    642,
+    772,
+    1156,
+    1282,
+    1537,
+    2184,
+    2320,
+    2592,
+    3136,
+    4240,
+    4360,
+    4672,
+    5152,
+    6145,
+    8352,
+    8512,
+    8712,
+    9232,
+    10242,
+    12292,
+    16576,
+    16672,
+    16912,
+    17416,
+    18436,
+    20482,
+    24577
+   ],
+   "N": 18680,
+   "S": 5964,
+   "leader": 5964,
+   "plain": 5964
+  },
+  "partial_STS/15/best": {
+   "name": "",
+   "gens": [
+    6145,
+    12292,
+    17416,
+    8512,
+    7,
+    3136,
+    42,
+    76,
+    82,
+    1282,
+    4360,
+    24577,
+    385,
+    8712,
+    16576,
+    4672,
+    18436,
+    20482,
+    772,
+    4240,
+    16672,
+    2320,
+    52,
+    642,
+    1537,
+    25,
+    97,
+    2184,
+    2592,
+    9232,
+    1156,
+    10242,
+    5152,
+    8352
+   ],
+   "N": 17865,
+   "S": 6317,
+   "leader": 6317,
+   "plain": 6317
+  },
+  "partial_STS/15/leader": {
+   "name": "",
+   "gens": [
+    6145,
+    12292,
+    17416,
+    8512,
+    7,
+    3136,
+    42,
+    76,
+    82,
+    1282,
+    4360,
+    24577,
+    385,
+    8712,
+    16576,
+    4672,
+    18436,
+    20482,
+    772,
+    4240,
+    16672,
+    2320,
+    52,
+    642,
+    1537,
+    25,
+    97,
+    2184,
+    2592,
+    9232,
+    1156,
+    10242,
+    5152,
+    8352
+   ],
+   "N": 17865,
+   "S": 6317,
+   "leader": 6317,
+   "plain": 6317
+  },
+  "Steiner/19/best": {
+   "name": "STS",
+   "gens": [
+    35,
+    70,
+    140,
+    261,
+    280,
+    522,
+    560,
+    1033,
+    1044,
+    1120,
+    2066,
+    2088,
+    2240,
+    4132,
+    4176,
+    4480,
+    4609,
+    8264,
+    8352,
+    8960,
+    9218,
+    10241,
+    16528,
+    16704,
+    17920,
+    18436,
+    20482,
+    33056,
+    33408,
+    35840,
+    36872,
+    40964,
+    49153,
+    65665,
+    66112,
+    66816,
+    71680,
+    73744,
+    81928,
+    98306,
+    131137,
+    131330,
+    132224,
+    133632,
+    143360,
+    147488,
+    163856,
+    196612,
+    262161,
+    262274,
+    262660,
+    264448,
+    267264,
+    286720,
+    294976,
+    327712,
+    393224
+   ],
+   "N": 348386,
+   "S": 78462,
+   "leader": 78462,
+   "plain": 78462
+  },
+  "Steiner/19/leader": {
+   "name": "STS",
+   "gens": [
+    35,
+    70,
+    140,
+    261,
+    280,
+    522,
+    560,
+    1033,
+    1044,
+    1120,
+    2066,
+    2088,
+    2240,
+    4132,
+    4176,
+    4480,
+    4609,
+    8264,
+    8352,
+    8960,
+    9218,
+    10241,
+    16528,
+    16704,
+    17920,
+    18436,
+    20482,
+    33056,
+    33408,
+    35840,
+    36872,
+    40964,
+    49153,
+    65665,
+    66112,
+    66816,
+    71680,
+    73744,
+    81928,
+    98306,
+    131137,
+    131330,
+    132224,
+    133632,
+    143360,
+    147488,
+    163856,
+    196612,
+    262161,
+    262274,
+    262660,
+    264448,
+    267264,
+    286720,
+    294976,
+    327712,
+    393224
+   ],
+   "N": 348386,
+   "S": 78462,
+   "leader": 78462,
+   "plain": 78462
+  },
+  "partial_STS/19/best": {
+   "name": "",
+   "gens": [
+    286720,
+    133632,
+    35840,
+    4480,
+    66112,
+    196612,
+    280,
+    35,
+    147488,
+    71680,
+    4132,
+    20482,
+    143360,
+    33408,
+    66816,
+    49153,
+    522,
+    4176,
+    131137,
+    65665,
+    73744,
+    327712,
+    8264,
+    18436,
+    8960,
+    40964,
+    163856,
+    8352,
+    264448,
+    2066,
+    16704,
+    10241,
+    36872,
+    1033,
+    262660,
+    393224,
+    1044,
+    294976,
+    2240,
+    262161,
+    9218,
+    131330,
+    70,
+    132224,
+    16528,
+    2088,
+    4609,
+    1120,
+    560,
+    261,
+    262274,
+    140,
+    81928,
+    267264
+   ],
+   "N": 323768,
+   "S": 90040,
+   "leader": 89896,
+   "plain": 90308
+  },
+  "partial_STS/19/leader": {
+   "name": "",
+   "gens": [
+    140,
+    71680,
+    143360,
+    4176,
+    10241,
+    2066,
+    264448,
+    8960,
+    81928,
+    66112,
+    4609,
+    196612,
+    131137,
+    132224,
+    33056,
+    163856,
+    33408,
+    2088,
+    49153,
+    267264,
+    280,
+    522,
+    4132,
+    35840,
+    35,
+    262660,
+    73744,
+    262161,
+    70,
+    66816,
+    286720,
+    262274,
+    40964,
+    18436,
+    2240,
+    393224,
+    4480,
+    1044,
+    147488,
+    9218,
+    16704,
+    261,
+    133632,
+    17920,
+    98306,
+    8264,
+    1033,
+    327712,
+    16528,
+    8352,
+    294976,
+    65665,
+    1120,
+    36872
+   ],
+   "N": 323727,
+   "S": 90035,
+   "leader": 89689,
+   "plain": 90323
+  },
+  "Kneser/10/best": {
+   "name": "Kneser(5,2)",
+   "gens": [
+    896,
+    608,
+    336,
+    176,
+    524,
+    266,
+    134,
+    73,
+    37,
+    19
+   ],
+   "N": 187,
+   "S": 123,
+   "leader": 123,
+   "plain": 123
+  },
+  "Kneser/10/leader": {
+   "name": "Kneser(5,2)",
+   "gens": [
+    896,
+    608,
+    336,
+    176,
+    524,
+    266,
+    134,
+    73,
+    37,
+    19
+   ],
+   "N": 187,
+   "S": 123,
+   "leader": 123,
+   "plain": 123
+  },
+  "Johnson/10/best": {
+   "name": "Johnson(5,2)",
+   "gens": [
+    126,
+    413,
+    683,
+    839,
+    483,
+    725,
+    825,
+    822,
+    730,
+    492
+   ],
+   "N": 37,
+   "S": 29,
+   "leader": 29,
+   "plain": 29
+  },
+  "Johnson/10/leader": {
+   "name": "Johnson(5,2)",
+   "gens": [
+    126,
+    413,
+    683,
+    839,
+    483,
+    725,
+    825,
+    822,
+    730,
+    492
+   ],
+   "N": 37,
+   "S": 29,
+   "leader": 29,
+   "plain": 29
+  },
+  "Kneser/15/best": {
+   "name": "Kneser(6,2)",
+   "gens": [
+    32256,
+    29120,
+    19872,
+    11104,
+    5856,
+    28700,
+    19482,
+    10774,
+    5646,
+    16793,
+    8533,
+    4301,
+    2355,
+    1195,
+    615
+   ],
+   "N": 448,
+   "S": 384,
+   "leader": 384,
+   "plain": 384
+  },
+  "Kneser/15/leader": {
+   "name": "Kneser(6,2)",
+   "gens": [
+    32256,
+    29120,
+    19872,
+    11104,
+    5856,
+    28700,
+    19482,
+    10774,
+    5646,
+    16793,
+    8533,
+    4301,
+    2355,
+    1195,
+    615
+   ],
+   "N": 448,
+   "S": 384,
+   "leader": 384,
+   "plain": 384
+  },
+  "Johnson/15/best": {
+   "name": "Johnson(6,2)",
+   "gens": [
+    510,
+    3645,
+    12891,
+    21655,
+    26895,
+    4035,
+    13221,
+    21865,
+    26865,
+    15462,
+    23210,
+    26418,
+    26316,
+    23380,
+    15768
+   ],
+   "N": 67,
+   "S": 47,
+   "leader": 47,
+   "plain": 47
+  },
+  "Johnson/15/leader": {
+   "name": "Johnson(6,2)",
+   "gens": [
+    510,
+    3645,
+    12891,
+    21655,
+    26895,
+    4035,
+    13221,
+    21865,
+    26865,
+    15462,
+    23210,
+    26418,
+    26316,
+    23380,
+    15768
+   ],
+   "N": 67,
+   "S": 47,
+   "leader": 47,
+   "plain": 47
+  },
+  "Johnson/20/best": {
+   "name": "Johnson(6,3)",
+   "gens": [
+    7294,
+    26013,
+    43691,
+    54087,
+    198115,
+    330453,
+    398137,
+    598838,
+    672474,
+    819692,
+    227347,
+    373797,
+    445513,
+    642182,
+    701706,
+    817676,
+    928944,
+    873808,
+    760416,
+    516992
+   ],
+   "N": 1192,
+   "S": 1176,
+   "leader": 1176,
+   "plain": 1176
+  },
+  "Johnson/20/leader": {
+   "name": "Johnson(6,3)",
+   "gens": [
+    7294,
+    26013,
+    43691,
+    54087,
+    198115,
+    330453,
+    398137,
+    598838,
+    672474,
+    819692,
+    227347,
+    373797,
+    445513,
+    642182,
+    701706,
+    817676,
+    928944,
+    873808,
+    760416,
+    516992
+   ],
+   "N": 1192,
+   "S": 1176,
+   "leader": 1176,
+   "plain": 1176
+  }
+ }
+}

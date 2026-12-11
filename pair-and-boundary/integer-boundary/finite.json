@@ -1,0 +1,97 @@
+{
+ "independent_gluing_7": {
+  "tested": 312624261,
+  "compatible": 561110,
+  "equal": 2,
+  "twin_free_equal": 0,
+  "violations": 0
+ },
+ "poset_7": [
+  {
+   "orders": 2045,
+   "resolved": 2045,
+   "unresolved": 0,
+   "nodes": 1179,
+   "ties_seen": 0,
+   "violations_seen": 0,
+   "n": 7,
+   "min": 2,
+   "max": 15,
+   "per_order_budget": 100000
+  },
+  {
+   "orders": 2045,
+   "resolved": 2045,
+   "unresolved": 0,
+   "nodes": 2091,
+   "ties_seen": 0,
+   "violations_seen": 0,
+   "n": 7,
+   "min": 16,
+   "max": 31,
+   "per_order_budget": 100000
+  },
+  {
+   "orders": 2045,
+   "resolved": 2045,
+   "unresolved": 0,
+   "nodes": 2003,
+   "ties_seen": 0,
+   "violations_seen": 0,
+   "n": 7,
+   "min": 32,
+   "max": 63,
+   "per_order_budget": 100000
+  }
+ ],
+ "poset_8": [
+  {
+   "orders": 16999,
+   "resolved": 16999,
+   "unresolved": 0,
+   "nodes": 10792,
+   "ties_seen": 0,
+   "violations_seen": 0,
+   "n": 8,
+   "min": 2,
+   "max": 15,
+   "per_order_budget": 50000
+  },
+  {
+   "orders": 16999,
+   "resolved": 16999,
+   "unresolved": 0,
+   "nodes": 146554,
+   "ties_seen": 0,
+   "violations_seen": 0,
+   "n": 8,
+   "min": 16,
+   "max": 31,
+   "per_order_budget": 800000
+  },
+  {
+   "orders": 16999,
+   "resolved": 16999,
+   "unresolved": 0,
+   "nodes": 400850,
+   "ties_seen": 0,
+   "violations_seen": 0,
+   "n": 8,
+   "min": 32,
+   "max": 63,
+   "per_order_budget": 2000000
+  },
+  {
+   "orders": 16999,
+   "resolved": 16999,
+   "unresolved": 0,
+   "nodes": 25210,
+   "ties_seen": 0,
+   "violations_seen": 0,
+   "n": 8,
+   "min": 64,
+   "max": 127,
+   "per_order_budget": 200000
+  }
+ ]
+}

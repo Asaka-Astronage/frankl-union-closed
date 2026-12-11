@@ -1,0 +1,26 @@
+{
+  "7": {
+    "counts": {
+      "templates": 39396,
+      "equal": 2446,
+      "full_equal": 1911,
+      "full_sparse_equal": 109,
+      "without_empty": 39395,
+      "without_empty_bad": 0,
+      "without_empty_equal": 0
+    },
+    "examples": {}
+  },
+  "8": {
+    "counts": {
+      "templates": 719895,
+      "equal": 15838,
+      "full_equal": 13358,
+      "full_sparse_equal": 405,
+      "without_empty": 719894,
+      "without_empty_bad": 0,
+      "without_empty_equal": 0
+    },
+    "examples": {}
+  }
+}

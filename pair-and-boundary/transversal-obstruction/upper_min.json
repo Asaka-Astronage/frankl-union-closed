@@ -1,0 +1,164 @@
+[
+  {
+    "h": 4,
+    "ground_limit": false,
+    "lower": 2,
+    "cap": false,
+    "status": "UNSAT",
+    "variables": 10,
+    "clauses": 19
+  },
+  {
+    "h": 5,
+    "ground_limit": false,
+    "lower": 3,
+    "cap": false,
+    "status": "UNSAT",
+    "variables": 54,
+    "clauses": 128
+  },
+  {
+    "h": 6,
+    "ground_limit": false,
+    "lower": 4,
+    "cap": false,
+    "status": "UNSAT",
+    "variables": 142,
+    "clauses": 463
+  },
+  {
+    "h": 7,
+    "ground_limit": false,
+    "lower": 5,
+    "cap": false,
+    "status": "UNSAT",
+    "variables": 356,
+    "clauses": 1682
+  },
+  {
+    "h": 8,
+    "ground_limit": false,
+    "lower": 6,
+    "cap": false,
+    "status": "UNSAT",
+    "variables": 854,
+    "clauses": 6268
+  },
+  {
+    "h": 9,
+    "ground_limit": false,
+    "lower": 7,
+    "cap": true,
+    "status": "UNSAT",
+    "variables": 2589,
+    "clauses": 25351
+  },
+  {
+    "h": 9,
+    "ground_limit": false,
+    "lower": 8,
+    "cap": true,
+    "status": "UNSAT",
+    "variables": 2739,
+    "clauses": 25645
+  },
+  {
+    "h": 9,
+    "ground_limit": false,
+    "lower": 10,
+    "cap": false,
+    "status": "UNSAT",
+    "variables": 2196,
+    "clauses": 24511
+  },
+  {
+    "h": 8,
+    "ground_limit": true,
+    "lower": 7,
+    "cap": false,
+    "status": "UNSAT",
+    "variables": 3325,
+    "clauses": 11214
+  },
+  {
+    "h": 8,
+    "ground_limit": true,
+    "lower": 8,
+    "cap": false,
+    "status": "UNSAT",
+    "variables": 3674,
+    "clauses": 11904
+  },
+  {
+    "h": 8,
+    "ground_limit": true,
+    "lower": 9,
+    "cap": false,
+    "status": "UNSAT",
+    "variables": 4004,
+    "clauses": 12556
+  },
+  {
+    "h": 8,
+    "ground_limit": true,
+    "lower": 10,
+    "cap": false,
+    "status": "UNSAT",
+    "variables": 4315,
+    "clauses": 13170
+  },
+  {
+    "h": 8,
+    "ground_limit": true,
+    "lower": 11,
+    "cap": false,
+    "status": "UNSAT",
+    "variables": 4607,
+    "clauses": 13746
+  },
+  {
+    "h": 8,
+    "ground_limit": true,
+    "lower": 12,
+    "cap": false,
+    "status": "UNSAT",
+    "variables": 4880,
+    "clauses": 14284
+  },
+  {
+    "h": 8,
+    "ground_limit": true,
+    "lower": 13,
+    "cap": false,
+    "status": "UNSAT",
+    "variables": 5134,
+    "clauses": 14784
+  },
+  {
+    "h": 8,
+    "ground_limit": true,
+    "lower": 14,
+    "cap": false,
+    "status": "UNSAT",
+    "variables": 5369,
+    "clauses": 15246
+  },
+  {
+    "h": 8,
+    "ground_limit": true,
+    "lower": 15,
+    "cap": false,
+    "status": "UNSAT",
+    "variables": 5585,
+    "clauses": 15670
+  },
+  {
+    "h": 8,
+    "ground_limit": true,
+    "lower": 16,
+    "cap": false,
+    "status": "UNSAT",
+    "variables": 5782,
+    "clauses": 16056
+  }
+]

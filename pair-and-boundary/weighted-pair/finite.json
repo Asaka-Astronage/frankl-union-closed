@@ -1,0 +1,18 @@
+{
+ "counts": {
+  "moore": 1385552,
+  "with_bottom_zero": 1373701,
+  "eligible": 1361850,
+  "negative": 0,
+  "equal": 3901
+ },
+ "witness": {
+  "system": 2164260993,
+  "mandatory": [
+   24,
+   7
+  ],
+  "S": 0,
+  "N": 4
+ }
+}

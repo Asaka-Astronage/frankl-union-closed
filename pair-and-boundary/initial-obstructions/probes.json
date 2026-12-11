@@ -1,0 +1,149 @@
+{
+ "projection_exhaustive": {
+  "tests": 80371,
+  "positive_charge": 14771
+ },
+ "projection_sample": {
+  "tests": 11052,
+  "positive_charge": 2487
+ },
+ "witness_checks": 73,
+ "layered": {
+  "6": {
+   "evaluated": 8450,
+   "eligible": 8337,
+   "negative": 0,
+   "best": {
+    "score": "0",
+    "gens": [
+     34,
+     13,
+     50,
+     54,
+     59
+    ],
+    "empty": true,
+    "N": 8,
+    "off": 2
+   }
+  },
+  "7": {
+   "evaluated": 8450,
+   "eligible": 8395,
+   "negative": 0,
+   "best": {
+    "score": "0",
+    "gens": [
+     64,
+     9,
+     38,
+     50
+    ],
+    "empty": true,
+    "N": 16,
+    "off": 8
+   }
+  },
+  "8": {
+   "evaluated": 8450,
+   "eligible": 8423,
+   "negative": 0,
+   "best": {
+    "score": "0",
+    "gens": [
+     128,
+     22,
+     200,
+     169
+    ],
+    "empty": true,
+    "N": 10,
+    "off": 2
+   }
+  },
+  "9": {
+   "evaluated": 8450,
+   "eligible": 8397,
+   "negative": 0,
+   "best": {
+    "score": "0",
+    "gens": [
+     10,
+     11,
+     224,
+     284
+    ],
+    "empty": true,
+    "N": 12,
+    "off": 6
+   }
+  },
+  "10": {
+   "evaluated": 8450,
+   "eligible": 8412,
+   "negative": 0,
+   "best": {
+    "score": "0",
+    "gens": [
+     512,
+     513,
+     514,
+     516,
+     520,
+     544,
+     576,
+     640,
+     400,
+     784
+    ],
+    "empty": true,
+    "N": 258,
+    "off": 2
+   }
+  },
+  "11": {
+   "evaluated": 8450,
+   "eligible": 8402,
+   "negative": 0,
+   "best": {
+    "score": "0",
+    "gens": [
+     1024,
+     1028,
+     1032,
+     35,
+     1856,
+     1436
+    ],
+    "empty": true,
+    "N": 22,
+    "off": 2
+   }
+  },
+  "12": {
+   "evaluated": 8450,
+   "eligible": 8412,
+   "negative": 0,
+   "best": {
+    "score": "0",
+    "gens": [
+     2048,
+     2049,
+     2050,
+     2052,
+     2064,
+     2112,
+     2176,
+     2304,
+     2560,
+     3072,
+     518,
+     2088
+    ],
+    "empty": true,
+    "N": 1026,
+    "off": 2
+   }
+  }
+ }
+}

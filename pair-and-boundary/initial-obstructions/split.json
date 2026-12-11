@@ -1,0 +1,111 @@
+{
+ "through4": {
+  "count": 5092,
+  "bad": 19,
+  "small": {
+   "m": -1,
+   "i": 0,
+   "ordinary": -1,
+   "projection": -2,
+   "N": 5,
+   "gens": [
+    3,
+    5,
+    6
+   ],
+   "empty": true
+  },
+  "worst": {
+   "m": -1,
+   "i": 0,
+   "ordinary": -1,
+   "projection": -2,
+   "N": 5,
+   "gens": [
+    3,
+    5,
+    6
+   ],
+   "empty": true
+  }
+ },
+ "zoo": {
+  "count": 46,
+  "bad": 11,
+  "small": {
+   "m": -1,
+   "i": 0,
+   "ordinary": -1,
+   "projection": -7,
+   "N": 37,
+   "gens": [
+    7,
+    25,
+    42,
+    52,
+    76,
+    82,
+    97
+   ],
+   "empty": true
+  },
+  "worst": {
+   "m": -1,
+   "i": 0,
+   "ordinary": -1,
+   "projection": -7,
+   "N": 37,
+   "gens": [
+    7,
+    25,
+    42,
+    52,
+    76,
+    82,
+    97
+   ],
+   "empty": true
+  }
+ },
+ "random": {
+  "count": 4000,
+  "bad": 34,
+  "small": {
+   "m": -1,
+   "i": 1,
+   "ordinary": -1,
+   "projection": -2,
+   "N": 12,
+   "gens": [
+    6,
+    10,
+    12,
+    18,
+    24,
+    31
+   ],
+   "empty": true
+  },
+  "worst": {
+   "m": -35,
+   "i": 0,
+   "ordinary": -35,
+   "projection": -44,
+   "N": 486,
+   "gens": [
+    3,
+    6,
+    12,
+    24,
+    48,
+    96,
+    192,
+    384,
+    768,
+    1025,
+    1536
+   ],
+   "empty": true
+  }
+ }
+}

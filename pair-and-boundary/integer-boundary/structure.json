@@ -1,0 +1,168 @@
+{
+  "2": {
+    "counts": {
+      "phi_positive": 3,
+      "equality": 3,
+      "dense": 3
+    },
+    "witness": {
+      "dense": [
+        0,
+        3
+      ]
+    }
+  },
+  "3": {
+    "counts": {
+      "phi_positive": 14,
+      "equality": 9,
+      "projects_to_dense": 1,
+      "dense": 8
+    },
+    "witness": {
+      "projects_to_dense": [
+        0,
+        4,
+        7
+      ],
+      "dense": [
+        0,
+        2,
+        4,
+        6,
+        7
+      ]
+    }
+  },
+  "4": {
+    "counts": {
+      "phi_positive": 165,
+      "equality": 30,
+      "projects_to_dense": 5,
+      "dense": 25
+    },
+    "witness": {
+      "projects_to_dense": [
+        0,
+        4,
+        8,
+        12,
+        15
+      ],
+      "dense": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        15
+      ]
+    }
+  },
+  "5": {
+    "counts": {
+      "phi_positive": 14480,
+      "equality": 135,
+      "projects_to_dense": 16,
+      "dense": 119
+    },
+    "witness": {
+      "projects_to_dense": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        31
+      ],
+      "dense": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        31
+      ]
+    }
+  },
+  "6": {
+    "counts": {
+      "equality": 1660,
+      "projects_to_dense": 57,
+      "dense": 1603
+    },
+    "witness": {
+      "projects_to_dense": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        63
+      ],
+      "dense": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        63
+      ]
+    }
+  }
+}

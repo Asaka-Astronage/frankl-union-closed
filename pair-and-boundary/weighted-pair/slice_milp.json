@@ -1,0 +1,32 @@
+[
+ {
+  "m": 6,
+  "k": 3,
+  "status": 2,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+ },
+ {
+  "m": 6,
+  "k": 4,
+  "status": 2,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+ },
+ {
+  "m": 7,
+  "k": 3,
+  "status": 1,
+  "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)"
+ },
+ {
+  "m": 7,
+  "k": 4,
+  "status": 1,
+  "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)"
+ },
+ {
+  "m": 8,
+  "k": 3,
+  "status": 1,
+  "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)"
+ }
+]
