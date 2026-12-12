@@ -1,0 +1,139 @@
+Pairs 0 prefixes 2136 profiles 19937
+Pairs 1 prefixes 25136 profiles 172373
+six-set maximum, times 15 = 245060640
+n 10 mode 0 upper ppm (ceil) 247266 floor 253
+n 9 mode 4 upper ppm (ceil) 213095 floor 109
+n 10 mode 4 upper ppm (ceil) 217211 floor 222
+n 11 mode 4 upper ppm (ceil) 224957 floor 460
+n 12 mode 4 upper ppm (ceil) 230662 floor 944
+n 13 mode 4 upper ppm (ceil) 235794 floor 1931
+n 14 mode 4 upper ppm (ceil) 239703 floor 3927
+n 15 mode 4 upper ppm (ceil) 243489 floor 7978
+n 16 mode 4 upper ppm (ceil) 246277 floor 16139
+n 17 mode 4 upper ppm (ceil) 249061 floor 32644
+n 18 mode 4 upper ppm (ceil) 248756 floor 65209
+n 19 mode 4 upper ppm (ceil) 249445 floor 130780
+n 20 mode 4 upper ppm (ceil) 246957 floor 258952
+n 21 mode 4 upper ppm (ceil) 243235 floor 510099
+n 22 mode 4 upper ppm (ceil) 239456 floor 1004350
+n 23 mode 4 upper ppm (ceil) 235763 floor 1977721
+n 24 mode 4 upper ppm (ceil) 232118 floor 3894284
+n 25 mode 4 upper ppm (ceil) 228797 floor 7677138
+n 26 mode 4 upper ppm (ceil) 225361 floor 15123683
+n 27 mode 4 upper ppm (ceil) 222501 floor 29863505
+n 28 mode 4 upper ppm (ceil) 219452 floor 58908613
+n 29 mode 4 upper ppm (ceil) 216394 floor 116175637
+n 30 mode 4 upper ppm (ceil) 213405 floor 229141060
+n 31 mode 4 upper ppm (ceil) 210501 floor 452046993
+n 32 mode 4 upper ppm (ceil) 207675 floor 891956881
+n 33 mode 4 upper ppm (ceil) 205319 floor 1763672160
+n 34 mode 4 upper ppm (ceil) 202820 floor 3484405615
+n 35 mode 4 upper ppm (ceil) 200752 floor 6897770359
+n 36 mode 4 upper ppm (ceil) 198752 floor 13658091402
+n 37 mode 4 upper ppm (ceil) 196526 floor 27010318447
+n 38 mode 4 upper ppm (ceil) 194016 floor 53330688474
+n 39 mode 4 upper ppm (ceil) 191776 floor 105429504272
+n 40 mode 4 upper ppm (ceil) 189771 floor 208655365602
+n 41 mode 4 upper ppm (ceil) 187531 floor 412384437457
+n 42 mode 4 upper ppm (ceil) 186073 floor 818357010523
+n 43 mode 4 upper ppm (ceil) 184157 floor 1619854127920
+n 44 mode 4 upper ppm (ceil) 182369 floor 3208261989856
+n 45 mode 4 upper ppm (ceil) 180201 floor 6340243218074
+n 46 mode 4 upper ppm (ceil) 178121 floor 12534105676329
+n 47 mode 4 upper ppm (ceil) 176526 floor 24843806015496
+n 48 mode 4 upper ppm (ceil) 174585 floor 49141107094116
+n 49 mode 4 upper ppm (ceil) 173137 floor 97466915324616
+n 11 mode 1 upper ppm (ceil) 197632 floor 404
+n 12 mode 1 upper ppm (ceil) 205524 floor 841
+n 13 mode 1 upper ppm (ceil) 226024 floor 1851
+n 14 mode 1 upper ppm (ceil) 230797 floor 3781
+n 15 mode 1 upper ppm (ceil) 249667 floor 8181
+n 16 mode 2 upper ppm (ceil) 236082 floor 15471
+n 17 mode 2 upper ppm (ceil) 240364 floor 31504
+n 18 mode 2 upper ppm (ceil) 246003 floor 64488
+n 19 mode 2 upper ppm (ceil) 248450 floor 130259
+n 20 mode 2 upper ppm (ceil) 245461 floor 257383
+n 21 mode 3 upper ppm (ceil) 248789 floor 521747
+n 22 mode 3 upper ppm (ceil) 242294 floor 1016254
+n 23 mode 3 upper ppm (ceil) 236502 floor 1983914
+n 24 mode 3 upper ppm (ceil) 230909 floor 3873997
+n 25 mode 3 upper ppm (ceil) 225340 floor 7561130
+n 26 mode 3 upper ppm (ceil) 220289 floor 14783294
+n 27 mode 3 upper ppm (ceil) 215337 floor 28901953
+n 28 mode 3 upper ppm (ceil) 210773 floor 56578716
+n 29 mode 3 upper ppm (ceil) 206218 floor 110711933
+n 30 mode 3 upper ppm (ceil) 202457 floor 217386207
+n 31 mode 3 upper ppm (ceil) 198399 floor 426056535
+n 32 mode 3 upper ppm (ceil) 195279 floor 838714361
+n 33 mode 3 upper ppm (ceil) 191945 floor 1648791872
+n 34 mode 3 upper ppm (ceil) 189217 floor 3250719483
+n 35 mode 3 upper ppm (ceil) 186748 floor 6416603171
+n 36 mode 3 upper ppm (ceil) 184411 floor 12672559436
+n 37 mode 3 upper ppm (ceil) 181654 floor 24966301958
+n 38 mode 3 upper ppm (ceil) 178114 floor 48959412784
+n 39 mode 3 upper ppm (ceil) 175437 floor 96447305853
+n 40 mode 3 upper ppm (ceil) 172421 floor 189578063104
+n 41 mode 3 upper ppm (ceil) 169972 floor 373772005885
+n 42 mode 3 upper ppm (ceil) 167776 floor 737885884633
+Pair certificate local maxima times 105 [41055210000, 41055209895]
+n 10 mode 5 upper ppm (ceil) 250522 floor 256
+Independent enumeration, pairs 0, 19825 ordered prefixes, 19937 cumulative profiles
+Independent enumeration, pairs 1, 81502 ordered prefixes, 192310 cumulative profiles
+Independent local maxima (scaled) 245060640
+Independent local maxima (scaled) 41055210000 41055209895
+Both integer checks agree on all 75 numerators.
+Stabilizer lemma checked twice on 1385552 bottomless systems.
+Design, n, N, e, gap with bottom, gap without bottom
+PG2(2) 7 37 35 34 40
+AG2(3) 9 197 81 244 252
+PG2(3) 13 704 598 2154 2166
+AG2(4) 16 6296 5104 17576 17591
+PG2(4) 21 25237 30765 518760 518780
+cyclic13 13 4032 1599 4481 4493
+binary15 15 18680 4755 22117 22131
+Bose15 15 18170 5805 20557 20571
+P12_9_min_band 9 67 127 68 76
+P12_9_min_degree_two_best 9 64 104 88 96
+P12_10_min_band 10 134 245 145 154
+P12_10_min_degree_two_best 10 138 209 185 194
+P12_11_min_band 11 259 494 277 287
+P12_11_min_degree_two_best 11 275 424 363 373
+Descending search (pairs, templates, search nodes)
+13 100888 1446137
+14 219499 201105
+15 443356 31657
+16 813305 10610
+17 1349308 4308
+18 2047123 2065
+19 2875566 941
+20 3707034 311
+21 4281491 93
+22 4368024 28
+23 3984962 6
+24 3318873 1
+25 2479189 0
+26 1538455 0
+27 710223 0
+28 209505 0
+29 29972 0
+30 954 0
+Ascending search (pairs, templates, search nodes)
+13 339119 4470533
+14 633119 491068
+15 1001383 27803
+16 1445875 6300
+17 2039226 2110
+18 2788175 987
+19 3427371 429
+20 3558386 144
+21 3165511 49
+22 2575493 9
+23 1932214 1
+24 1214514 1
+25 579460 0
+26 233455 0
+27 82563 0
+28 16192 0
+29 1807 0
+30 954 0
+All checks passed.

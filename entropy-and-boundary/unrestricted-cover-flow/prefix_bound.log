@@ -1,0 +1,5 @@
+low-entropy rectangles 15400 endpoint ((510396373655, 510396373662), (838217586450, 838217586458))
+two-bit boxes Counter({'CE': 702, 'entropy': 68}) minimum split width 761718750
+cap 39/100 M <= 1048576 certificate 0.390011543337925
+two-bit boxes Counter({'CE': 1029, 'entropy': 111}) minimum split width 189995117
+cap 38911/100000 M <= 8388608 certificate 0.38912544188753084

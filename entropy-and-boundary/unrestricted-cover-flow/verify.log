@@ -1,0 +1,9 @@
+uniform weights [1, 1, 1] worst 4/9 3 [0] fewest below half (3, Fraction(4, 9)) [0]
+join weights [2, 1, 1, 1] worst 7/15 3 [0] fewest below half (3, Fraction(7, 15)) [0]
+atom weights [1, 1, 1, 1, 1] worst 12/25 5 [0] fewest below half (5, Fraction(12, 25)) [0]
+tilt weights [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] worst 77/156 12 [3] fewest below half (12, Fraction(77, 156)) [3]
+mwu8 weights [43046721, 100000000, 16777216, 16777216, 16777216, 16777216, 16777216, 16777216] worst 730466755/1462260102 6 [0] fewest below half (6, Fraction(730466755, 1462260102)) [0]
+entropy weights [15912854, 11552453] worst 13005920/27465307 3 [0] fewest below half (3, Fraction(13005920, 27465307)) [0]
+verified nontrivial by ambient ground Counter({5: 2771102, 4: 4958, 3: 120, 2: 12, 1: 2})
+named.jsonl 104 verified
+stress.jsonl 3336 verified

@@ -57,6 +57,15 @@ Xuyang Peng’s preprint and its accompanying Lean formalization give a theorem 
 
 The working paper for the 38.50905% bound includes two independent rational replays of the finite certificate. Expert peer review is pending. [Working paper and replay code](frequency-3850905-draft/README.md)
 
+## Two-stage deletion, pair avoidance and integer bounds
+
+The [0.38890 proof candidate](entropy-and-boundary/frequency-38890/README.md) and its [independent interval audit](entropy-and-boundary/frequency-38890-audit/README.md) give a separate deletion-based route to a one-point bound. Higher numerical bounds already appear in public drafts. The audit checks the stated certificate. External referee acceptance and Lean formalization remain open.
+
+- [Two coupled cuts and exterior entropy](entropy-and-boundary/coupled-exterior/README.md) and [joint monotone tilts](entropy-and-boundary/joint-deletion-tilts/README.md)
+- [Existential pair avoidance via matching entropy](two-point-avoidance/matching-entropy/README.md) and [the 0.39135 converse](two-point-avoidance/pair-converse/README.md)
+- [Integer S1 terminal reduction](entropy-and-boundary/integer-s1-first-band/README.md) and [degree-four and ten-point results](entropy-and-boundary/integer-s1-degree-four/README.md)
+- [Unrestricted cover flows on fixed supports](entropy-and-boundary/unrestricted-cover-flow/README.md)
+
 ## Union entropy under a fixed point-frequency cap
 
 For every fixed $1/2<u<1$, there are finite union-closed families with all point frequencies at most $u$ in which the entropy of the union of two independent uniform members, divided by $\log |F|$, comes arbitrarily close to $1$. Lean verifies the existence statement. [Statement, Lean proof, and relation to Scandone's question](union-entropy-frequency-cap/README.md)

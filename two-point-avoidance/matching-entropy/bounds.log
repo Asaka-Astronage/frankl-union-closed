@@ -1,0 +1,8 @@
+scalar arity 3 factor 107/50 intervals 324
+scalar arity 4 factor 261/100 intervals 203
+scalar arity 5 factor 61/20 intervals 172
+KL .215 at cap .415 boxes 11
+zero-input majority 184017/500000 Counter({'entropy': 69646, 'counts': 17961, 'divergences': 1790})
+one point 381966011/1000000000 square 381966011559252121/1000000000000000000 majority Q 618033989/2000000000 plain critical p 854101967/1854101967
+one point 770181/2000000 square 1512454772761/4000000000000 majority Q 1229819/4000000 plain critical p 1689457/3689457
+one point 243/625 square 145924/390625 majority Q 191/625 plain critical p 521/1146

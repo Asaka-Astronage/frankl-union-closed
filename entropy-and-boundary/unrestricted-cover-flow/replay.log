@@ -1,0 +1,36 @@
+low-entropy rectangles 15400 endpoint ((510396373655, 510396373662), (838217586450, 838217586458))
+two-bit boxes Counter({'CE': 702, 'entropy': 68}) minimum split width 761718750
+cap 39/100 M <= 1048576 certificate 0.390011543337925
+two-bit boxes Counter({'CE': 1029, 'entropy': 111}) minimum split width 189995117
+cap 38911/100000 M <= 8388608 certificate 0.38912544188753084
+ambient n, records include inactive labels and {0}, minima exclude {0}
+1 {'total': 3, 'classes': 3, 'uniform_gap': 0, 'max_iterations': 1, 'active_pure_half': 2} active 2 min,next [('1/2', 1, 1), ('1', 1, 1)]
+min {'uniform': '1/2', 'atom': '1/2', 'join': '1/2', 'tilt': '1/2', 'mwu8': '1/2'} fails {} first {}
+2 {'total': 13, 'classes': 9, 'uniform_gap': 0, 'max_iterations': 1, 'active_pure_half': 8} active 8 min,next [('1/2', 4, 2), ('2/3', 3, 3)]
+min {'uniform': '1/2', 'atom': '1/2', 'join': '1/2', 'tilt': '1/2', 'mwu8': '1/2'} fails {} first {}
+3 {'total': 121, 'classes': 37, 'uniform_gap': 12, 'max_iterations': 3, 'active_pure_half': 90} active 90 min,next [('1/2', 14, 5), ('4/7', 4, 4)]
+min {'uniform': '4/9', 'atom': '1/2', 'join': '1/2', 'tilt': '1/2', 'mwu8': '1/2'} fails {'uniform': 6} first {'uniform': (3, 131, Fraction(4, 9), [0], 3)}
+4 {'total': 4959, 'classes': 367, 'uniform_gap': 2292, 'max_iterations': 11, 'active_pure_half': 4542} active 4542 min,next [('1/2', 51, 15), ('8/15', 5, 5)]
+min {'uniform': '2/5', 'atom': '1/2', 'join': '7/15', 'tilt': '1/2', 'mwu8': '1/2'} fails {'uniform': 122, 'join': 14} first {'uniform': (3, 131, Fraction(4, 9), [0], 3), 'join': (3, 32771, Fraction(7, 15), [0], 3)}
+5 {'total': 2771103, 'classes': 29327, 'uniform_gap': 2320275, 'max_iterations': 38, 'active_pure_half': 2747378} active 2747402 min,next [('1/2', 202, 52), ('16/31', 6, 6)]
+min {'uniform': '9/25', 'atom': '12/25', 'join': '3/7', 'tilt': '1/2', 'mwu8': '1/2'} fails {'uniform': 14020, 'join': 380, 'atom': 80} first {'uniform': (3, 131, Fraction(4, 9), [0], 3), 'join': (3, 32771, Fraction(7, 15), [0], 3), 'atom': (5, 2147713025, Fraction(12, 25), [0], 5)}
+matching checks Counter({'small': 2768372, 'pair': 6591, 'hitting': 2507, None: 1873, 'size': 114})
+no surviving size triples M<=22
+dense optimal support, ideals passed
+k,p,upper 1 11 3/14
+k,p,upper 2 29 1/4
+k,p,upper 3 59 63/250
+k,p,upper 4 89 255/1016
+k,p,upper 10 461 1048575/4194284
+k,p,upper 24 2459 281474976710655/1125899906842576
+Petersen pure cuts 7/23 pair matches 75
+graph tests (0 small, 1 general) Counter({0: 114, 1: 86})
+uniform weights [1, 1, 1] worst 4/9 3 [0] fewest below half (3, Fraction(4, 9)) [0]
+join weights [2, 1, 1, 1] worst 7/15 3 [0] fewest below half (3, Fraction(7, 15)) [0]
+atom weights [1, 1, 1, 1, 1] worst 12/25 5 [0] fewest below half (5, Fraction(12, 25)) [0]
+tilt weights [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] worst 77/156 12 [3] fewest below half (12, Fraction(77, 156)) [3]
+mwu8 weights [43046721, 100000000, 16777216, 16777216, 16777216, 16777216, 16777216, 16777216] worst 730466755/1462260102 6 [0] fewest below half (6, Fraction(730466755, 1462260102)) [0]
+entropy weights [15912854, 11552453] worst 13005920/27465307 3 [0] fewest below half (3, Fraction(13005920, 27465307)) [0]
+verified nontrivial by ambient ground Counter({5: 2771102, 4: 4958, 3: 120, 2: 12, 1: 2})
+named.jsonl 104 verified
+stress.jsonl 3336 verified

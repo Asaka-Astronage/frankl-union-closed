@@ -1,0 +1,7 @@
+n representatives eligible max-pivots-both-conventions Dx_eq E_eq Q_eq E_lt_worst_Dx Q_lt_E (last four per family with bottom)
+1 1 0 0 0 0 0 0 0
+2 3 1 4 2 1 1 0 0
+3 14 8 34 8 4 2 0 2
+4 165 137 490 31 17 4 11 60
+5 14480 14150 40802 115 71 6 2510 8830
+6 108281182 108252222 276169320 536 287 10 23655464 82756581

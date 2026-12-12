@@ -1,0 +1,89 @@
+arity 3 constant 2147/1000 intervals 923
+arity 4 constant 2629/1000 intervals 1089
+arity 5 constant 1539/500 intervals 701
+arity 6 constant 7/2 intervals 341
+arity 7 constant 391/100 intervals 422
+arity 8 constant 43/10 intervals 300
+a >= 6, strict .297, ratio intervals 1400
+one-point hypothesis 1/2 target 297/1000
+exception a,b,J, final checks 2 6 5 0 0
+exception a,b,J, final checks 2 8 6 0 1
+exception a,b,J, final checks 2 9 6 0 0
+exception a,b,J, final checks 2 11 7 1 2
+exception a,b,J, final checks 2 13 8 2 10
+exception a,b,J, final checks 2 16 9 3 27
+exception a,b,J, final checks 2 18 10 4 70
+exception a,b,J, final checks 3 7 7 1 0
+exception a,b,J, final checks 3 10 8 2 0
+exception a,b,J, final checks 3 12 9 3 0
+exception a,b,J, final checks 3 15 10 5 0
+exception a,b,J, final checks 3 17 11 7 0
+exception a,b,J, final checks 3 22 13 11 0
+exception a,b,J, final checks 4 11 10 1 2
+exception a,b,J, final checks 4 16 12 3 27
+exception a,b,J, final checks 4 21 14 7 154
+exceptions resolved 16
+a >= 6, conditional third, ratio intervals 8000
+one-point hypothesis 227/500 target 1/3
+exception a,b,J, final checks 2 4 4 0 0
+exception a,b,J, final checks 2 5 4 0 0
+exception a,b,J, final checks 2 6 4 0 0
+exception a,b,J, final checks 2 7 5 0 0
+exception a,b,J, final checks 2 8 5 0 0
+exception a,b,J, final checks 2 9 5 0 0
+exception a,b,J, final checks 2 10 6 0 0
+exception a,b,J, final checks 2 11 6 0 0
+exception a,b,J, final checks 2 13 7 1 0
+exception a,b,J, final checks 2 14 7 1 0
+exception a,b,J, final checks 2 16 8 2 4
+exception a,b,J, final checks 3 9 7 1 0
+exception a,b,J, final checks 3 10 7 1 0
+exception a,b,J, final checks 3 12 8 2 0
+exception a,b,J, final checks 3 13 8 2 0
+exception a,b,J, final checks 3 15 9 3 0
+exception a,b,J, final checks 3 16 9 3 0
+exception a,b,J, final checks 3 18 10 5 0
+exception a,b,J, final checks 3 21 11 7 0
+exception a,b,J, final checks 4 8 8 0 0
+exception a,b,J, final checks 4 11 9 0 0
+exception a,b,J, final checks 4 14 10 1 0
+exception a,b,J, final checks 4 15 10 1 0
+exception a,b,J, final checks 4 17 11 2 1
+exception a,b,J, final checks 4 20 12 3 12
+exception a,b,J, final checks 4 23 13 5 44
+exception a,b,J, final checks 5 13 11 2 0
+exception a,b,J, final checks 5 16 12 3 0
+exception a,b,J, final checks 5 19 13 5 0
+exception a,b,J, final checks 5 22 14 7 0
+exceptions resolved 30
+table 0 P 21/50 B 3/10 g 273861279/500000000 stages 2 start 0
+table 1 P 7827/20000 B 1/3 g 57735027/100000000 stages 41 start 1
+table 2 P 38377/100000 B 7/20 g 591607979/1000000000 stages 6 start 42
+table 3 P 19119/50000 B 9/25 g 600000001/1000000000 stages 3 start 48
+table 4 P 19099/50000 B 9339/25000 g 12223911/20000000 stages 2 start 51
+table 5 P 19431/50000 B 1/3 g 291666667/500000000 stages 46 start 53
+table 6 P 38881/100000 B 211/625 g 290516781/500000000 stages 23 start 99
+122 edge stages, 20186 scalar intervals, 15164 dual bands, 3664270 dual boxes
+table 0 cap 21039/50000 input minus output > 1e-10 times 2037
+table 1 cap 392151/1000000 input minus output > 1e-10 times 6782
+table 2 cap 96367/250000 input minus output > 1e-10 times 6654
+table 3 cap 383379/1000000 input minus output > 1e-10 times 2055
+table 4 cap 95533/250000 input minus output > 1e-10 times 9853
+table 5 cap 389943/1000000 input minus output > 1e-10 times 6730
+table 6 cap 390283/1000000 input minus output > 1e-10 times 7189
+direct conditional OR entropy comparisons 610
+direct projection refinements 1000
+two-coordinate boxes 9
+a band 180 200 T >= 9 boxes 11
+a band 200 400 T >= 9 boxes 9
+a band 400 0 T >= 9 boxes 6
+a >= 60, T >= 12 boxes 4
+finite pairs 76650 remaining for high.cpp 5210
+resolved 5210 unresolved 0 checks 4239218603 boxes 2686816 oct 31945
+group eligible-majority tests, pivots, largest N, largest dimension, max E, max worst D, E=1/4, E<worst D, max E below 1/4
+design 15 99 3643 31 13/176 13/176 0 3 13/176
+gated 5 5 6180 16 481/2472 883/4150 0 4 481/2472
+skew 4 4 131073 18 32768/131073 32768/131073 0 0 32768/131073
+cyclic 18 234 2606 24 13/86 13/86 0 0 13/86
+mutations 4755 4898 726 18 13/60 13/60 0 3462 13/60
+All checks passed.

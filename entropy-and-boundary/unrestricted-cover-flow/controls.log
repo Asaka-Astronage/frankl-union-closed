@@ -1,0 +1,22 @@
+no pure half at five bits [(3939430976, 12, '5/8', [6, 9, 12, 17, 18]), (3939430977, 12, '10/17', [6, 9, 12, 17, 18])]
+mixed complement 6 33 17/33 17/33 43/99
+mixed complement 6 40 3/5 3/5 29/60
+mixed complement 6 43 27/43 27/43 1/2
+mixed complement 7 65 33/65 33/65 199/455
+mixed complement 7 80 3/5 3/5 17/35
+mixed complement 7 86 27/43 27/43 1/2
+mixed complement 8 129 65/129 65/129 19/43
+mixed complement 8 160 3/5 3/5 39/80
+mixed complement 8 171 107/171 107/171 1/2
+mixed complement 9 257 129/257 129/257 1033/2313
+mixed complement 9 320 3/5 3/5 22/45
+mixed complement 9 342 107/171 107/171 1/2
+mixed complement 10 513 257/513 257/513 1157/2565
+mixed complement 10 640 3/5 3/5 49/100
+mixed complement 10 683 427/683 427/683 1/2
+mixed complement 11 1025 513/1025 513/1025 5131/11275
+mixed complement 11 1280 3/5 3/5 27/55
+mixed complement 11 1366 427/683 427/683 1/2
+mixed complement 12 2049 1025/2049 1025/2049 2819/6147
+mixed complement 12 2560 3/5 3/5 59/120
+mixed complement 12 2731 1707/2731 1707/2731 1/2

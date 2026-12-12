@@ -1,0 +1,11 @@
+matching checks Counter({'small': 2768372, 'pair': 6591, 'hitting': 2507, None: 1873, 'size': 114})
+no surviving size triples M<=22
+dense optimal support, ideals passed
+k,p,upper 1 11 3/14
+k,p,upper 2 29 1/4
+k,p,upper 3 59 63/250
+k,p,upper 4 89 255/1016
+k,p,upper 10 461 1048575/4194284
+k,p,upper 24 2459 281474976710655/1125899906842576
+Petersen pure cuts 7/23 pair matches 75
+graph tests (0 small, 1 general) Counter({0: 114, 1: 86})

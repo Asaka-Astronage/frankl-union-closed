@@ -35,3 +35,12 @@ The papers and source code distinguish analytic proofs, rational/interval certif
 ## Coupled records and finite checks
 
 The two-cut calculation narrows the earlier 0.389105 obstruction to its pointwise scope. A separate finite certificate treats Integer S1 through nine points. [Correction and two-cut certificate](coupled-record-audit/README.md) · [Integer S1](integer-s1-nine/README.md) · [Identical forecasts with different receiving terms](prefix-records/README.md) · [Deletion-panel census](deletion-panel-census/README.md)
+
+## Two-stage deletion, pair avoidance and integer bounds
+
+The [0.38890 proof candidate](frequency-38890/README.md) and its [independent interval audit](frequency-38890-audit/README.md) give a separate deletion-based route to a one-point bound. Higher numerical bounds already appear in public drafts. The audit checks the stated certificate. External referee acceptance and Lean formalization remain open.
+
+- [Two coupled cuts and exterior entropy](coupled-exterior/README.md) and [joint monotone tilts](joint-deletion-tilts/README.md)
+- [Existential pair avoidance via matching entropy](../two-point-avoidance/matching-entropy/README.md) and [the 0.39135 converse](../two-point-avoidance/pair-converse/README.md)
+- [Integer S1 terminal reduction](integer-s1-first-band/README.md) and [degree-four and ten-point results](integer-s1-degree-four/README.md)
+- [Unrestricted cover flows on fixed supports](unrestricted-cover-flow/README.md)

@@ -1,6 +1,6 @@
 # Correction to the 0.389105 obstruction
 
-The project withdraws its earlier inference that 0.389105 is a ceiling for the entire Yang–Zhang method. Its single-record obstruction still applies to the specified pointwise test. Two cuts on the same retained panel constrain which adverse records can occur together. The numerical example below passes the restricted table and fails a separate deletion test. The unconditional comparison remains Yang and Zhang's strict 0.38880 theorem. [Earlier scalar game](../yz_squeeze_hybrid/README.md) · [Yang–Zhang v1](https://hexagonmath.org/2612.01098v1) · [Public audit of the theorem](../yz_exterior_audit/README.md)
+The project withdraws its earlier inference that 0.389105 is a ceiling for the entire Yang–Zhang method. Its single-record obstruction still applies to the specified pointwise test. Two cuts on the same retained panel constrain which adverse records can occur together. The numerical example below passes the restricted table and fails a separate deletion test. The reference bound for this calculation was Yang and Zhang’s strict 0.38880 theorem. A [later exterior payment](../coupled-exterior/README.md) repairs the specified exterior row. A [separate 0.38890 candidate](../frequency-38890/README.md) uses a different deletion rule and gives the later literature comparison. [Earlier scalar game](../yz_squeeze_hybrid/README.md) · [Yang–Zhang v1](https://hexagonmath.org/2612.01098v1) · [Public audit of the theorem](../yz_exterior_audit/README.md)
 
 ## Coupled cuts and an exterior failure
 

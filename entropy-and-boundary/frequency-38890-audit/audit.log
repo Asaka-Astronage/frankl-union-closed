@@ -1,0 +1,121 @@
+Phase 17 | 3.15.2 | 26 pinned top-level source files | S = 10^72
+
+---- scalars ----
+PASS deletion, held, receipt, low coefficient [0.3356530900976,0.3356530900976] [1.001276423153,1.001276423153] [1.449505181866,1.449505181866] [0.1775562556256,0.1775562556256] [0.1754071989199,0.1754071989199]
+PASS stopped step 303 tiles x 2, min 0.0165363967209 second cut cost [21.98707551914,21.98707551914]
+PASS count edge and displacement 350 tiles, min 0.0991756003567
+PASS mark n 16 tiles, min (17, '0.000307237312448')
+PASS mark n 8 tiles, min (23, '0.00014898021867')
+PASS mark n 4 tiles, min (25, '0.000136132302926')
+PASS mark n 2 tiles, min (23, '0.000320141010881')
+PASS low tier .05 .999 tiles, min (1163, '7.78907804848e-07')
+PASS low tier .999 .9999 tiles, min (54, '1.16763028883e-06')
+PASS low tier final 512 x 2, critical mass [0.42578125,0.42578125] min 0.00618332234126
+PASS posterior rectangles both orders, nontrivial 76 min 0.00560248554387
+elapsed 0.10s
+
+---- kernel ----
+PASS grid size 831 max string length, digits, max chord gap 17 15 2.10675686435e-06
+PASS kernel 0.57 knots 19598 pairs 345696 min 4.65876219973e-06
+PASS kernel 0.605 knots 19598 pairs 345696 min 4.67246352969e-06
+PASS kernel 0.68 knots 19598 pairs 345696 min 4.70173435277e-06
+PASS kernel 0.78 knots 19598 pairs 345696 min 4.96331403333e-06
+PASS exact grid products and axis differences, maximum scaled digits [29, 15]
+elapsed 11.79s
+
+---- local ----
+PASS local 10 leaves 70 tests 58170 min 1.01154471669e-05 derivative upper -1.93102977628
+PASS local 11 leaves 73 tests 60663 min 1.01154471669e-05 derivative upper -2.10285108212
+PASS local 00 leaves 91 tests 75621 min 1.34242514341e-06 derivative upper -0.911994479218
+PASS local 01 leaves 79 tests 65649 min 1.34242514341e-06 derivative upper -1.22194974146
+PASS integrated target (strictly cleared) [2.5464e-05,2.5464e-05] different channels 59
+elapsed 6.18s
+
+---- exterior ----
+PASS ext0 {'leaves': 45, 'projected': 37, 'points': 697, 'direct': 598, 'centered': 2998, 'monotone': 59} min 2.31980337328e-06
+PASS ext1 {'leaves': 144, 'projected': 136, 'points': 2406, 'direct': 1442, 'centered': 22079, 'monotone': 976} min 1.05046552269e-06
+elapsed 3.88s
+
+---- derivatives ----
+PASS nine slopes checked against 145-digit 5-point differences and independent enclosures 2097 points, max scaled error by column ['0.00E+2', '0.00E+2', '6.02E-54', '2.62E-53', '4.13E-53', '3.66E-53', '7.58E-53', '7.10E-53', '1.61E-53']
+PASS one-sided slopes at 0 and 1, finite limits or growth with correct sign
+PASS stopped F second difference 1680 points, maximum relative error 5.389E-66
+elapsed 18.22s
+
+---- attacks ----
+PASS 8-point held including one-heavy curve n 95995 min -8.8817842e-16
+PASS count displacement (scaled), p interior incl z=0,1 n 1510440 min -1.77635684e-15
+PASS eq13 n=2 n 1512900 min 0
+PASS eq13 n=4 n 1512900 min 0
+PASS eq13 n=8 n 1512900 min 0
+PASS eq13 n=16 n 1512900 min 0
+PASS eq11 Bayes-plausible randomized posteriors n 100000 min 0
+PASS eq11 deterministic state channels n 82944 min -1.11022302e-16
+PASS 8 orientation increments n 15000 min -4.30211422e-16
+PASS eq6 2/3-atom, continuous quadrature, crossings and hinge, 59 channels n 953735 min -2.22044605e-16
+PASS projection bound n 35083 min -2.49800181e-16
+PASS deficit nonnegative n 35083 min -1.57772181e-30
+PASS bound on |z| n 210498 min 0
+PASS common gate vs independent product n 35083 min -1.11022302e-16
+PASS low tier .192 P n 1692 min -1.88079045e-37
+PASS deleted site score with sampled gates n 4388 min 0.00648863209
+PASS nonemptiness range n 6086 min 0
+PASS product fit n 35083 min -4.61024566e-15
+PASS entropy under coarsening n 35083 min -1.11022302e-16
+PASS feature numerator under coarsening n 35083 min -2.28983499e-16
+PASS switch laws 358 feature boundary bx 0.339775708564392
+PASS R derivative after dividing by v n 22001 min 0.182265593
+PASS fit envelope slack n 22001 min 0.026684426
+elapsed 0.68s
+
+---- coarse ----
+PASS eq5 slope 0.57 mixed cells 16000 below edge 10208 min 0
+PASS eq5 slope 0.605 mixed cells 16000 below edge 10208 min 0
+PASS eq5 slope 0.68 mixed cells 16000 below edge 10208 min 0
+PASS eq5 slope 0.78 mixed cells 16000 below edge 10208 min 0
+PASS conditional stopped forecasts 5076 min 5.665205328862808e-05
+PASS joint KL mark n 16 tests 30000 min 0.006587946007716949
+PASS joint KL mark n 8 tests 30000 min 0.0042445029354784
+PASS joint KL mark n 4 tests 30000 min 0.003446308618763383
+PASS joint KL mark n 2 tests 30000 min 0.003942469712778396
+elapsed 0.23s
+
+---- finite ----
+PASS census, public record and joint return checks {3: 121, 'panels': 968, 'triples': 608810, 'records': 3081, 4: 4959} max equality residual 3.2305938492406397e-15
+elapsed 1.70s
+
+---- directed_probe ----
+PASS directed.py isolated probes 39996 enclosures + 5 rejected domains
+PASS integer logarithm cross-check 3005
+elapsed 0.48s
+
+---- replay ----
+PASS isolated source replay scalar 6 output lines
+  source kernel PASS 0.57000000000000 unordered pairs including diagonal 345696 minimum distance slack 0.000002712313566530429708477379214783203248231787
+  source kernel PASS 0.60500000000000 unordered pairs including diagonal 345696 minimum distance slack 0.000002729030588231778784212779173802987450538953
+  source kernel PASS 0.68000000000000 unordered pairs including diagonal 345696 minimum distance slack 0.000002764763111620584517377163642451677413753756
+  source kernel PASS 0.78000000000000 unordered pairs including diagonal 345696 minimum distance slack 0.000002647921809927713839909449883356306933073773
+PASS isolated source replay kernel 9 output lines
+  source LOCAL PASS early 1 feature 0 leaves 70 tests 58170 least excess 0.000010115447166865998406428922329373228331431725499999 derivative upper -1.9310297762798841549383514480357077826987769404603
+  source LOCAL PASS early 1 feature 1 leaves 73 tests 60663 least excess 0.000010115447166865998406428922329373228331431725499999 derivative upper -2.1028510821218085535637810013003125936953405143436
+  source LOCAL PASS early 0 feature 0 leaves 91 tests 75621 least excess 0.0000013424251434118378404269093175967356087801407999999 derivative upper -0.91199447921782780192488484222397820995648402968786
+  source LOCAL PASS early 0 feature 1 leaves 79 tests 65649 least excess 0.0000013424251434118378404269093175967356087801407999999 derivative upper -1.2219497414592092778054878654703702754964244550383
+PASS isolated source replay local 7 output lines
+  source EXTERIOR PASS optional 0 planes 45 rate cells + points 11401 least floor 0.0000011184113159271427059916016983274186292800160344177
+  source EXTERIOR PASS optional 1 planes 144 rate cells + points 65242 least floor 0.0000011185286926904554258695848535123182723018940990357
+PASS isolated source replay exterior 10 output lines
+  source 3 Counter({'labelled panels': 968, 'representatives': 224, 'families': 121}) max absolute enclosure 1.3723000000000000000000000000000000000000000000001E-46
+  source 4 Counter({'labelled panels': 79344, 'families': 4959, 'representatives': 4427}) max absolute enclosure 5.1021900000000000000000000000000000000000000000001E-46
+PASS isolated source replay finite 2 output lines
+  source partial m x y [0.61109999999999999999999999999999999999999999999999,0.61110000000000000000000000000000000000000000000001] [0.725,0.725] [0.939,0.939] b [0.3546,0.3546] score [-0.0012008456228835728390406764344858779835532552060901,-0.0012008456228835728390406764344858779835532551997109] entropy [0.29516834387960493527313709196453304999371254764866,0.29516834387960493527313709196453304999371254764889] feature [0.11278677479670884652184687113434025748421727476356,0.11278677479670884652184687113434025748421727476426]
+  source partial m x y [0.61109999999999999999999999999999999999999999999999,0.61110000000000000000000000000000000000000000000001] [0.78,0.78] [0.92,0.92] b [0.43562423217948717948717948717948717948717948717945,0.43562423217948717948717948717948717948717948717954] score [0.00064852931728732608143917236542219639424550543264599,0.00064852931728732608143917236542219639424550544068201] entropy [0.31174450888100131579016316640864475225423745295771,0.31174450888100131579016316640864475225423745295802] feature [0.10299899999660955549656274030673833646813814664394,0.10299899999660955549656274030673833646813814664466]
+PASS isolated source replay attacks 17 output lines
+  source comparison upper 0.38895 high False cuts 1 cells 44 max -3.3050794777334035019473781497109669117742124999998E-7
+  source comparison upper 0.38914 high False cuts 2 cells 628 max -3.5670202563076801389936764528932101211690837899998E-8
+  source comparison upper 0.38900 high 7 cuts 2 cells 105 max -0.0000012679972159265214099921513388525124688054812197598
+  source comparison upper 0.38905 high 6 cuts 2 cells 48 max -0.000018938122613876392241233982948180847153396759946215
+  source comparison upper 0.38910 high 5 cuts 2 cells 50 max -0.0000043276149168838981758251413007037011942006109968198
+PASS isolated source replay ceiling 33 output lines
+elapsed 83.98s
+
+PASS all requested stages: scalars, kernel, local, exterior, derivatives, attacks, coarse, finite, directed_probe, replay | source hashes unchanged | 127.24s

@@ -1,0 +1,14 @@
+replays 3336
+distinct 3334
+5 48 (Fraction(5, 9), 'rnd5_45') {'uniform': 2, 'atom': 0, 'join': 0, 'tilt': 0, 'mwu8': 0}
+6 50 (Fraction(3, 5), 'rnd6_25') {'uniform': 0, 'atom': 0, 'join': 0, 'tilt': 0, 'mwu8': 0}
+7 50 (Fraction(733, 1185), 'rnd7_42') {'uniform': 0, 'atom': 0, 'join': 0, 'tilt': 0, 'mwu8': 0}
+8 50 (Fraction(1, 2), 'rnd8_3') {'uniform': 1, 'atom': 0, 'join': 0, 'tilt': 0, 'mwu8': 0}
+9 408 (Fraction(1, 2), 'door0') {'uniform': 22, 'atom': 2, 'join': 12, 'tilt': 0, 'mwu8': 2}
+10 390 (Fraction(1, 2), 'door382') {'uniform': 6, 'atom': 1, 'join': 0, 'tilt': 0, 'mwu8': 0}
+11 442 (Fraction(7, 11), 'door775') {'uniform': 0, 'atom': 0, 'join': 0, 'tilt': 0, 'mwu8': 0}
+12 448 (Fraction(1, 2), 'door1096') {'uniform': 1, 'atom': 0, 'join': 0, 'tilt': 0, 'mwu8': 0}
+13 371 (Fraction(97, 144), 'door1577') {'uniform': 0, 'atom': 0, 'join': 0, 'tilt': 0, 'mwu8': 0}
+14 340 (Fraction(1, 2), 'door1885') {'uniform': 0, 'atom': 0, 'join': 0, 'tilt': 0, 'mwu8': 0}
+15 357 (Fraction(1, 2), 'door2209') {'uniform': 0, 'atom': 0, 'join': 0, 'tilt': 0, 'mwu8': 0}
+16 380 (Fraction(5, 7), 'door2556') {'uniform': 0, 'atom': 0, 'join': 0, 'tilt': 0, 'mwu8': 0}
