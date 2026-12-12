@@ -1,0 +1,48 @@
+{
+ "orders": [
+  [
+   "cert_84_84_40000_tie",
+   12,
+   766901
+  ],
+  [
+   "cert_tie_retry",
+   6,
+   7100416
+  ],
+  [
+   "cert_tie_deep",
+   1,
+   7975596
+  ]
+ ],
+ "antichain": [
+  [
+   "pairs_tie",
+   21,
+   1387269
+  ],
+  [
+   "pairs_tie_retry",
+   4,
+   5286783
+  ],
+  [
+   "pairs_tie_deep",
+   0,
+   5455938
+  ]
+ ],
+ "independent one-comparison check": [
+  [
+   "joint_tie",
+   106,
+   1462739
+  ],
+  [
+   "joint_tie_retry",
+   0,
+   3724740
+  ]
+ ]
+}

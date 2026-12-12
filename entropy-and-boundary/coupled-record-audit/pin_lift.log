@@ -1,0 +1,20 @@
+chain 2 k 1 codes False N 34 projection TV 0.17647058823529413 pair vs independent added OR TV 0.1809305444139797
+chain 2 k 2 codes False N 180 projection TV 0.2 pair vs independent added OR TV 0.1205119341563786
+chain 3 k 1 codes True N 172 projection TV 0.14534883720930233 pair vs independent added OR TV 0.28551734950352475
+clean distinct pair ideals 24 expected weights 3 3 1
+payload 8 3 56 219 frequency after closure 40/73
+payload 10 4 210 848 frequency after closure 233/424
+fair seed r 10 D alpha 2.091796875 extra bound 7.0915500422403746 OR one 0.10832867895780281 BSC one 0.23342995334515143 OR same label distinct slots 0.21919216793740148
+fair seed r 25 D alpha 0.430738627910614 extra bound 0.5383933584582534 OR one 0.011739092018911865 BSC one 0.0756473725902028 OR same label distinct slots 0.023481419257502283
+fair seed r 50 D alpha 0.030922651243917798 extra bound 0.031405722851401044 OR one 0.0002758199459224112 BSC one 0.011445253147954049 OR same label distinct slots 0.0005516399338117316
+fair seed r 100 D alpha 0.00015936839332552526 extra bound 0.0001593810931425617 OR one 1.5215337130499414e-07 BSC one 0.0002619876393276472 OR same label distinct slots 3.0430674260999537e-07
+fair seed r 250 D alpha 2.1816175077522095e-11 extra bound 2.1816175077760067e-11 OR one 2.554164959085092e-17 BSC one 3.1422953125973084e-09 OR same label distinct slots 5.108329918170184e-17
+fair seed r 500 D alpha 7.932424916884938e-23 extra bound 7.932424916884938e-23 OR one 1.30475172764363e-33 BSC one 1.9748039663142033e-17 OR same label distinct slots 2.60950345528726e-33
+fair seed r 1000 D alpha 1.0487227510336169e-45 extra bound 1.0487227510336169e-45 OR one 3.404754141578075e-66 BSC one 7.799701410740617e-34 OR same label distinct slots 6.80950828315615e-66
+code143 M 5 OR LR second 2.7777777777777777 BSC 0.13 LR second 3.2335203375955186
+code143 M 5 OR LR second 2.7777777777777777 BSC 0.01 LR second 4.851002893397667
+same-label TV truncated (tail omitted) 4 0.381149454379755
+same-label TV truncated (tail omitted) 8 0.22739313436783193
+same-label TV truncated (tail omitted) 12 0.1292272291216254
+same-label TV truncated (tail omitted) 16 0.07188833527118346
+same-label TV truncated (tail omitted) 20 0.03960827107109988

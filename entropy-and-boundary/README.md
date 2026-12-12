@@ -31,3 +31,7 @@ An independent Claude Opus review checked the interpretation of the mathematical
 Each note gives its commands. Use Python 3 with NumPy and SciPy. Keep the sibling directories in the layout shown here. Large four-site census tables are generated locally. For calculations reading the full saved censuses, run `python3 finite.py` and `python3 finite.py --all4` in `hybrid_k_attack`, and `python3 finite_audit.py` in `adaptive_cut_partial`. For the independent integer-boundary search run `python3 orders.py` in `frankl_comb_p2_s1` first. The exterior replay also needs the pinned authors’ source package as described in its note.
 
 The papers and source code distinguish analytic proofs, rational/interval certificates and finite floating-point tests. No separate ChatGPT referee report, formal A/B/C grade, or Lean proof is recorded for these new notes.
+
+## Coupled records and finite checks
+
+The two-cut calculation narrows the earlier 0.389105 obstruction to its pointwise scope. A separate finite certificate treats Integer S1 through nine points. [Correction and two-cut certificate](coupled-record-audit/README.md) · [Integer S1](integer-s1-nine/README.md) · [Identical forecasts with different receiving terms](prefix-records/README.md) · [Deletion-panel census](deletion-panel-census/README.md)

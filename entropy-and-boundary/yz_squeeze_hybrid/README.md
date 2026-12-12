@@ -1,5 +1,7 @@
 # Recordwise tests for coupled returns
 
+A [subsequent two-cut calculation](../coupled-record-audit/README.md) explains the scope of the 0.389105 pointwise exclusion and distinguishes it from the frequency-budget crossing.
+
 The accompanying scope review covers the interpretation of these results. It does not constitute a second proof of every calculation. No A/B/C grade or separate ChatGPT referee report is recorded for this release. No Lean formalization is claimed for these additions. [Scope and corrections](../README.md)
 
 All logarithms are natural. Write $p$ for the proposed maximum occurrence frequency, $s=1-p$, and $m$ for the tested site's omission mean. The strongest exclusion below applies to a proof that needs a uniformly positive net at **every public record with an eligible focal site**. It permits other sites to have large frequencies. The original contradiction hypothesis constrains every site in the same uniform family. That distinction is essential to both the receiving and exterior results. [Paper, v1](https://hexagonmath.org/2612.01098v1) · [Original identities and audit status](../../pair-and-boundary/yang-zhang/README.md) · [Prior ceiling probe](../yz_ceiling_probe/README.md)

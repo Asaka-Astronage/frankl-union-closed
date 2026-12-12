@@ -1,0 +1,1 @@
+{"test": {"rows": 11, "families": 178677, "errors": {"E": [950, 272], "D": [606, 111], "Dprime": [20, 5], "round64_Dprime": [54, 5], "round64_M": [37, 5], "round64_L": [113, 5], "round64_Dprime_M4": [117, 5], "round64_Dprime_M2": [75, 5], "round64_Dprime_M4_L8": [77, 5]}}, "selected": "round64_L", "errors": [113, 5]}

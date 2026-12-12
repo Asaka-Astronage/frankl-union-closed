@@ -1,0 +1,13 @@
+Track E record counts 5117 Counter({'4': 4959, '3': 123, '2': 13, '6': 10, '5': 6, '1': 3, '8': 2, '7': 1}) empty controls 4
+free routed unit cone 3 6 [0.625, 0.6000000000000001, 0.625, 0.46153846153846156]
+free routed unit cone 3 5 [0.6, 0.6000000000000001, -0.0, 0.5714285714285715]
+free routed unit cone 6 8 [0.5, 0.5, -0.0, 0.3333333333333333]
+prefix upper cut, numerical prefix/R/V 12 77/156 0.49358974358974367 0.6666666666666666 0.6666666666666666
+code235 certificate
+{0: Fraction(5, 8), 1: Fraction(5, 8), 3: Fraction(5, 8), 5: Fraction(5, 8), 6: Fraction(5, 8), 7: Fraction(5, 8)} monotone marginals [Fraction(5, 8), Fraction(5, 8), Fraction(5, 8)]
+3-chain q 0.6845 V 0.6666666666666666 swap gain 0.062219671867595805
+3-chain q 0.8554 V 0.6666666666666666 swap gain 0.13441052825820976
+n, monotone matching half, uniform eligible 3 113 Counter({0.5: 14, 0.389105: 0, 0.39: 0, 0.4: 0})
+n, monotone matching half, uniform eligible 4 4943 Counter({0.5: 51, 0.389105: 0, 0.39: 0, 0.4: 0})
+cyclic rows orbits R tag mass inverted neighbor slots repair min 65609 4122 0.4999679673677505 0.00012632915867088172 17390 1/2
+diamond R, exact top debt, V 0.3806265173348841 0 10000/10001

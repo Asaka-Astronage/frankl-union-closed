@@ -1,0 +1,1 @@
+{"train": {"rows": 10, "families": 133135, "errors": {"E": [852, 324], "D": [458, 63], "Dprime": [58, 0], "round64_Dprime": [65, 0], "round64_M": [29, 0], "round64_L": [26, 0], "round64_Dprime_M4": [83, 0], "round64_Dprime_M2": [81, 0], "round64_Dprime_M4_L8": [54, 0]}}, "selected": "round64_L", "hash": "306fad281c7840775a334a1b6c6ff49e6da3257b81e223db376b9fe1c8e31033"}

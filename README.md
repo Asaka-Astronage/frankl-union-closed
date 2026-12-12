@@ -158,3 +158,5 @@ A separate conditional transfer shows that an infinite sequence of fixed-width f
 [Cartesian powers and the limits of size-layer and projection certificates, with corrected finite counts](working-notes/karpas-density/local-closure/product-powers/README.md).
 
 [Eight-point fourth-frequency solver evidence](frequency-ranks/staircase/rank-four-milp/README.md) accompanies the exact 20-set witness for $7/20$.
+
+[Two-cut correction and exterior test](entropy-and-boundary/coupled-record-audit/README.md) · [Integer S1 through nine points](entropy-and-boundary/integer-s1-nine/README.md) · [Prefix counterexamples](entropy-and-boundary/prefix-records/README.md) · [Deletion-panel census](entropy-and-boundary/deletion-panel-census/README.md)

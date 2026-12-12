@@ -1,0 +1,9 @@
+covariances, irreducibles, ranks [Fraction(1, 25), Fraction(2, 25), Fraction(2, 25)] [1, 2, 7] [2, 2, 2]
+threshold 6 43 -15/86
+two disjoint blocks 6 E|K|, slack 57/10 -7/10
+threshold 14 471 -443/942
+two disjoint blocks 14 E|K|, slack 329/26 -389/78
+deletion 5/7 [Fraction(4, 5), Fraction(4, 5), Fraction(4, 5), Fraction(4, 5)]
+Wave 2 27 [13, 13, 13, 16, 16, 16, 25] [-1, -1, -1, 1, 1, 1] 3
+sparse L4 full-chain RHS and LHS 4.8 4.643856189774724
+801 row non-UC test 307/801 200/801 8910202

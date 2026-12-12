@@ -1,0 +1,11 @@
+# Which deletion panels have a negative exterior term?
+
+The exterior term in Yang and Zhang's inequality (5.1) depends on the retained coordinates and the order of the deleted coordinates. On the uniform family consisting of the bit masks $0,1,2,3,7$, retaining mask $4$ and deleting bits $1,2$ in that order gives a value below $-2.44515$. The specified deletion procedure retains mask $3$ and deletes bit $4$, giving a value above $2.41790$. Its largest coordinate frequency is $3/5$. [Yang–Zhang v1](https://hexagonmath.org/2612.01098v1) · [Earlier exterior audit](../yz_exterior_audit/README.md)
+
+The finite census covers all 90 union-closed families with full support on three labelled points. The 900 choices of nonempty retained panel and complementary deletion order give 156 strictly negative intervals, 435 strictly positive intervals and 309 intervals containing zero. The procedure produces 45 paths on 33 families. Of those paths, 32 have strictly positive intervals and 13 have intervals containing zero. None of the 90 families meets the frequency cap 0.38880. [Census code](scan.py) · [Exact counts](counts.json)
+
+A separate 1,290-row family with maximum frequency $122/129$ gives a positive value with the original prices and a negative one under a specified adaptive pricing rule on a selected path. This example restricts that rule at its observed frequency. [Adaptive pricing calculation](adaptive_prices.py)
+
+**Verification.** Grade C numerical census with separately checked logical implications. Python recomputes the intervals and translates selected rows into integer bounds. Lean 4.36.0 checks the case statements and their logical scope given those bounds. Coverage of the enumerator, the Python-to-Lean translation and the interval implementation remain outside that formal proof. No separate ChatGPT referee decision is recorded. [Lean statements](Scope.lean) · [Finite cases](Replay.lean) · [Earlier pricing definitions](../yz_exterior_audit/README.md)
+
+To reproduce, run `bash verify.sh` from this directory in a checkout of the repository, with Python 3, NumPy, SciPy and the pinned Lean toolchain. It recalculates both examples and the census, compares the generated Lean text and counts with the saved files and compiles the proofs in a fresh temporary directory.
