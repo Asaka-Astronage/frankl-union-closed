@@ -129,7 +129,7 @@ A separate conditional transfer shows that an infinite sequence of fixed-width f
 
 ## Fixed-support frequency and transversal results
 
-[Sharp staircase and rank-five certificate](frequency-ranks/staircase/) · [Weighted ground-set and support-size bounds](weighted-min-condition/ground-set-size.ja.md) · [Fractional transversal counterexamples](fractional-transversals/) · [Two-point avoidance and its six-point census](two-point-avoidance/REPORT.md)
+[Sharp staircase and rank-five certificate](frequency-ranks/staircase/) · [Weighted ground-set and support-size bounds](weighted-min-condition/ground-set-size.ja.md) · [Fractional transversal counterexamples](fractional-transversals/) · [Two-point avoidance and its six-point census](two-point-avoidance/REPORT.md) · [Weighted four-point trace bound with Lean proofs and finite checks](two-point-avoidance/weighted-four-trace/README.md)
 
 [Working manuscripts, proofs, certificates, prior work and verification status](WORKING-NOTES.md)
 
