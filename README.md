@@ -160,3 +160,5 @@ A separate conditional transfer shows that an infinite sequence of fixed-width f
 [Eight-point fourth-frequency solver evidence](frequency-ranks/staircase/rank-four-milp/README.md) accompanies the exact 20-set witness for $7/20$.
 
 [Two-cut correction and exterior test](entropy-and-boundary/coupled-record-audit/README.md) · [Integer S1 through nine points](entropy-and-boundary/integer-s1-nine/README.md) · [Prefix counterexamples](entropy-and-boundary/prefix-records/README.md) · [Deletion-panel census](entropy-and-boundary/deletion-panel-census/README.md)
+
+[Weighted two-point bounds for four-, five- and six-point avoiding sets, with Lean proofs, a constant-gap construction and entropy estimates](two-point-avoidance/weighted-pivot-fibres/README.md).
