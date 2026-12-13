@@ -6,6 +6,10 @@ Yang and Zhang’s [10 December 2026 preprint](https://hexagonmath.org/2612.0109
 
 The two-experiment certificate and its independent implementation are available alongside a corrected account of the parser finding. A separate note derives finite-size estimates using the subsequent local transfer. [Resampling](resampling-401706/README.md) · [Finite-size estimates](../generator-restrictions/affine-blocks-and-frequency/README.md)
 
+## Tilted cubes, splitting and posterior resampling
+
+The cube proof and the splitting note include corrections to the proposed equality and ordering claims. Companion drafts cover monotone weights, the entropy of unions and an obstruction to an inductive resampling argument. [Research notes and reproducible checks](tilted-cubes/README.md)
+
 ## Corrections to the scope of the experiments
 
 An independent Claude Opus review checked the interpretation of the mathematical results. It traced which tests require positivity at each public record, which constrain all site frequencies, and which require the panel chosen by deletion. It did not reprove the component theorems or rerun all the numerical certificates.
