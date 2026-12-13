@@ -1,0 +1,13 @@
+omission mean 11966729/20000000 frequency threshold 8033271/20000000 gain coefficient 1/100000000
+tiny entropy margin over target 4063803/5000000000 coverage h(q) < .674
+low mean checks 92 min surplus > 2149636 / 10^10
+envelope 585 side 0 nodes or intervals 113 upper mean 22469880014279/20000000000000
+envelope 585 side 1 nodes or intervals 113 upper mean 22951266234603/20000000000000
+envelope 590 side 0 nodes or intervals 113 upper mean 11997017511201/10000000000000
+envelope 590 side 1 nodes or intervals 113 upper mean 23119618894953/20000000000000
+envelope 595 side 0 nodes or intervals 113 upper mean 4431897882081/4000000000000
+envelope 595 side 1 nodes or intervals 113 upper mean 230107842507/200000000000
+envelope 600 side 0 nodes or intervals 118 upper mean -3731743170009/20000000000000
+envelope 600 side 1 nodes or intervals 115 upper mean -27886149919/156250000000
+high mean checks 68 min surplus, left, side 5255115009416691/800000000000000000000000 600 0
+PASS mean transfer only. Requires the original pointwise inequalities.

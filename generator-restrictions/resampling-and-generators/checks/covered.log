@@ -1,0 +1,13 @@
+pair constants verified
+prefix bounds through size 4 verified, including induction bases
+3 and 4 boundary: threshold 59/125 last exponent 3629/1470
+compositions 4 8 maximum rounded bound 2
+compositions 5 16 maximum rounded bound 5/2
+compositions 6 32 maximum rounded bound 3
+compositions 7 64 maximum rounded bound 7/2
+compositions 8 128 maximum rounded bound 4
+compositions 9 256 maximum rounded bound 9/2
+compositions 10 512 maximum rounded bound 5
+compositions 11 1024 maximum rounded bound 11/2
+compositions 12 2048 maximum rounded bound 6
+PASS

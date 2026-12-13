@@ -1,0 +1,9 @@
+one high group only: private 500 DP states
+one high group only: mixed 400 DP states
+one high group only: triangle 800 DP states
+two high groups, no low group: 889360 profiles
+one high and one low group: 119280 first and later steps
+one high and two low groups: 137 bounded cases
+two high and one low group: coefficients 2693/8192 18823/8192 71869/24576 221039/221184
+two high and one low group: coefficients 544599/327680 825517/327680 11928763/4915200 215965981/221184000
+PASS

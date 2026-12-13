@@ -1,0 +1,15 @@
+Threshold 40111/100000 omission 59889/100000 gain 1/10000000
+Grid OK 23 bands, 114448 rows, minimum surplus in trillionths 388231
+Pair bounds OK 96596 requirements, 85155 distinct pairs, 17 maximum witness steps
+Low entropy inequalities OK
+Obstruction tests OK 19 schemes, 2658 intervals
+Endpoint rate intervals OK, plain below 1 and labelled above 1
+Sharp history cost tests OK for k = 2, 3, 4
+Binary label, local method and old posterior limits OK
+Families n = 1 OK 2 full union 2 half 1 labelled coordinates 0
+Families n = 2 OK 12 full union 8 half 4 labelled coordinates 2
+Families n = 3 OK 120 full union 90 half 14 labelled coordinates 54
+Families n = 4 OK 4958 full union 4542 half 51 labelled coordinates 2630
+All 5092 family audits OK
+Product audits OK 8 labelled and plain, 60 all-ones mixtures OK
+PASS: strict frequency above 40111/100000

@@ -1,0 +1,9 @@
+large t margin * 10^6 >= 1829
+leaf c=29/100 margin * 10^6 >= 23892
+leaf c=1/4 margin * 10^6 >= 61982
+two ordinary margin * 10^6 >= 35102
+ordinary in mixed pair margin * 10^6 >= -34827
+adjacent high y=21/50 margin * 10^6 >= 35961
+mixed pair margin * 10^6 >= 1134
+adjacent high y=1/2 margin * 10^6 >= 15474
+PASS

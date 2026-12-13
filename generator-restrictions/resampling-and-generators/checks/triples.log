@@ -1,0 +1,7 @@
+no external groups: 16 path patterns passed
+one external group: private states 150 ties 2
+one external group: mixed states 120 ties 2
+one external group: triangle states 240 ties 1
+two external groups: cases 294856 ties 2
+three external groups: polynomial 293/125 3114/125 6249/125 4553/125 9
+PASS

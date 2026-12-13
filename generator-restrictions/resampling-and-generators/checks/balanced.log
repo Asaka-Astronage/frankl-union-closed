@@ -1,0 +1,38 @@
+tangent and variance thresholds passed
+small 2 restricted patterns 20 margin >= 109550
+small 4 restricted patterns 230 margin >= 33759
+small 2 neighbors (2, 3) tests 1280 margin >= 9602
+small 4 neighbors (2,) tests 18 margin >= 0
+small 4 neighbors (4,) tests 114 margin >= 25328
+n 3 profiles incl. bonuses 1 tests 11 margin >= 9843/200000
+n 5 profiles incl. bonuses 2 tests 36 margin >= 817/125000
+n 6 profiles incl. bonuses 31 tests 2218 margin >= 4081/500000
+n 7 profiles incl. bonuses 62 tests 7092 margin >= 1147/500000
+n 8 profiles incl. bonuses 3 tests 102 margin >= 4977/1000000
+n 9 profiles incl. bonuses 5 tests 240 margin >= 5907/1000000
+n 10 profiles incl. bonuses 5 tests 238 margin >= 7453/1000000
+n 11 profiles incl. bonuses 7 tests 532 margin >= 9011/1000000
+n 12 profiles incl. bonuses 8 tests 614 margin >= 1383/500000
+n 13 profiles incl. bonuses 10 tests 920 margin >= 8501/500000
+n 14 profiles incl. bonuses 12 tests 1142 margin >= 3653/250000
+n 15 profiles incl. bonuses 15 tests 1950 margin >= 2363/125000
+n 16 profiles incl. bonuses 17 tests 2288 margin >= 1649/62500
+n 17 profiles incl. bonuses 21 tests 3150 margin >= 27089/1000000
+n 18 profiles incl. bonuses 25 tests 3894 margin >= 29929/1000000
+n 19 profiles incl. bonuses 29 tests 5742 margin >= 15117/500000
+n 20 profiles incl. bonuses 35 tests 7200 margin >= 5747/200000
+n 21 profiles incl. bonuses 41 tests 9102 margin >= 35919/1000000
+n 22 upper tails 48
+n 23 upper tails 56
+n 24 upper tails 66
+n 25 upper tails 76
+n 26 upper tails 89
+n 27 upper tails 103
+n 28 upper tails 119
+n 29 upper tails 137
+n 30 upper tails 159
+n 31 upper tails 181
+n 32 upper tails 209
+n 33 upper tails 239
+n 34 upper tails 273
+PASS

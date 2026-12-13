@@ -1,0 +1,3 @@
+base=0 processed=1 nodes=2627740 attempts=180510381 steps=2627739 pivots=17805881 eq=23113 tight=0 violations=0 unfair=0 nonboolean=0 depth=12 cpu=1.62
+base=294006 processed=1 nodes=2627740 attempts=180510381 steps=2627739 pivots=17805881 eq=23113 tight=0 violations=0 unfair=0 nonboolean=0 depth=12 cpu=1.64
+DONE k=8 mod=1 rem=0 range=[0,1)

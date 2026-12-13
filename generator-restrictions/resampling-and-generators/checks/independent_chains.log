@@ -1,0 +1,6 @@
+chains (3, 3, 2, 2) unrestricted 2 tested 1200 equal 2
+chains (5, 4, 3, 2) unrestricted 2 tested 800 equal 0
+chains (4, 4, 4, 3, 2) unrestricted 3 tested 500 equal 0
+chains (5, 4, 4, 3, 3) unrestricted 3 tested 250 equal 0
+chains (4, 3, 4, 3) unrestricted 4 tested 350 equal 350
+PASS

@@ -1,0 +1,13 @@
+base=3 processed=1 nodes=32861090 attempts=4985408222 steps=32861089 pivots=25344510 eq=456 tight=0 violations=0 unfair=0 nonboolean=0 depth=21 cpu=44.12
+base=6 processed=2 nodes=100259159 attempts=15118849556 steps=100259157 pivots=95178150 eq=953 tight=0 violations=0 unfair=0 nonboolean=0 depth=21 cpu=128.47
+base=12 processed=4 nodes=159366276 attempts=23966968980 steps=159366272 pivots=165287199 eq=18842 tight=0 violations=0 unfair=0 nonboolean=0 depth=21 cpu=201.01
+base=495240 processed=165080 nodes=731000507 attempts=111340792939 steps=730835427 pivots=1319786263 eq=135200 tight=0 violations=0 unfair=0 nonboolean=0 depth=34 cpu=963.28
+base=495243 processed=165081 nodes=940706090 attempts=143296911009 steps=940541009 pivots=1634778871 eq=205342 tight=0 violations=0 unfair=0 nonboolean=0 depth=34 cpu=1225.96
+base=495282 processed=165094 nodes=994535265 attempts=151034967781 steps=994370171 pivots=1693710678 eq=207590 tight=0 violations=0 unfair=0 nonboolean=0 depth=34 cpu=1288.73
+record score=1 N=257 a=128 fair=0 boolean=1 pivot=257 partners 1 3 5 9 17 33 65 129
+record score=1 N=257 a=128 fair=0 boolean=1 pivot=258 partners 1 3 6 10 18 34 66 130
+record score=1 N=257 a=64 fair=0 boolean=1 pivot=7 partners 1 5 6 10 18 34 66 130 258
+base=4172067 processed=1390689 nodes=1036428712 attempts=156829879472 steps=1035038023 pivots=2316766476 eq=212362 tight=3 violations=0 unfair=0 nonboolean=0 depth=37 cpu=1353.04
+base=13531446 processed=4510482 nodes=1057535724 attempts=159253171757 steps=1053025242 pivots=3834838067 eq=222600 tight=5 violations=0 unfair=0 nonboolean=0 depth=37 cpu=1413.04
+base=15478051 processed=5159350 nodes=1058217226 attempts=159256528854 steps=1053057876 pivots=4147102922 eq=225444 tight=13 violations=0 unfair=0 nonboolean=0 depth=37 cpu=1421.35
+DONE k=9 mod=3 rem=0 range=[1,15478052)

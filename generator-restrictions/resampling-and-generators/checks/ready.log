@@ -1,0 +1,5 @@
+single component, labelled constructions 257 pairs 33153 equality 1526
+components 2 pairs 2500 largest_input_pair_count 1296 equality 10
+components 3 pairs 700 largest_input_pair_count 32400 equality 0
+components 4 pairs 45 largest_input_pair_count 466560 equality 0
+PASS

@@ -1,0 +1,8 @@
+=== Verifying Local-Only vs Full-WP2 Separation Counterexample Family ===
+m= 5 | N=   850 | b=   522 | b/N=0.614118 | 2N-3b=134 | U: 3(b+ws)-4N=-1 (<=0 PASS) | out bit v=6: deg(v)/N=0.7624 > b/N=0.6141 | UC_checked=True | clone_free=True
+m= 6 | N=  1810 | b=  1162 | b/N=0.641989 | 2N-3b=134 | U: 3(b+ws)-4N=-1 (<=0 PASS) | out bit v=6: deg(v)/N=0.7586 > b/N=0.6420 | UC_checked=True | clone_free=True
+m= 7 | N=  3730 | b=  2442 | b/N=0.654692 | 2N-3b=134 | U: 3(b+ws)-4N=-1 (<=0 PASS) | out bit v=6: deg(v)/N=0.7542 > b/N=0.6547 | UC_checked=False | clone_free=True
+m= 8 | N=  7570 | b=  5002 | b/N=0.660766 | 2N-3b=134 | U: 3(b+ws)-4N=-1 (<=0 PASS) | out bit v=6: deg(v)/N=0.7520 > b/N=0.6608 | UC_checked=False | clone_free=True
+m= 9 | N= 15250 | b= 10122 | b/N=0.663738 | 2N-3b=134 | U: 3(b+ws)-4N=-1 (<=0 PASS) | out bit v=6: deg(v)/N=0.7513 > b/N=0.6637 | UC_checked=False | clone_free=True
+m=10 | N= 30610 | b= 20362 | b/N=0.665207 | 2N-3b=134 | U: 3(b+ws)-4N=-1 (<=0 PASS) | out bit v=6: deg(v)/N=0.7507 > b/N=0.6652 | UC_checked=False | clone_free=True
+ALL PASS: Constant gap 2N - 3b = 134 holds for arbitrarily large N under local WP2 on U!

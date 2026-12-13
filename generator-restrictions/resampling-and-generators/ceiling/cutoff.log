@@ -1,0 +1,7 @@
+H 1727/50 P 17/40 T 3/4 s 2/5
+envelope 0 intervals 61
+envelope 1 intervals 73
+range 0 2/5 boxes 5 certified margin x 10^9 >= 51819708
+range 2/5 40111/100000 boxes 1 certified margin x 10^9 >= 289791965
+range 40111/100000 17/40 boxes 45 certified margin x 10^9 >= 832424
+PASS

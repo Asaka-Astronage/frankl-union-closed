@@ -1,0 +1,65 @@
+optional high-contact floor .708 passed
+w, small cases, certified excess in millionths (2 and 3 distinct partners)
+73/100 1320 1680 30755
+37/50 1320 6996 35425
+3/4 1320 12869 40273
+sole common partner, excess in millionths 19505
+PASS: large supports, bit caps, dual, shared partner, residual leaf lemma
+KL only, bounds in millionths for 5.7 and 4/ln(2)
+1000 1000 1000 (188685, 188686) (188875, 188876)
+1000 1000 381 (195870, 195871) (196038, 196039)
+1000 1000 363 (202165, 202166) (202325, 202326)
+1000 1000 339 (213713, 213714) (213862, 213863)
+1000 1000 304 (237242, 237243) (237376, 237377)
+1000 381 381 (205791, 205792) (205933, 205934)
+1000 363 363 (220738, 220739) (220864, 220865)
+1000 339 339 (248081, 248082) (248189, 248190)
+1000 304 304 (303560, 303561) (303644, 303645)
+381 381 381 (219462, 219463) (219576, 219577)
+363 363 363 (245724, 245725) (245818, 245819)
+339 339 339 (292949, 292950) (293021, 293022)
+304 304 304 (386707, 386708) (386756, 386757)
+PASS: 35 cap triples at both penalties
+g=4 connected antichains=128 dense=128 sole=128 contact choices=128
+g=5 connected antichains=11520 dense=11508 sole=256 contact choices=23278
+g=6 connected antichains=2384000 dense=2380142 sole=8448 contact choices=11589486
+reduced projected laws=4100
+zero-closed supports (2, 2, 2) 19
+zero-closed supports (3, 3, 3) 15935
+zero-closed supports (2, 3, 4) 7031
+distinct plane profiles 483 empirical entropy profiles 39569
+empirical bit laws, first row excess in millionths 40171
+Note 40 example (n, |T|, u) [(8, 8, 7), (2, 1, 1)] stable W 39 extra D output 20
+private mark test, labels and outputs 7 10
+connected nested, g 2 direct criterion 2 of 2
+additional fractional, pair, uncovered 0 0 0
+connected nested, g 3 direct criterion 48 of 48
+additional fractional, pair, uncovered 0 0 0
+connected nested, g 4 direct criterion 9700 of 11700
+additional fractional, pair, uncovered 1660 328 12
+PASS: independent finite tests
+matched triples
+matched quarter
+matched masks3
+matched covered
+matched balanced
+matched neighbors
+matched gap
+matched leaves
+matched stars
+matched four
+matched five
+matched quartet
+matched triad
+matched double
+matched private
+matched half
+matched junction
+matched boundary
+matched upper
+matched lower
+matched doublemark
+matched onecontact
+matched contact_example
+PASS: 23 archive output comparisons
+PASS: Phase 18

@@ -66,6 +66,12 @@ The [0.38890 proof candidate](entropy-and-boundary/frequency-38890/README.md) an
 - [Integer S1 terminal reduction](entropy-and-boundary/integer-s1-first-band/README.md) and [degree-four and ten-point results](entropy-and-boundary/integer-s1-degree-four/README.md)
 - [Unrestricted cover flows on fixed supports](entropy-and-boundary/unrestricted-cover-flow/README.md)
 
+## Generator restrictions and resampling
+
+A draft proves the half-frequency conclusion when a restriction retains at least half the enlarged family and each intersection component has at most five union-irreducible generators. A second draft bounds the number of retained rows when the generators form an antichain. Both specify the remaining assumptions and finite checks. [Five-generator proof](generator-restrictions/resampling-and-generators/after-gemini/47.md) · [Antichain proof and replay](generator-restrictions/antichain-retention/README.md)
+
+The companion notes give a one-point frequency bound above 40.166355% using Long’s local resampling estimates, and above 42.50% through $10^{15}$ rows using Correia’s entropy inequality. For the specified maximum-frequency pivot, they also include the nine-generator enumeration and a conditional bound below $2/7$ assuming Frankl’s conjecture. [Statements, proofs and reproducible checks](generator-restrictions/resampling-and-generators/README.md)
+
 ## Union entropy under a fixed point-frequency cap
 
 For every fixed $1/2<u<1$, there are finite union-closed families with all point frequencies at most $u$ in which the entropy of the union of two independent uniform members, divided by $\log |F|$, comes arbitrarily close to $1$. Lean verifies the existence statement. [Statement, Lean proof, and relation to Scandone's question](union-entropy-frequency-cap/README.md)

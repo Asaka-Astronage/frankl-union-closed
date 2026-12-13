@@ -1,0 +1,7 @@
+t=4 u=4 checked=24 dense=24 max_loss=2 cap=2 cap_attained=6 largest_dense_h/l=7/12
+t=5 u=4 checked=1494 dense=1494 max_loss=4 cap=4 cap_attained=138 largest_dense_h/l=12/20
+t=5 u=5 checked=450 dense=450 max_loss=4 cap=4 cap_attained=42 largest_dense_h/l=14/24
+t=6 u=4 checked=298376 dense=297964 max_loss=8 cap=8 cap_attained=8320 largest_dense_h/l=20/33
+t=6 u=5 checked=55596 dense=55572 max_loss=8 cap=8 cap_attained=1440 largest_dense_h/l=22/37
+t=6 u=6 checked=17372 dense=17372 max_loss=8 cap=8 cap_attained=480 largest_dense_h/l=28/48
+PASS

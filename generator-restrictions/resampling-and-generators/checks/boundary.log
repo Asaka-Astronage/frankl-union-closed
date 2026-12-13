@@ -1,0 +1,5 @@
+upper equal pair, margin x 10^6 >= 4414
+lower pair, coordinate weight <= 3/4 gain >= 37/100
+lower pair, coordinate weight <= 71/100 gain >= 2/5
+lower equal pair, 32 intervals; margin x 10^6 >= 10316
+PASS

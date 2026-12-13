@@ -1,0 +1,40 @@
+Adapted Phase 17, cap .388901, single cut .523, four certificate stages
+Phase 17 | 3.15.2 | 25 pinned top-level source files | S = 10^72
+
+---- scalars ----
+PASS deletion, held, receipt, low coefficient [0.3356525408371,0.3356525408371] [1.001274784671,1.001274784671] [1.449505181866,1.449505181866] [0.1775613191838,0.1775613191838] [0.1753890467167,0.1753890467167]
+PASS stopped step 303 tiles x 2, min 0.0165362478785 second cut cost [21.98700718219,21.98700718219]
+PASS count edge and displacement 350 tiles, min 0.0991756003567
+PASS mark n 16 tiles, min (17, '0.000307237312448')
+PASS mark n 8 tiles, min (23, '0.00014898021867')
+PASS mark n 4 tiles, min (25, '0.000136132302926')
+PASS mark n 2 tiles, min (23, '0.000320141010881')
+PASS low tier .05 .999 tiles, min (1163, '7.78907804848e-07')
+PASS low tier .999 .9999 tiles, min (54, '1.16763028883e-06')
+PASS low tier final 512 x 2, critical mass [0.42578125,0.42578125] min 0.00618332234126
+PASS posterior rectangles both orders, nontrivial 76 min 0.00560248554387
+elapsed 0.11s
+
+---- kernel ----
+PASS grid size 831 max string length, digits, max chord gap 17 15 2.10675686435e-06
+PASS kernel 0.57 knots 19598 pairs 345696 min 1.33348681301e-05
+PASS kernel 0.605 knots 19598 pairs 345696 min 1.33348682508e-05
+PASS kernel 0.68 knots 19598 pairs 345696 min 1.33348684605e-05
+PASS kernel 0.78 knots 19598 pairs 345696 min 1.33348687371e-05
+PASS exact grid products and axis differences, maximum scaled digits [29, 15]
+elapsed 12.55s
+
+---- local ----
+PASS local 10 leaves 70 tests 58170 min 1.40778772995e-06 derivative upper -1.93101939268
+PASS local 11 leaves 73 tests 60663 min 1.40778772995e-06 derivative upper -2.10284097969
+PASS local 00 leaves 91 tests 75621 min 1.89555243973e-06 derivative upper -0.911961522139
+PASS local 01 leaves 79 tests 65649 min 1.89555243973e-06 derivative upper -1.22191645241
+PASS integrated target (strictly cleared) [1.9677e-05,1.9677e-05] different channels 59
+elapsed 6.66s
+
+---- exterior ----
+PASS ext0 {'leaves': 45, 'projected': 37, 'points': 697, 'direct': 598, 'centered': 3001, 'monotone': 59} min 1.71479397727e-06
+PASS ext1 {'leaves': 144, 'projected': 136, 'points': 2406, 'direct': 1443, 'centered': 22118, 'monotone': 976} min 1.22099539054e-06
+elapsed 4.21s
+
+PASS all requested stages: scalars, kernel, local, exterior | source hashes unchanged | 23.54s

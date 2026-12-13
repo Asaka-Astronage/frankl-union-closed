@@ -1,0 +1,5 @@
+cycle 5 stable subfamilies and image checks {'W': 124, 'images': 3750}
+six-cycle: 14 rows, 4 absences per point; obstruction ratio 823543 / 1048576
+image test 10000000000 >= 268435456
+cycle 6 stable subfamilies and image checks {'W': 323, 'images': 13608}
+PASS cycles 5..80; all-length argument is in Note 48

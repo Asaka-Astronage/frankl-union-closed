@@ -1,0 +1,5 @@
+two 6 intervals, min margin * 10^6 >= 4407
+leaf 22 intervals, min margin * 10^6 >= 201
+t < 4/5, margin * 10^6 >= 85282
+large leaf coefficients passed
+PASS

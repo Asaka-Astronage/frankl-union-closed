@@ -1,0 +1,5 @@
+n 1 families 2 parameter_lists 3 tests 6 equalities 6
+n 2 families 7 parameter_lists 9 tests 63 equalities 52
+n 3 families 61 parameter_lists 27 tests 1647 equalities 926
+n 4 families 2480 parameter_lists 105 tests 260400 equalities 76335
+PASS

@@ -1,0 +1,3 @@
+integer chord, endpoint k=2, k=3..5, k>=6 passed
+output count comparisons up to 13 leaves 556
+PASS

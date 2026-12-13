@@ -1,0 +1,15 @@
+base=2 processed=1 nodes=105637453 attempts=13185682553 steps=105637452 pivots=1304400350 eq=28101 tight=0 violations=0 unfair=0 nonboolean=0 depth=20 cpu=164.61
+base=5 processed=2 nodes=105639685 attempts=13185894397 steps=105639683 pivots=1304456164 eq=28608 tight=0 violations=0 unfair=0 nonboolean=0 depth=20 cpu=164.61
+record score=1 N=257 a=2 fair=0 boolean=1 pivot=255 partners 257 258 260 264 272 288 320 384
+base=11 processed=4 nodes=215540426 attempts=29993666417 steps=215540422 pivots=2324837676 eq=29807 tight=1 violations=0 unfair=0 nonboolean=0 depth=20 cpu=346.30
+record score=1 N=257 a=64 fair=0 boolean=1 pivot=7 partners 1 3 5 9 17 33 65 129 257
+record score=1 N=257 a=64 fair=0 boolean=1 pivot=11 partners 1 3 5 9 17 33 65 129 257
+base=20 processed=7 nodes=263429342 attempts=35935517583 steps=263429335 pivots=2858728223 eq=30247 tight=247 violations=0 unfair=0 nonboolean=0 depth=20 cpu=416.69
+base=38 processed=13 nodes=420793478 attempts=59859657795 steps=420793465 pivots=4396811683 eq=31581 tight=247 violations=0 unfair=0 nonboolean=0 depth=20 cpu=676.87
+base=41 processed=14 nodes=459422936 attempts=65599131271 steps=459422922 pivots=4810366542 eq=31619 tight=247 violations=0 unfair=0 nonboolean=0 depth=20 cpu=739.54
+base=242 processed=81 nodes=497158319 attempts=70478218072 steps=497158238 pivots=5429078462 eq=32988 tight=247 violations=0 unfair=0 nonboolean=0 depth=20 cpu=805.24
+base=389 processed=130 nodes=528697966 attempts=74899095434 steps=528697836 pivots=6030883099 eq=34041 tight=247 violations=0 unfair=0 nonboolean=0 depth=20 cpu=866.33
+base=2979875 processed=993292 nodes=634510340 attempts=90380832729 steps=633517048 pivots=7797117775 eq=41160 tight=249 violations=0 unfair=0 nonboolean=0 depth=36 cpu=1060.65
+base=5485892 processed=1828631 nodes=659041595 attempts=93597944231 steps=657212964 pivots=8689278103 eq=49886 tight=249 violations=0 unfair=0 nonboolean=0 depth=36 cpu=1120.65
+base=12164312 processed=4054771 nodes=669921859 attempts=94815892239 steps=665867088 pivots=9834888412 eq=58124 tight=253 violations=0 unfair=0 nonboolean=0 depth=36 cpu=1166.14
+DONE k=9 mod=3 rem=2 range=[0,12164313)

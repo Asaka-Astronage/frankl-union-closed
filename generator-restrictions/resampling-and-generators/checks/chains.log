@@ -1,0 +1,8 @@
+grid (3, 3, 2) all 6547 covered_by_note 5140 sharp 37 all_equal_basic 18 fibre_pairs 6759 axis_inequalities 3551
+grid (4, 3, 2) all 82767 covered_by_note 48437 sharp 48 all_equal_basic 24 fibre_pairs 64350 axis_inequalities 23405
+grid (3, 3, 3) all 234366 covered_by_note 97834 sharp 41 all_equal_basic 27 fibre_pairs 51282 axis_inequalities 25641
+physical lists (4, 4, 3, 3) trials 700 strict 699
+physical lists (5, 4, 3, 3, 2) trials 300 strict 300
+physical lists (6, 5, 4, 3, 3) trials 150 strict 150
+full-projection obstruction axes 10 rows 33 negative slack on every axis, positive total slack
+PASS

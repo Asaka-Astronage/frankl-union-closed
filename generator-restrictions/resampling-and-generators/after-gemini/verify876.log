@@ -1,0 +1,7 @@
+D 18047/10000 A 12937/10000 delta 219/32342500
+Note 44 259813771/646845620 0.4016627197692086096216 gain in percentage points vs Note 42 0.0001167394035172296694489
+Note 46 direct threshold 0.40166355 gain in percentage points vs Note 42 0.0001997624826562675128218
+PASS saved-log comparison, pairs 104963546 interval tests 808455930
+PASS pinned inputs and edits, tiny876.py and tinyshift.py
+Note 46 Checked 117 intervals and the tail from 14. | PASS  excess per unit of entropy at least 4063803/5000000000
+PASS complete replay matches replay876.log byte for byte

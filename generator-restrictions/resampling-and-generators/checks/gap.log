@@ -1,0 +1,4 @@
+prefix tests 42
+big step polynomial coefficients ['5839/256', '653/16', '141/8', '9/4', '0']
+independent rounded transitions up to 40 rows 20619
+PASS

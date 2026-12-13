@@ -1,0 +1,3 @@
+PASS 92 lower and 68 upper endpoints, 896 segments
+minimum upper-band surplus 5255115009416691/800000000000000000000000 600 0
+low-band surplus > 1/5000 after rounding every M up to an integer

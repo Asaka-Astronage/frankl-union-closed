@@ -1,0 +1,25 @@
+H <= 30 P 0.4215 T-P 1157/2000 leaves 54 floor_margin_1e12 121812173
+H <= 45 P 0.4168 T-P 9/250 leaves 76 floor_margin_1e12 6365475
+H <= 60 P 0.4143 T-P 29/1000 leaves 93 floor_margin_1e12 67093444
+H <= 90 P 0.4112 T-P 43/2000 leaves 57 floor_margin_1e12 87150153
+H <= 100 P 0.4105 T-P 1/50 leaves 59 floor_margin_1e12 17368648
+H <= 150 P 0.4081 T-P 3/200 leaves 35 floor_margin_1e12 695024907
+H <= 200 P 0.4068 T-P 1/80 leaves 42 floor_margin_1e12 125234017
+H <= 231 P 0.4062 T-P 113/10000 leaves 38 floor_margin_1e12 1582780112
+H <= 300 P 0.4053 T-P 19/2000 leaves 52 floor_margin_1e12 534205133
+H <= 500 P 0.4039 T-P 7/1000 leaves 36 floor_margin_1e12 1926324848
+H <= 1000 P 0.4027 T-P 9/2000 leaves 46 floor_margin_1e12 359113669
+H <= 2000 P 0.40199 T-P 3/1000 leaves 30 floor_margin_1e12 1360585783
+H <= 3000 P 0.40173 T-P 23/10000 leaves 28 floor_margin_1e12 6283446041
+H in [90,130], K=1/5, 40 intervals, leaves 1192
+H >= 130 K 0.20 C 2 high s 1075159/2000000 floor_margin_1e6 2776
+H >= 130 K 0.20 C 2 low s 318281/625000 floor_margin_1e6 13747
+H >= 230 K 0.21 C 2.4 high s 222473/400000 floor_margin_1e6 19064
+H >= 230 K 0.21 C 2.4 low s 5441301/10000000 floor_margin_1e6 250834
+H >= 500 K 0.22 C 3 high s 71737/125000 floor_margin_1e6 30555
+H >= 500 K 0.22 C 3 low s 2847483/5000000 floor_margin_1e6 480115
+H >= 1500 K 0.23 C 4 high s 146947/250000 floor_margin_1e6 18071
+H >= 1500 K 0.23 C 4 low s 2933141/5000000 floor_margin_1e6 715923
+H >= 3500 K 0.235 C 6 high s 59221/100000 floor_margin_1e6 3089
+H >= 3500 K 0.235 C 6 low s 5918853/10000000 floor_margin_1e6 888665
+All interval and half-line comparisons passed.

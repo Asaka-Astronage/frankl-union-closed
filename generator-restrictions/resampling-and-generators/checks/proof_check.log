@@ -1,0 +1,4 @@
+cost < 0.36, maximum upper bound rounded up to 1e-6: 358499 / 1000000
+Gamma upper 25/12 constant margin 1459869111/56000000000 slope margin 30377629111/33537840000
+p cutoff 39001/59334 gap 2-3p 555/19778
+All exact comparisons passed.

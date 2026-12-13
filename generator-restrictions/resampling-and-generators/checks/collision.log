@@ -1,0 +1,5 @@
+shared-union bit patterns 10
+gap for one-bit input .404 (units of 1e-9, rounded up) -2526875
+vertex and quadratic checks on 1001 rational parameters passed
+coefficient at c=.40111 289064856637107/1000000000000000
+regular four-pattern collision probability 7/25

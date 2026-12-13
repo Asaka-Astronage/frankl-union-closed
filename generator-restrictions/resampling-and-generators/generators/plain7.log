@@ -1,0 +1,7 @@
+base=0 processed=1 nodes=14549900 attempts=229989060 steps=14549899 pivots=286146434 eq=1087632 tight=0 violations=0 unfair=0 nonboolean=0 depth=10 cpu=6.12
+base=1 processed=2 nodes=16215166 attempts=261355574 steps=16215164 pivots=316788758 eq=1196225 tight=0 violations=0 unfair=0 nonboolean=0 depth=11 cpu=6.83
+record score=1 N=65 a=2 fair=0 boolean=1 pivot=126 partners 3 5 9 17 33 65
+record score=1 N=65 a=16 fair=0 boolean=1 pivot=7 partners 3 5 6 9 17 33 65
+record score=1 N=65 a=32 fair=0 boolean=1 pivot=65 partners 1 3 5 9 17 33
+base=16251 processed=16252 nodes=20072454 attempts=340183500 steps=20056202 pivots=384247725 eq=1421124 tight=127 violations=0 unfair=0 nonboolean=0 depth=22 cpu=8.39
+DONE k=7 mod=1 rem=0 range=[0,100000000)

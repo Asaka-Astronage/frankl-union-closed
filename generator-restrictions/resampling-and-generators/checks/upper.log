@@ -1,0 +1,5 @@
+weight 3/4 gain 33/100
+weight 71/100 gain 37/100
+weight 131/200 gain 427/1000
+intervals 420 margin x 10^6 >= 8926
+PASS

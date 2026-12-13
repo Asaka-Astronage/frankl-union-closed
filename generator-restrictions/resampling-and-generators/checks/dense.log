@@ -1,0 +1,13 @@
+k=3 representations=45 pivot_cases=360 dense=336 dense_quarter=48 gap_equality=42 above_quarter=0
+k=4 representations=15913 pivot_cases=139368 dense=125996 dense_quarter=484 gap_equality=344 above_quarter=0
+k=5 representations=494777 pivot_cases=2203960 dense=1988360 dense_quarter=2690 gap_equality=975 above_quarter=0 deleted_x_absent=75 deleted_x_present=920
+additional_k5 k=5 representations=28528 pivot_cases=69600 dense=65220 dense_quarter=3062 gap_equality=650 above_quarter=0 deleted_x_absent=114 deleted_x_present=584
+k=6 representations=9 pivot_cases=36 dense=36 dense_quarter=0 gap_equality=11 above_quarter=0 deleted_x_absent=5 deleted_x_present=7
+k=7 representations=11 pivot_cases=44 dense=44 dense_quarter=0 gap_equality=13 above_quarter=0 deleted_x_absent=6 deleted_x_present=8
+k=8 representations=13 pivot_cases=52 dense=52 dense_quarter=0 gap_equality=15 above_quarter=0 deleted_x_absent=7 deleted_x_present=9
+k=9 representations=15 pivot_cases=60 dense=60 dense_quarter=0 gap_equality=17 above_quarter=0 deleted_x_absent=8 deleted_x_present=10
+k=10 representations=17 pivot_cases=68 dense=68 dense_quarter=0 gap_equality=19 above_quarter=0 deleted_x_absent=9 deleted_x_present=11
+k=11 representations=19 pivot_cases=76 dense=76 dense_quarter=0 gap_equality=21 above_quarter=0 deleted_x_absent=10 deleted_x_present=12
+k=12 representations=21 pivot_cases=84 dense=84 dense_quarter=0 gap_equality=23 above_quarter=0 deleted_x_absent=11 deleted_x_present=13
+k=13 representations=23 pivot_cases=92 dense=92 dense_quarter=0 gap_equality=25 above_quarter=0 deleted_x_absent=12 deleted_x_present=14
+PASS

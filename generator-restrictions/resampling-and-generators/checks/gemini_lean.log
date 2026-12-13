@@ -1,0 +1,38 @@
+=== Lean Version ===
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+=== Cleaning stale .olean files ===
+=== Static audit: checking for forbidden tokens (sorry, native_decide, axiom, unsafe) ===
+PASS: Zero forbidden tokens.
+=== Building all modules from scratch with -DwarningAsError=true ===
+--- Compiling GeneralUC.lean ---
+--- Compiling FiberDecomp.lean ---
+--- Compiling K4Fibers.lean ---
+--- Compiling K4Main.lean ---
+--- Compiling K5K6Main.lean ---
+=== Axiom audit (VerifyAll.lean) ===
+'Frankl.wp2_ge_third_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.projectFamily_unionClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.projectFamily_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.projectFamily_wp2Loss2N' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.projectFamily_eligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.projectFamily_cloneFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.fiberMask_uc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.fiberMask_hasTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.fiberMask_join_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.sum_weight_fiberSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.sum_weight_fiberInc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.bottom_fiber_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.uc4_top_slack_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.uc4_tight_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.uc4_join_slack_ge8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.uc4_nontight_r_le_3slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.uc4_nontight_bit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.k4_global_slack_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.k4_end_to_end_researchV2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.k4_end_to_end_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.k5_fiber_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.uc_all_I_2r_ge_neg4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.k_ge_6_fiber_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.k5_end_to_end_wp2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frankl.k6_end_to_end_wp2' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ALL LEAN 4 PROOFS VERIFIED CLEANLY (STANDARD AXIOMS ONLY) ===

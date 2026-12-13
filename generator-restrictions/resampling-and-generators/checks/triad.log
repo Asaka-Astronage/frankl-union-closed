@@ -1,0 +1,12 @@
+entropy constants passed 6
+t 71/100 margin * 10^6 >= 42205
+t 143/200 margin * 10^6 >= 55994
+t 18/25 margin * 10^6 >= 47667
+t 29/40 margin * 10^6 >= 37346
+t 73/100 margin * 10^6 >= 27105
+t 147/200 margin * 10^6 >= 18607
+t 37/50 margin * 10^6 >= 10554
+t 149/200 margin * 10^6 >= 21955
+t 3/4 margin * 10^6 >= 73631
+recurrence passed
+PASS

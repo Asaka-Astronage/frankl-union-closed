@@ -1,0 +1,9 @@
+D 18047/10000 A 12937/10000 delta 1/258740
+source 7248778103/18047000000 0.4016611128165346
+with tags 259813771/646847500 0.4016615523751734
+gain in percentage points 0.000043955864
+ordinary tag means 2857923981/646847500 2857951481/646847500
+PASS constant and tag checks
+diagnostic only, mean endpoints 160 minimum 131531262226417/15000000000000000000 at 3/5
+small-entropy expression 5147/6250000
+PASS endpoints only; no new full certificate claimed

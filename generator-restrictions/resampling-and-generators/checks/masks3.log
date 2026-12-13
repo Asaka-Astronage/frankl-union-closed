@@ -1,0 +1,12 @@
+block constants passed
+distinct 0 0 0 checks 1728 lower bound 1.0782904785
+distinct 0 0 1 checks 1728 lower bound 1.0466497065
+distinct 0 1 0 checks 1728 lower bound 1.0459705833
+distinct 0 1 1 checks 1728 lower bound 1.0473798157
+distinct 1 0 0 checks 1728 lower bound 1.0452802797
+distinct 1 1 0 checks 1728 lower bound 1.0151058121
+distinct 1 1 1 checks 1728 lower bound 1.0158484205
+tie 12/24 12/24 checks 1728 lower bound 1.0936084982
+tie 18/24 12/24 checks 1728 lower bound 1.0238554866
+tie 16/24 16/24 checks 1728 lower bound 1.0075668823
+PASS 17280 vertex tests, N = 24

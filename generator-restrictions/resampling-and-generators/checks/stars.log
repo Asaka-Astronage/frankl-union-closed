@@ -1,0 +1,42 @@
+single low, margin x 10^6 >= 7915
+two branches, margin x 10^6 >= 42157
+one leaf and one branch, margin x 10^6 >= 19907
+tangents, gains, bonuses and variance threshold 43 passed
+n 5 profiles 1 chords 15
+n 7 profiles 2 chords 150
+n 8 profiles 2 chords 172
+n 9 profiles 3 chords 99
+n 10 profiles 5 chords 369
+n 11 profiles 7 chords 443
+n 12 profiles 9 chords 1104
+n 13 profiles 13 chords 1636
+n 14 profiles 18 chords 3319
+n 15 profiles 22 chords 4868
+n 16 profiles 31 chords 9322
+n 17 profiles 39 chords 12913
+n 18 profiles 50 chords 21134
+n 19 profiles 64 chords 30764
+n 20 profiles 82 chords 49106
+n 21 profiles 100 chords 66487
+n 22 profiles 128 chords 99927
+n 23 profiles 157 chords 138802
+n 24 profiles 193 chords 0
+n 25 profiles 238 chords 0
+n 26 profiles 291 chords 0
+n 27 profiles 351 chords 0
+n 28 profiles 428 chords 0
+n 29 profiles 515 chords 0
+n 30 profiles 617 chords 0
+n 31 profiles 741 chords 0
+n 32 profiles 884 chords 0
+n 33 profiles 1049 chords 0
+n 34 profiles 1247 chords 0
+n 35 profiles 1475 chords 0
+n 36 profiles 1736 chords 0
+n 37 profiles 2047 chords 0
+n 38 profiles 2401 chords 0
+n 39 profiles 2809 chords 0
+n 40 profiles 3285 chords 0
+n 41 profiles 3830 chords 0
+n 42 profiles 4451 chords 0
+PASS 29321 profiles 440630 chords

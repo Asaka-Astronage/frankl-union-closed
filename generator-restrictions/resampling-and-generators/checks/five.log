@@ -1,0 +1,10 @@
+k 4 t 3/4 gain 11/20 c 129/100 intervals 489 gap * 10^6 >= 233900
+k 5 t 3/4 gain 1 c 181/125 intervals 489 gap * 10^6 >= 16132
+k 5 t 39/50 gain 21/25 c 337/250 intervals 489 gap * 10^6 >= 56962
+k 5 t 4/5 gain 3/4 c 1297/1000 intervals 489 gap * 10^6 >= 22449
+empty coordinates 1 or 2, selected 4 t 3/4 passed
+empty coordinates 1 or 2, selected 5 t 3/4 passed
+empty coordinates 1 or 2, selected 5 t 39/50 passed
+empty coordinates 1 or 2, selected 5 t 4/5 passed
+leaf intervals passed 2637 excluded 28738 margin for raised charges * 10^6 >= 36264
+PASS

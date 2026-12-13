@@ -1,0 +1,19 @@
+base=1 processed=1 nodes=511583647 attempts=64865416409 steps=511583646 pivots=7888709398 eq=192221 tight=0 violations=0 unfair=0 nonboolean=0 depth=20 cpu=888.30
+base=4 processed=2 nodes=511671815 attempts=64875268500 steps=511671813 pivots=7891552686 eq=193743 tight=0 violations=0 unfair=0 nonboolean=0 depth=20 cpu=888.51
+base=10 processed=4 nodes=1061163863 attempts=149697092022 steps=1061163859 pivots=14357557079 eq=209273 tight=0 violations=0 unfair=0 nonboolean=0 depth=21 cpu=1880.67
+record score=1 N=257 a=128 fair=0 boolean=1 pivot=257 partners 1 3 5 9 17 33 65 129
+base=19 processed=7 nodes=1424436383 attempts=196358584702 steps=1424436376 pivots=18946507022 eq=313722 tight=1 violations=0 unfair=0 nonboolean=0 depth=21 cpu=2456.62
+base=22 processed=8 nodes=1466740538 attempts=201570969548 steps=1466740530 pivots=19412339146 eq=328550 tight=1 violations=0 unfair=0 nonboolean=0 depth=21 cpu=2517.48
+base=37 processed=13 nodes=1679021327 attempts=233863899310 steps=1679021314 pivots=21911391583 eq=402647 tight=1 violations=0 unfair=0 nonboolean=0 depth=21 cpu=2878.75
+base=40 processed=14 nodes=1797077891 attempts=251702811535 steps=1797077877 pivots=23165396160 eq=411102 tight=1 violations=0 unfair=0 nonboolean=0 depth=21 cpu=3064.20
+base=88 processed=30 nodes=1836604000 attempts=257289046898 steps=1836603970 pivots=23715449818 eq=428451 tight=1 violations=0 unfair=0 nonboolean=0 depth=21 cpu=3127.15
+base=241 processed=81 nodes=1959347777 attempts=273021552849 steps=1959347696 pivots=25319374502 eq=458127 tight=1 violations=0 unfair=0 nonboolean=0 depth=21 cpu=3307.69
+base=277 processed=93 nodes=1998192924 attempts=278571353274 steps=1998192831 pivots=25917885966 eq=489449 tight=1 violations=0 unfair=0 nonboolean=0 depth=21 cpu=3369.77
+base=910 processed=304 nodes=2028419248 attempts=282690519416 steps=2028418944 pivots=26673992294 eq=497746 tight=1 violations=0 unfair=0 nonboolean=0 depth=21 cpu=3430.77
+record score=1 N=257 a=64 fair=0 boolean=1 pivot=7 partners 1 3 6 10 18 34 66 130 258
+record score=1 N=257 a=64 fair=0 boolean=1 pivot=11 partners 1 3 6 10 18 34 66 130 258
+base=2979874 processed=993292 nodes=2188117743 attempts=306716490025 steps=2187124451 pivots=29054693213 eq=529908 tight=247 violations=0 unfair=0 nonboolean=0 depth=35 cpu=3706.48
+base=2979910 processed=993304 nodes=2228304953 attempts=312562701902 steps=2227311649 pivots=29528121312 eq=543494 tight=247 violations=0 unfair=0 nonboolean=0 depth=35 cpu=3767.02
+base=8913709 processed=2971237 nodes=2246580480 attempts=314718748855 steps=2243609243 pivots=30872361206 eq=549912 tight=247 violations=0 unfair=0 nonboolean=0 depth=37 cpu=3827.02
+base=12164312 processed=4054771 nodes=2247744840 attempts=314727478923 steps=2243690069 pivots=31397864644 eq=554370 tight=249 violations=0 unfair=0 nonboolean=0 depth=37 cpu=3841.75
+DONE k=9 mod=3 rem=1 range=[0,12164313)

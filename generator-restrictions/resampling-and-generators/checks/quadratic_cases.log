@@ -1,0 +1,5 @@
+all shared-union arm quadruples on 5 bits 100000
+input rows 10 V 0 independent union centered second moment 9/125 tilt shift 0
+input rows 25 V 1/125 independent union centered second moment 961/12500 tilt shift 3/205
+input rows 4 V 0 independent union centered second moment 54/625 tilt shift 0
+All finite identities passed.
