@@ -1,0 +1,6 @@
+2 systems 1 pivots 2 eq 2 large 0 product 0 bottleneck_gt3 0 noOutsideEdge 0
+3 systems 45 pivots 90 eq 24 large 12 product 0 bottleneck_gt3 0 noOutsideEdge 12
+4 systems 809 pivots 2182 eq 112 large 384 product 360 bottleneck_gt3 168 noOutsideEdge 24
+5 systems 28217 pivots 85000 eq 610 large 21570 product 50010 bottleneck_gt3 14220 noOutsideEdge 40
+6 systems 1914733 pivots 5763321 eq 3576 large 1507785 product 6415920 bottleneck_gt3 1192185 noOutsideEdge 60
+7 systems 1887284 pivots 3855054 eq 3927 large 679686 product 4882920 bottleneck_gt3 420966 noOutsideEdge 0

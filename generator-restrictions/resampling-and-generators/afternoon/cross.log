@@ -1,0 +1,6 @@
+mode adverse ties
+U_closed=0 pairs=1632276 orders=1632276 strict=1568164 exact=64112
+U_closed=1 pairs=2761185 orders=2761185 strict=2740763 exact=20422
+exact fallback: {'equal': 84534}
+Wrong order D first, 2^(ab*gap) = 16/27
+PASS. All four-coordinate instances with U frequencies in decreasing order.

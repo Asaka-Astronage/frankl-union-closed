@@ -1,0 +1,41 @@
+mode union of masks
+base orbits 1543 labelled 564929
+initial bases 1543 visited 18532850 0 0 tests 14335197 quick 87687 irr 14195205 ok 11178691 bad 3016514
+sha256 c4aad74d6ee9e94bddd6adb99310d7500ead1e67cc1823dbf400130bc8839b34
+weighted core tests 3016514 left 355139
+sha256 d5635e845b0873c2907d4486b347acdbdcf4c2bbafc77e4eae590f9cc64965ea
+restore and prune cores 355139 mass 35092122331 calls 1558061 prunes 819511 skipped 35091384126 evaluated 738205 connected 677844 kept 144102
+sha256 4458ca4714380269333438d89f1cbea2bb7618a7708450946e5e9f5833c26508
+mixed 10102014000008 l 19 d 4 common multiplier 266
+mixed 102040010000068 l 25 d 8 common multiplier 25
+mixed 2040004200240 l 24 d 8 common multiplier 504
+mixed 6002004000240 l 24 d 5 common multiplier 168
+fiber 810000240 l 13 score 984 multiplier 260
+mixed 2000810000240 l 19 d 3 common multiplier 266
+mixed 14000810000240 l 22 d 12 common multiplier 132
+mixed 42000022240 l 22 d 1 common multiplier 176
+mixed 4100000022240 l 22 d 3 common multiplier 462
+mixed 42004020240 l 25 d 4 common multiplier 175
+mixed 100000810020240 l 24 d 5 common multiplier 168
+fiber 200041080 l 15 score 1177 multiplier 300
+mixed 4202041080 l 25 d 4 common multiplier 175
+mixed 4202047000 l 25 d 5 common multiplier 175
+mixed 4202043000 l 23 d 7 common multiplier 483
+mixed 4202041000 l 22 d 4 common multiplier 154
+mixed 10000200041808 l 25 d 4 common multiplier 175
+mixed 4202041008 l 26 d 4 common multiplier 182
+mixed 10000200041008 l 21 d 2 common multiplier 21
+mixed 200141480 l 25 d 2 common multiplier 25
+mixed 2001414c0 l 26 d 2 common multiplier 26
+mixed 600121480 l 33 d 3 common multiplier 33
+mixed 24002041002 l 24 d 7 common multiplier 504
+mixed 4202041002 l 25 d 4 common multiplier 175
+mixed 1000020004180a l 27 d 4 common multiplier 189
+mixed 400041882 l 25 d 4 common multiplier 25
+mixed 400041822 l 25 d 4 common multiplier 25
+mixed 400061082 l 23 d 4 common multiplier 23
+mixed 4000610a2 l 25 d 5 common multiplier 25
+mixed 600121482 l 36 d 3 common multiplier 36
+mixed 10000200041006 l 25 d 2 common multiplier 25
+integer checks [('fiber', 2), ('local', 10481), ('mixed', 29), ('multiple', 10465), ('pair', 90925), ('single', 31983), ('weighted', 217)]
+D=3 complete. No unverified case.

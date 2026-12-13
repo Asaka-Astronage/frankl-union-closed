@@ -1,0 +1,4 @@
+Note 56. Cube counts, ground set [6], with and without empty row: 876 2323
+Note 57. Factors on [3], top full on left, bottom empty on right: 90 61
+Pairs: 5490 nondegenerate: 5340 degenerate: 150 strict gains by sorting: 0
+PASS. Integer products and rational comparisons only.

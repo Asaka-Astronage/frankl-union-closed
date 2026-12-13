@@ -1,0 +1,31 @@
+mode union of masks
+connected 7743727
+D=2 orbits=112
+D=3 orbits=7288
+D=4 orbits=8334
+D=5 orbits=207
+maxima SHA256 0a101284c871cbc1b5cbdf1e5dd5e84aa3c16dfef4a8e4b29301e60eb09baaa6
+thresholds d=2..5, r=1..d [65, 60, 65, 40, 28, 51, 29, 18, 12, 40, 21, 12, 8, 6]
+postfilter SHA256 c7c9b9837d2d973e0d3ea26bfc1a2e0f7070a453feb17060363780781c6c0b63
+D=2 total=1709056 cutoff=0 reducible=6 image=0 single=198106 open=1510944
+  local tests 3 labelled 360
+  multipair tests 59 labelled 15400
+  pair tests 5904 labelled 1493733
+  weighted tests 68 labelled 1451
+D=3 total=1042632 cutoff=597759 reducible=12303 image=323340 single=7290 open=101940
+  local tests 2 labelled 450
+  multipair tests 90 labelled 41805
+  pair tests 2 labelled 450
+  weighted tests 114 labelled 59235
+D=4 total=34358499568 cutoff=34318220658 reducible=4022000 image=31050650 single=1975920 open=3230340
+  multipair tests 24 labelled 11280
+  pair tests 109 labelled 34020
+  weighted tests 10985 labelled 3185040
+D=5 total=2164663320576 cutoff=2164655285694 reducible=4616296 image=3418586 single=0 open=0
+local certificates (code, l, D, weight, blocks [T, x, b, A])
+200020268 33 2 60 [([9], 9, 1, 16), ([17], 17, 1, 16), ([33], 33, 1, 16), ([3, 5, 6], 6, 3, 16)]
+200020258 33 2 120 [([9], 9, 1, 16), ([17], 17, 1, 16), ([33], 33, 1, 16), ([3, 4, 6], 6, 3, 17)]
+200021448 27 2 180 [([17], 17, 1, 12), ([33], 33, 1, 12), ([6, 10, 12], 12, 3, 10)]
+810006880 15 3 90 [([35], 35, 1, 5), ([7, 11, 13, 14, 28], 28, 4, 6)]
+810002080 11 3 360 [([7, 35], 35, 2, 6), ([13, 28], 28, 2, 6)]
+All assertions passed. No cases left in the two specified ranges.

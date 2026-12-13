@@ -1,0 +1,12 @@
+Low PASS planes 24 corners/arm 2767448 min gap 47332/2^45
+High PASS 366..480/1000 arm 0 cells 6216 pairs 19322436 boxes 210556918 depth 21 min scaled tangent gap 21448/2^45
+High PASS 366..480/1000 arm 1 cells 6216 pairs 19322436 boxes 39780776 depth 14 min scaled tangent gap 595419/2^45
+High PASS 480..530/1000 arm 0 cells 4095 pairs 8386560 boxes 98675862 depth 19 min scaled tangent gap 444529/2^45
+High PASS 480..530/1000 arm 1 cells 4095 pairs 8386560 boxes 27348634 depth 14 min scaled tangent gap 819406/2^45
+High PASS 530..570/1000 arm 0 cells 3081 pairs 4747821 boxes 41611501 depth 20 min scaled tangent gap 388951/2^45
+High PASS 530..570/1000 arm 1 cells 3081 pairs 4747821 boxes 13648691 depth 14 min scaled tangent gap 7066025/2^45
+High PASS 570..674/1000 arm 0 cells 6328 pairs 20024956 boxes 252736268 depth 21 min scaled tangent gap 32016/2^45
+High PASS 570..674/1000 arm 1 cells 6328 pairs 20024956 boxes 82715770 depth 14 min scaled tangent gap 89014/2^45
+PASS q=5982945/10000000 s=1/40 epsilon=26550632383127709/10400000000000000000000
+High exact endpoints 68 equalities 1 min low mean gap 701672/2^45 min curvature gap 70336/2^45
+( clang++ -O3 -std=c++20 -pthread -fsanitize=undefined  verify.cpp -o checked)  347.47s user 0.62s system 1472% cpu 23.642 total

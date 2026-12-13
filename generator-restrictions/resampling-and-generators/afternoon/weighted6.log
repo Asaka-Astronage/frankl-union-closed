@@ -1,0 +1,7 @@
+mode mask closure and individual splits
+final 1543 triples 5301453 computed 128195172 mass 75973751474
+kind0 total 75973751473 trivial 31310408022 (all half 876) pass 44663343451 failed 0 min 24736 at 8000000080000000
+kind1 total 75973751410 trivial 39558940253 (all half 2323) pass 36414811157 failed 0 min 24736 at 8000000080008000
+kind2 total 75973751473 trivial 12242355541 (all half 10127) pass 63731395932 failed 0 min 24736 at 8000000080000000
+kind3 total 75973751410 trivial 13851662192 (all half 6733) pass 62122089218 failed 0 min 24736 at 8000000080008000
+PASS. Every equal case of a checked representation is a cube after removing constants and duplicate columns.

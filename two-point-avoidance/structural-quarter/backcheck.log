@@ -1,0 +1,7 @@
+k multiset_expansions systems eq_systems eq_pivots strict_systems strict_pivots
+2 1 1 1 2 0 0
+3 6 4 4 11 0 0
+4 37 21 21 55 0 0
+5 251 125 125 284 0 0
+6 1809 769 769 1547 0 0
+7 13931 4795 4782 8821 13 135

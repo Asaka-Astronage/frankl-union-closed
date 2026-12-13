@@ -15,6 +15,12 @@ These AI-assisted research preprints give computer-assisted proofs. Each package
 
 See the [two-point and upper-boundary results, including the partial Yang–Zhang audit](pair-and-boundary/README.md).
 
+## Resampling, generator restrictions and a two-family correction
+
+The fixed resampling certificate gives a candidate strict bound above 40.170629% for each family, with an independent integer audit. The original audit failed its zero-defect rule for input parsing; numerical verification of the pinned data passed. A subsequent transfer and its finite-size refinements specify additional hypotheses. [Proof and audit](entropy-and-boundary/resampling-401706/README.md) · [Finite-size and affine-block results](generator-restrictions/affine-blocks-and-frequency/README.md)
+
+Notes 49–70 cover six-generator components, additional lattice classes and finite checks for the weighted one-family question. The proposed two-family inequality in Note 62 is false for a general second family closed under unions with the first. A 14-point pair gives a strictly negative gap. [Notes and verification](generator-restrictions/resampling-and-generators/afternoon/README.md) · [Counterexample](generator-restrictions/resampling-and-generators/afternoon/correction-62/README.md) · [Structural two-point bounds](two-point-avoidance/structural-quarter/README.md) · [Combined replay commands](generator-restrictions/replay-packages/README.md)
+
 ## Prior work on the 13- and 14-element cases
 
 Koňařík and Teska reported in 2025 that Frankl’s conjecture holds for arbitrary finite union-closed families on ground sets of at most 14 elements, covering both the 13- and 14-element cases. Theorem 2.7.1 of Koňařík’s 2024 bachelor’s thesis states the 14-element result and credits it as joint work with Jana Chrastinová, Adam Kabela, and Jakub Teska. Our 13- and 14-element packages are independently developed proofs with integer certificates and checking code. [2025 article, pp. 6–9](https://www.dml.cz/bitstream/handle/10338.dmlcz/152929/PokrokyMFA_70-2025-1_1.pdf#page=7) · [2024 thesis record](https://dspace.zcu.cz/items/603f1fe0-eb71-4a91-b6e5-be0af5d82396/full)

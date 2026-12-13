@@ -1,0 +1,16 @@
+Independent y=1 upper numerator at scale 10^20 -528624006236418419
+Independent tangent upper numerator at scale 10^20 -22470138295
+Independent tangent upper numerator at scale 10^20 -23351998880
+PSD tangent upper numerator at scale 10^20 -20461275065
+PSD tangent upper numerator at scale 10^20 -21704772452
+Diagonal-only tangent upper numerator at scale 10^20 -315809545546866291
+Slope upper numerator at scale 10^20 -30093776311973433239
+Diagonal-only tangent upper numerator at scale 10^20 -87343999467336138
+Slope upper numerator at scale 10^20 -13858606069625372831
+PASS two-law relaxation cap 4017887627/10000000000 on the specified parameter range
+Tiny reserve upper numerator at scale 10^20 -36082770995
+Curvature intervals 8 35
+Lower left endpoint upper numerator at scale 10^20 -2624678810649456
+Lower left endpoint upper numerator at scale 10^20 -2760667408023994
+Lower tangent throughout right upper numerator at scale 10^20 -6338766286
+PASS relaxed value >= 4017887625/10000000000

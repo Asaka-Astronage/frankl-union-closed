@@ -1,0 +1,12 @@
+3+3 labelled coordinates. A has top 7. Proper nonempty F, B contains 0.
+A 42
+AF 219
+cube 18
+relative_only 0
+pairs 13359
+nondegenerate 13140
+strict_sort 640
+sharp 1740
+sharp_best 1740
+Example A, F (if any) where F is only relatively upward closed: None
+PASS. Exact rational comparisons, including the logarithmic correction.

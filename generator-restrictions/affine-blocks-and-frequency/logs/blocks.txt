@@ -1,0 +1,6 @@
+All ordered family pairs D,U on four labeled coordinates, including unused coordinates.
+Block = all active D blocks can be added to U. Interval and affine refer to U.
+Equality is tested on interval pairs using a least favorable order of tied coordinates.
+{'all': 4393461, 'affine': 87631, 'interval': 863490, 'block': 1574291, 'equal': 20911}
+12 coordinates, |U|=512, |D|=5, strict (F1).
+PASS. All comparisons use integers.

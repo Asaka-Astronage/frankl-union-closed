@@ -1,0 +1,33 @@
+mode 0 size through 32 log scale 2^ 30 UBSan False
+N=2 D=2147483647 visits=2 steps=3 depth=0 cube=1 other=0
+N=3 D=7253005224 visits=1 steps=4 depth=0 cube=0 other=0
+N=4 D=15842939812 visits=3 steps=14 depth=1 cube=1 other=0
+N=5 D=28308696345 visits=1 steps=6 depth=0 cube=0 other=0
+N=6 D=44962190440 visits=4 steps=56 depth=2 cube=0 other=0
+N=7 D=66062811193 visits=4 steps=54 depth=1 cube=0 other=0
+N=8 D=91832614958 visits=8 steps=156 depth=2 cube=1 other=0
+N=9 D=122465744420 visits=13 steps=211 depth=2 cube=0 other=0
+N=10 D=158134675723 visits=18 steps=534 depth=3 cube=0 other=0
+N=11 D=198948004129 visits=28 steps=842 depth=3 cube=0 other=0
+N=12 D=244914295626 visits=51 steps=2153 depth=3 cube=0 other=0
+N=13 D=296322439490 visits=87 steps=4177 depth=3 cube=0 other=0
+N=14 D=353153558224 visits=152 steps=8883 depth=4 cube=0 other=0
+N=15 D=415588495062 visits=278 steps=17493 depth=4 cube=0 other=0
+N=16 D=483552562362 visits=505 steps=38832 depth=4 cube=1 other=0
+N=17 D=557264897466 visits=949 steps=77839 depth=4 cube=0 other=0
+N=18 D=636832049697 visits=1727 steps=165707 depth=5 cube=0 other=0
+N=19 D=722184673789 visits=3153 steps=352578 depth=5 cube=0 other=0
+N=20 D=813586629845 visits=5669 steps=728303 depth=5 cube=0 other=0
+N=21 D=910895154575 visits=9889 steps=1520147 depth=6 cube=0 other=0
+N=22 D=1014270912198 visits=17765 steps=3040423 depth=6 cube=0 other=0
+N=23 D=1123939811359 visits=32334 steps=6244872 depth=6 cube=0 other=0
+N=24 D=1239654349590 visits=58883 steps=12392347 depth=7 cube=0 other=0
+N=25 D=1361619945578 visits=107273 steps=25073587 depth=7 cube=0 other=0
+N=26 D=1489684894964 visits=201287 steps=50065219 depth=7 cube=0 other=0
+N=27 D=1623938745460 visits=374761 steps=100252029 depth=7 cube=0 other=0
+N=28 D=1764853301454 visits=710352 steps=201808211 depth=8 cube=0 other=0
+N=29 D=1912207566728 visits=1337635 steps=404899976 depth=8 cube=0 other=0
+N=30 D=2066125779549 visits=2526326 steps=818457072 depth=8 cube=0 other=0
+N=31 D=2226452267827 visits=4777676 steps=1653051271 depth=9 cube=0 other=0
+N=32 D=2393109577128 visits=9014478 steps=3355824091 depth=9 cube=1 other=0
+PASS. Equality only for cubes after omitting constant and duplicate columns.

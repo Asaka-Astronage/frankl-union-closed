@@ -1,0 +1,15 @@
+mode union of masks
+base orbits 1543 labelled 564929
+initial bases 1543 visited 3414901 193699867 0 tests 117453842 quick 20937547 irr 93479370 ok 90986314 bad 2493056
+sha256 0f59c6cd86dedc0c74ae236339a53ec040ae9aa55ca653d41ff9d603d4b87615
+weighted core tests 2493056 left 140809
+sha256 590f6a7b4540a11148c4b2f9c5bbc8e20daebebbf1d484bf4002d6bbb8ff3ff0
+actual points expansions 1375450 connected 1370069 kept 110361
+sha256 6e793116cb367d02ef379230bf744a1a34b1d2ef367f60dd1eb303a01c134b12
+weighted full tests 110361 left 10278
+sha256 82ca7dc356118162ecedc17f7be66731de35279aeda36072bacb1c86a175ba44
+mixed 2004008008 l 10 d 1 common multiplier 30
+mixed 10100024000008 l 14 d 5 common multiplier 14
+mixed 12400040000008 l 13 d 4 common multiplier 52
+integer checks [('local', 151), ('mixed', 3), ('multiple', 94), ('pair', 8022), ('single', 1689), ('weighted', 319)]
+D=4 complete. No unverified case.

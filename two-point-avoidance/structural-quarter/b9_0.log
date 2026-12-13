@@ -1,0 +1,9 @@
+1 nodes 6 eligible 0 pivots 0 equality 0 unfair 0 violations 0 near 0 high 0 highEq 0 strictMin 999/1  highMin 999/1 
+2 nodes 49 eligible 12 pivots 24 equality 24 unfair 0 violations 0 near 0 high 0 highEq 0 strictMin 999/1  highMin 999/1 
+3 nodes 588 eligible 33 pivots 97 equality 42 unfair 0 violations 0 near 0 high 0 highEq 0 strictMin 1/7 u=7 g=3,5,122, highMin 999/1 
+4 nodes 1121 eligible 796 pivots 3634 equality 461 unfair 0 violations 0 near 84 high 55 highEq 2 strictMin 1/15 u=55 g=3,12,112,53, highMin 1/9 u=126 g=3,61,93,126,
+5 nodes 20073 eligible 17096 pivots 109368 equality 1142 unfair 0 violations 0 near 1863 high 9892 highEq 5 strictMin 1/29 u=61 g=3,12,48,65,21, highMin 1/17 u=113 g=1,30,46,78,113,
+6 nodes 353679 eligible 328546 pivots 2742345 equality 1514 unfair 0 violations 0 near 2778 high 636656 highEq 8 strictMin 1/49 u=67 g=3,5,9,17,33,66, highMin 1/33 u=126 g=3,5,9,17,96,126,
+7 nodes 5598349 eligible 5428184 pivots 55823723 equality 689 unfair 0 violations 0 near 2540 high 21692400 highEq 0 strictMin 1/65 u=63 g=1,2,4,8,16,96,63, highMin 1/65 u=119 g=1,2,4,24,40,72,119,
+8 nodes 75065393 eligible 74215834 pivots 907187678 equality 52 unfair 0 violations 0 near 299 high 504812307 highEq 0 strictMin 1/49 u=99 g=3,5,9,17,96,35,67,97, highMin 5/69 u=126 g=1,2,4,9,17,33,65,126,
+9 nodes 823085035 eligible 823085035 pivots 11693667684 equality 0 unfair 0 violations 0 near 23 high 8364032053 highEq 0 strictMin 4/52 u=121 g=1,2,4,9,17,24,33,40,121, highMin 7/71 u=119 g=1,2,4,9,10,24,40,72,119,

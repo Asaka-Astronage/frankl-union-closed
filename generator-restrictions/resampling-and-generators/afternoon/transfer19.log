@@ -1,0 +1,9 @@
+sigma nodes 155 both envelopes passed
+unaltered rectangle test: failed lower estimates 18 of 96
+adjusted internal boundaries 10
+low mean checks 96 minimum (surplus, index, e, z) 419096896782199517/31250000000000000000000 2 1/10000 1/500
+high mean checks 68 minimum (surplus, left, endpoint) 5725449970011301/1625000000000000000000000 585 585
+mean transfer passed, q 14957337/25000000 frequency 10042663/25000000 epsilon 1/1000000000
+Bernstein minima 175844/1001 8/3
+Tiny PASS 117 intervals and tail, excess per unit >= 341411/25000000000
+The transfer uses the unchanged pointwise bounds in the pinned certificate.

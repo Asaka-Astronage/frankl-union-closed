@@ -1,0 +1,18 @@
+4 nodes 8 eligible 8 pivots 112 equality 112 unfair 0 violations 0 near 0 high 0 highEq 0 strictMin 999/1  highMin 999/1 
+5 nodes 50 eligible 50 pivots 1084 equality 360 unfair 0 violations 0 near 77 high 0 highEq 0 strictMin 2/26 u=73 g=6,9,65,80,96, highMin 999/1 
+6 nodes 177 eligible 177 pivots 5455 equality 146 unfair 0 violations 0 near 169 high 29 highEq 0 strictMin 1/49 u=67 g=3,65,68,72,80,96, highMin 4/34 u=123 g=5,6,10,17,68,96,
+7 nodes 412 eligible 412 pivots 16029 equality 0 unfair 0 violations 0 near 30 high 270 highEq 0 strictMin 1/65 u=67 g=3,65,66,68,72,80,96, highMin 6/40 u=123 g=5,6,10,17,65,68,96,
+8 nodes 730 eligible 730 pivots 34686 equality 0 unfair 0 violations 0 near 0 high 1566 highEq 0 strictMin 6/60 u=7 g=3,5,6,65,66,72,80,96, highMin 12/54 u=111 g=3,6,9,12,17,18,80,96,
+9 nodes 1050 eligible 1050 pivots 58345 equality 0 unfair 0 violations 0 near 0 high 5527 highEq 0 strictMin 12/62 u=15 g=3,5,6,9,10,65,66,80,96, highMin 17/73 u=123 g=5,6,9,10,18,33,68,80,96,
+10 nodes 1274 eligible 1274 pivots 80560 equality 0 unfair 0 violations 0 near 0 high 14250 highEq 0 strictMin 16/66 u=15 g=3,5,6,9,10,65,66,68,80,96, highMin 21/77 u=119 g=3,9,10,12,18,20,33,68,72,96,
+11 nodes 1324 eligible 1324 pivots 93170 equality 0 unfair 0 violations 0 near 0 high 27944 highEq 0 strictMin 18/68 u=23 g=3,5,6,9,10,12,17,18,20,72,96, highMin 26/82 u=63 g=3,5,6,10,17,33,65,66,72,80,96,
+12 nodes 1190 eligible 1190 pivots 91456 equality 0 unfair 0 violations 0 near 0 high 42288 highEq 0 strictMin 21/71 u=30 g=3,5,6,9,10,12,17,18,20,24,65,96, highMin 29/85 u=63 g=6,9,10,12,18,20,33,65,66,68,72,96,
+13 nodes 931 eligible 931 pivots 76814 equality 0 unfair 0 violations 0 near 0 high 47840 highEq 0 strictMin 29/83 u=31 g=3,5,6,9,10,12,17,18,20,65,66,68,96, highMin 34/94 u=63 g=3,5,6,9,10,18,33,65,66,68,72,80,96,
+14 nodes 636 eligible 636 pivots 55857 equality 0 unfair 0 violations 0 near 0 high 42132 highEq 0 strictMin 31/85 u=31 g=3,5,6,9,10,12,17,18,20,65,66,68,72,96, highMin 39/103 u=62 g=3,5,9,12,17,20,24,33,34,66,68,72,80,96,
+15 nodes 381 eligible 381 pivots 35109 equality 0 unfair 0 violations 0 near 0 high 29981 highEq 0 strictMin 34/88 u=31 g=3,5,6,9,10,12,17,18,20,24,65,66,68,72,96, highMin 41/105 u=63 g=3,5,6,10,12,17,20,33,34,65,66,68,72,80,96,
+16 nodes 205 eligible 205 pivots 19481 equality 0 unfair 0 violations 0 near 0 high 17636 highEq 0 strictMin 36/90 u=31 g=3,5,6,9,10,12,17,18,20,24,65,66,68,72,80,96, highMin 44/108 u=63 g=3,5,6,9,10,12,20,24,33,34,65,66,68,72,80,96,
+17 nodes 104 eligible 104 pivots 10129 equality 0 unfair 0 violations 0 near 0 high 9313 highEq 0 strictMin 48/112 u=63 g=3,5,6,9,10,12,17,20,24,33,34,65,66,68,72,80,96, highMin 48/112 u=63 g=3,5,6,9,10,12,17,20,24,33,34,65,66,68,72,80,96,
+18 nodes 52 eligible 52 pivots 5162 equality 0 unfair 0 violations 0 near 0 high 5162 highEq 0 strictMin 50/114 u=63 g=3,5,6,9,10,12,17,18,20,24,33,34,65,66,68,72,80,96, highMin 50/114 u=63 g=3,5,6,9,10,12,17,18,20,24,33,34,65,66,68,72,80,96,
+19 nodes 23 eligible 23 pivots 2349 equality 0 unfair 0 violations 0 near 0 high 2349 highEq 0 strictMin 54/118 u=63 g=3,5,6,9,10,12,17,18,20,24,33,34,36,65,66,68,72,80,96, highMin 54/118 u=63 g=3,5,6,9,10,12,17,18,20,24,33,34,36,65,66,68,72,80,96,
+20 nodes 7 eligible 7 pivots 826 equality 0 unfair 0 violations 0 near 0 high 826 highEq 0 strictMin 56/120 u=63 g=3,5,6,9,10,12,17,18,20,24,33,34,36,40,65,66,68,72,80,96, highMin 56/120 u=63 g=3,5,6,9,10,12,17,18,20,24,33,34,36,40,65,66,68,72,80,96,
+21 nodes 1 eligible 1 pivots 119 equality 0 unfair 0 violations 0 near 0 high 119 highEq 0 strictMin 57/121 u=63 g=3,5,6,9,10,12,17,18,20,24,33,34,36,40,48,65,66,68,72,80,96, highMin 57/121 u=63 g=3,5,6,9,10,12,17,18,20,24,33,34,36,40,48,65,66,68,72,80,96,

@@ -1,0 +1,37 @@
+mode descending ties, telescope, rational log
+b>=21: final integer test passed
+b=5 tried=23 cut=0 score=0 residual=15
+residual sha256 ae843ddb641b2f9eca652ec2792a71094f4063475d44532ed6dcf8a109b1aa98
+lift 5 extensions=437 large=1 eligible=0 fixed_fail=0 other_fail=0 expanded=0 disconnected=0 expanded_score=0 blocks=0
+b=6 tried=79 cut=0 score=0 residual=56
+residual sha256 42df3248f35e97a9457ca70461a3e1530a1a0efdefe86681543613964e3e2b3c
+lift 6 extensions=2686 large=704 eligible=8 fixed_fail=1 other_fail=1 expanded=1 disconnected=0 expanded_score=0 blocks=1
+b=7 tried=332 cut=1 score=6 residual=246
+residual sha256 f07e879e58fd181f9de56d653125de3d7cfbaea03fd33e0c0402b4af31d1e287
+lift 7 extensions=15562 large=8277 eligible=757 fixed_fail=79 other_fail=44 expanded=64 disconnected=0 expanded_score=17 blocks=47
+b=8 tried=1682 cut=12 score=368 residual=970
+residual sha256 6e4765f3ebf3da6ef82c94fcaca693fe0e701582df079ea4fc2f7f05deecbb32
+lift 8 extensions=57300 large=43621 eligible=7161 fixed_fail=275 other_fail=189 expanded=441 disconnected=0 expanded_score=220 blocks=221
+b=9 tried=9986 cut=336 score=5497 residual=2473
+residual sha256 38b13bf696497a2d595fe4d66c8f741958b53757e00fc06762c111e312606f1e
+lift 9 extensions=134284 large=122714 eligible=27831 fixed_fail=220 other_fail=180 expanded=647 disconnected=0 expanded_score=423 blocks=224
+b=10 tried=65966 cut=6889 score=45627 residual=3507
+residual sha256 6c273819b45adb83c00cb9bc40f20486cfb57ad11ba1d1556ad2d1249c447b96
+lift 10 extensions=189477 large=184247 eligible=48525 fixed_fail=44 other_fail=41 expanded=204 disconnected=0 expanded_score=163 blocks=41
+b=11 tried=420340 cut=67426 score=286547 residual=2047
+residual sha256 1db824c3f847e99f848b3065c1a505ded3bb6d33ccf176531bb09d0f0126aebf
+lift 11 extensions=121448 large=120252 eligible=33916 fixed_fail=2 other_fail=2 expanded=32 disconnected=0 expanded_score=30 blocks=2
+b=12 tried=2401069 cut=483918 score=1516143 residual=197
+residual sha256 0f395028101540887962e7db0e717f2eccd5ae720c60123a3f2d210d86e89504
+lift 12 extensions=12816 large=12647 eligible=4041 fixed_fail=0 other_fail=0 expanded=0 disconnected=0 expanded_score=0 blocks=0
+b=13 tried=11602914 cut=2594025 score=6866947 residual=2
+residual sha256 534875b2e5d4ee65ee0af1a249b5115c83d1ed796fd8b398e79c34c591ce3c2c
+lift 13 extensions=127 large=119 eligible=32 fixed_fail=0 other_fail=0 expanded=0 disconnected=0 expanded_score=0 blocks=0
+b=14 tried=45856568 cut=10957025 score=25725505 residual=0
+b=15 tried=141326525 cut=35398142 score=75839074 residual=0
+b=16 tried=313000409 cut=81443299 score=161210954 residual=0
+b=17 tried=429168538 cut=115195390 score=211520270 residual=0
+b=18 tried=265198210 cut=73403155 score=122844656 residual=0
+b=19 tried=29245233 cut=8381073 score=12067013 residual=0
+b=20 tried=68 cut=28 score=7 residual=0
+PASS. No remaining size or order.

@@ -1,0 +1,38 @@
+Bernstein minima 175844/1001 8/3
+Tiny PASS 117 intervals and tail, excess per unit >= 147607767616872291/10400000000000000000000
+Low PASS planes 24 corners/arm 2767448 min gap 47332/2^45
+High PASS 366..480/1000 arm 0 cells 6216 pairs 19322436 boxes 210556918 depth 21 min scaled tangent gap 21448/2^45
+High PASS 366..480/1000 arm 1 cells 6216 pairs 19322436 boxes 39780776 depth 14 min scaled tangent gap 595419/2^45
+High PASS 480..530/1000 arm 0 cells 4095 pairs 8386560 boxes 98675862 depth 19 min scaled tangent gap 444529/2^45
+High PASS 480..530/1000 arm 1 cells 4095 pairs 8386560 boxes 27348634 depth 14 min scaled tangent gap 819406/2^45
+High PASS 530..570/1000 arm 0 cells 3081 pairs 4747821 boxes 41611501 depth 20 min scaled tangent gap 388951/2^45
+High PASS 530..570/1000 arm 1 cells 3081 pairs 4747821 boxes 13648691 depth 14 min scaled tangent gap 7066025/2^45
+High PASS 570..674/1000 arm 0 cells 6328 pairs 20024956 boxes 252736268 depth 21 min scaled tangent gap 32016/2^45
+High PASS 570..674/1000 arm 1 cells 6328 pairs 20024956 boxes 82715770 depth 14 min scaled tangent gap 89014/2^45
+PASS q=5982945/10000000 s=1/40 epsilon=26550632383127709/10400000000000000000000
+High exact endpoints 68 equalities 1 min low mean gap 701672/2^45 min curvature gap 70336/2^45
+Normal tag mean 59637950907343785595201/13496573449367616872291 probability of five 5651657109873318106037/13496573449367616872291
+Normal tag mean 59638242964300000000000/13496573449367616872291 probability of five 5651949166829532510836/13496573449367616872291
+PASS p > 5421658451300000000000/13496573449367616872291 ~ 0.40170629024021147236023
+gain vs Long 11003985303939618843651756027/243572661040737381694235677000000 ~ 0.000045177423676868270907321
+gain vs Note 42 390571618598645126849880639/8730224794289819554799252622500 ~ 0.000044737865038035035357864
+gain vs quoted 0.40166111 60977843047420902086869699/1349657344936761687229100000000 ~ 0.000045180240211472360229646
+Extremal weights in order 0, .657, .663 (display only) 0.089863999137 0.854278095373 0.05585790549
+PASS all 12 minimizing corners and the active mean equality
+PASS uniform norm obstruction, epsilon < 862/10000000
+Independent y=1 upper numerator at scale 10^20 -528624006236418419
+Independent tangent upper numerator at scale 10^20 -22470138295
+Independent tangent upper numerator at scale 10^20 -23351998880
+PSD tangent upper numerator at scale 10^20 -20461275065
+PSD tangent upper numerator at scale 10^20 -21704772452
+Diagonal-only tangent upper numerator at scale 10^20 -315809545546866291
+Slope upper numerator at scale 10^20 -30093776311973433239
+Diagonal-only tangent upper numerator at scale 10^20 -87343999467336138
+Slope upper numerator at scale 10^20 -13858606069625372831
+PASS two-law relaxation cap 4017887627/10000000000 on the specified parameter range
+Tiny reserve upper numerator at scale 10^20 -36082770995
+Curvature intervals 8 35
+Lower left endpoint upper numerator at scale 10^20 -2624678810649456
+Lower left endpoint upper numerator at scale 10^20 -2760667408023994
+Lower tangent throughout right upper numerator at scale 10^20 -6338766286
+PASS relaxed value >= 4017887625/10000000000

@@ -1,0 +1,42 @@
+reverse False scale 2^ 30
+N=16 D=483552562362 visits=3277131 steps=318598413 depth=14 cube=1 other=187046
+N=17 D=557264897466 visits=1259654 steps=143956569 depth=13 cube=0 other=6070
+N=18 D=636832049697 visits=502868 steps=62381789 depth=10 cube=0 other=219
+N=19 D=722184673789 visits=204778 steps=26748746 depth=8 cube=0 other=18
+N=20 D=813586629845 visits=81295 steps=11258040 depth=7 cube=0 other=2
+N=21 D=910895154575 visits=30569 steps=4860243 depth=6 cube=0 other=0
+N=22 D=1014270912198 visits=12144 steps=2004717 depth=6 cube=0 other=0
+N=23 D=1123939811359 visits=4773 steps=753892 depth=5 cube=0 other=0
+N=24 D=1239654349590 visits=1663 steps=219484 depth=4 cube=0 other=0
+N=25 D=1361619945578 visits=457 steps=70894 depth=4 cube=0 other=0
+N=26 D=1489684894964 visits=151 steps=26558 depth=3 cube=0 other=0
+N=27 D=1623938745460 visits=57 steps=5646 depth=2 cube=0 other=0
+N=28 D=1764853301454 visits=12 steps=1099 depth=2 cube=0 other=0
+N=29 D=1912207566728 visits=5 steps=359 depth=1 cube=0 other=0
+N=30 D=2066125779549 visits=1 steps=31 depth=0 cube=0 other=0
+N=31 D=2226452267827 visits=1 steps=32 depth=0 cube=0 other=0
+N=32 D=2393109577128 visits=1 steps=0 depth=0 cube=0 other=0
+N=33 D=2566652274450 visits=1 steps=0 depth=0 cube=0 other=0
+N=34 D=2746808755458 visits=1 steps=0 depth=0 cube=0 other=0
+N=35 D=2933627436605 visits=1 steps=0 depth=0 cube=0 other=0
+b 16 rho 1817/10000 {'leaves': 187047, 'extend': 979, 'orders': 234013, 'actual': 55530, 'pair': 53815, 'initial': 132253, 'small_gen': 30, 'smaller': 178453}
+b 17 rho 1731/10000 {'leaves': 6070, 'extend': 4, 'orders': 728, 'actual': 728, 'pair': 1049, 'initial': 5017}
+b 18 rho 413/2500 {'leaves': 219, 'pair': 71, 'extend': 1, 'orders': 230, 'actual': 230, 'initial': 147}
+b 19 rho 1581/10000 {'leaves': 18, 'pair': 10, 'initial': 8}
+b 20 rho 379/2500 {'leaves': 2, 'initial': 1, 'pair': 1}
+b 21 rho 91/625 {}
+b 22 rho 1401/10000 {}
+b 23 rho 27/200 {}
+b 24 rho 1303/10000 {}
+b 25 rho 1259/10000 {}
+b 26 rho 609/5000 {}
+b 27 rho 59/500 {}
+b 28 rho 143/1250 {}
+b 29 rho 111/1000 {}
+b 30 rho 539/5000 {}
+b 31 rho 131/1250 {}
+b 32 rho 51/500 {}
+b 33 rho 993/10000 {}
+b 34 rho 121/1250 {}
+b 35 rho 59/625 {}
+PASS. b >= 36 handled by Note 68. b < 16 left open by this program.

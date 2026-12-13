@@ -1,0 +1,4 @@
+b=7 posets=4824 semi=3637 passed=3637 worst=2379128 target=2064384
+b=8 posets=96428 semi=54635 passed=54635 worst=3145728 target=2621440
+b=9 posets=2800472 semi=1046327 passed=1046327 worst=4333056 target=3244032
+Meet and direct join checks identical. b>=10 handled by 10^5>2^16.

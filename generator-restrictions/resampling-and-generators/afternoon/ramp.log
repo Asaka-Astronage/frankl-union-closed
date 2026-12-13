@@ -1,0 +1,37 @@
+mode ascending ties, splits, difference of logs
+b>=21: final integer test passed
+b=5 tried=23 cut=0 score=0 residual=15
+residual sha256 e10035d831f2f010d8897c9d9c7bf2e00a657692a34ef3885a515d963cfd6226
+lift 5 extensions=437 large=1 eligible=0 fixed_fail=0 other_fail=0 expanded=0 disconnected=0 expanded_score=0 blocks=0
+b=6 tried=79 cut=0 score=0 residual=56
+residual sha256 bfee11532a27ca63896d3645fe2508d4a30d4eb75a596ca7fbf26ea7013eeeae
+lift 6 extensions=2686 large=704 eligible=8 fixed_fail=1 other_fail=1 expanded=1 disconnected=0 expanded_score=0 blocks=1
+b=7 tried=332 cut=1 score=6 residual=246
+residual sha256 c65caf73fa27334d278aab5a0759fb3fead7433cdb0f8937ba85c33b278ac3bc
+lift 7 extensions=15562 large=8277 eligible=757 fixed_fail=79 other_fail=44 expanded=64 disconnected=0 expanded_score=17 blocks=47
+b=8 tried=1683 cut=12 score=369 residual=970
+residual sha256 a04c1fd6c4a768ce871c95a225844db9272758cc2f6a9b4b1fea80063de67141
+lift 8 extensions=57300 large=43621 eligible=7161 fixed_fail=275 other_fail=189 expanded=441 disconnected=0 expanded_score=220 blocks=221
+b=9 tried=10007 cut=340 score=5514 residual=2472
+residual sha256 c393302dcaa59af20a4828c1b3a3cb4d0e66273607321e5269ea0ac68f5229ac
+lift 9 extensions=134238 large=122692 eligible=27829 fixed_fail=220 other_fail=180 expanded=647 disconnected=0 expanded_score=423 blocks=224
+b=10 tried=66312 cut=7057 score=45786 residual=3505
+residual sha256 883d54eae5cbb589a60f79e2640419d7983db44f2081019af55cc72d43c039df
+lift 10 extensions=189383 large=184183 eligible=48505 fixed_fail=44 other_fail=41 expanded=204 disconnected=0 expanded_score=163 blocks=41
+b=11 tried=424335 cut=70196 score=287528 residual=2051
+residual sha256 7752b31e5003f2aae22d96be0f4c048c8d89915df263f0ebe3b1ab18a5d6a30f
+lift 11 extensions=121682 large=120489 eligible=34069 fixed_fail=2 other_fail=2 expanded=32 disconnected=0 expanded_score=30 blocks=2
+b=12 tried=2433271 cut=509762 score=1520739 residual=198
+residual sha256 f9d37b39514021465d14ab82ee4bb2cba4efbe988555c485646fa2c1a2213d1b
+lift 12 extensions=12887 large=12718 eligible=4041 fixed_fail=0 other_fail=0 expanded=0 disconnected=0 expanded_score=0 blocks=0
+b=13 tried=11789322 cut=2755607 score=6883783 residual=2
+residual sha256 8f528073582236e5896921579df34999726424c052aa9d18cd83bbd03451a655
+lift 13 extensions=127 large=119 eligible=32 fixed_fail=0 other_fail=0 expanded=0 disconnected=0 expanded_score=0 blocks=0
+b=14 tried=46698306 cut=11724803 score=25774000 residual=0
+b=15 tried=144203436 cut=38107294 score=75948372 residual=0
+b=16 tried=319816480 cut=87989332 score=161384654 residual=0
+b=17 tried=438804935 cut=124597645 score=211662567 residual=0
+b=18 tried=271279658 cut=79430170 score=122872231 residual=0
+b=19 tried=29918528 cut=9054002 score=12066870 residual=0
+b=20 tried=68 cut=28 score=7 residual=0
+PASS. No remaining size or order.

@@ -1,0 +1,6 @@
+mode union of masks
+base orbits 1543 labelled 564929
+bases 1543 visited 631578 12611674 18553451 tests 12611138 quick 8771852 irr 3179786 ok 3179648 bad 138
+SHA256 d7afcafc572143e34363af40d7c7fcc89d6dea3517b1e8917d31123a502569f6
+rows with mandatory D=5 138
+weighted tests passed 138 left 0

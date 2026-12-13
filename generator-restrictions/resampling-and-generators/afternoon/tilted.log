@@ -1,0 +1,9 @@
+Fixed pivot (n=7,b=64,rho=2/25): strict separation verified
+n 2 checked 7 through 9 tail from 10 needed tilt in 1 cases, smallest certified margin x 1e6 30372 at b 7 rho 2173/10000
+n 3 checked 18 through 25 tail from 26 needed tilt in 3 cases, smallest certified margin x 1e6 3769 at b 18 rho 1327/10000
+n 4 checked 36 through 50 tail from 51 needed tilt in 4 cases, smallest certified margin x 1e6 1365 at b 36 rho 921/10000
+n 5 checked 62 through 86 tail from 87 needed tilt in 6 cases, smallest certified margin x 1e6 2377 at b 62 rho 689/10000
+n 6 checked 97 through 134 tail from 135 needed tilt in 8 cases, smallest certified margin x 1e6 3788 at b 97 rho 541/10000
+n 8 checked 196 through 271 tail from 272 needed tilt in 13 cases, smallest certified margin x 1e6 2096 at b 196 rho 23/625
+n 10 checked 341 through 471 tail from 472 needed tilt in 19 cases, smallest certified margin x 1e6 1844 at b 341 rho 27/1000
+PASS. Only integer and rational arithmetic.

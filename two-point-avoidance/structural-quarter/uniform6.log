@@ -1,0 +1,6 @@
+2 nodes 2 eligible 2 pivots 4 equality 4 unfair 0 violations 0 near 0 high 0 highEq 0 strictMin 999/1  highMin 999/1 
+3 nodes 2 eligible 2 pivots 6 equality 0 unfair 0 violations 0 near 0 high 0 highEq 0 strictMin 1/5 u=63 g=126,125,63, highMin 999/1 
+4 nodes 2 eligible 2 pivots 8 equality 0 unfair 0 violations 0 near 0 high 8 highEq 0 strictMin 2/6 u=63 g=126,125,123,63, highMin 2/6 u=63 g=126,125,123,63,
+5 nodes 2 eligible 2 pivots 10 equality 0 unfair 0 violations 0 near 0 high 10 highEq 0 strictMin 3/7 u=63 g=126,125,123,119,63, highMin 3/7 u=63 g=126,125,123,119,63,
+6 nodes 2 eligible 2 pivots 12 equality 0 unfair 0 violations 0 near 0 high 12 highEq 0 strictMin 4/8 u=63 g=126,125,123,119,111,63, highMin 4/8 u=63 g=126,125,123,119,111,63,
+7 nodes 1 eligible 1 pivots 7 equality 0 unfair 0 violations 0 near 0 high 7 highEq 0 strictMin 5/9 u=63 g=126,125,123,119,111,95,63, highMin 5/9 u=63 g=126,125,123,119,111,95,63,

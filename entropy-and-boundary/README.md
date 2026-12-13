@@ -2,6 +2,10 @@
 
 Yang and Zhang’s [10 December 2026 preprint](https://hexagonmath.org/2612.01098v1) claims a strict frequency bound above 0.38880. Our follow-up audit checked the theorem-critical route in v1, including the exterior account, two sets of 135 planes, the early and lower bands, and a byte-for-byte replay of 50 cases in six transcripts. The earlier independent checks covered adjacent and final grids. Three historical digests need correction. None changed the numerical outputs in the tested proof. The result belongs to Yang and Zhang. Our own Lean result remains 0.3850905. [Full v1 audit and reproduction](yz_exterior_audit/README.md) · [Earlier grid audit](../pair-and-boundary/yang-zhang/README.md)
 
+## Resampling and finite-size refinements
+
+The two-experiment certificate and its independent implementation are available alongside a corrected account of the parser finding. A separate note derives finite-size estimates using the subsequent local transfer. [Resampling](resampling-401706/README.md) · [Finite-size estimates](../generator-restrictions/affine-blocks-and-frequency/README.md)
+
 ## Corrections to the scope of the experiments
 
 An independent Claude Opus review checked the interpretation of the mathematical results. It traced which tests require positivity at each public record, which constrain all site frequencies, and which require the panel chosen by deletion. It did not reprove the component theorems or rerun all the numerical certificates.

@@ -1,0 +1,9 @@
+# A quarter bound for the weighted two-point loss in structural classes
+
+For a union-closed family with no point in every nonempty row, fix any maximum-frequency point $x$. Minimize joint absence with a second point plus half the frequency imbalance. The draft bounds this loss by $1/4$ for generator incidence degree at most two, breadth at most two and products covered in §3, height at most four after adjoining the empty row, or at most seven nonempty generators. The equality statement gives a partner fair in both pivot slices. Under the stronger injection hypothesis the row lattice has a Boolean direct factor. [Proof, conventions and earlier lattice results](REPORT.md)
+
+The seven-generator calculation finds 455 reduced equality types, 26 strict extremal types, and a sharp strict maximum of $16/65$. The saved catalogue is shared with the earlier release. A subsequent calculation extends the generator-count criterion to nine. [Pointed catalogue](../../entropy-and-boundary/coupled-record-audit/inputs/catalog.jsonl) · [Nine-generator calculation](../../generator-restrictions/resampling-and-generators/generators/nine.md)
+
+**Verification.** Grade B scope for structural cases, with computer-assisted enumeration for seven generators. The original census was repeated and reconstructed physically. The public edition regenerates the eight compressed search streams in a scratch checkout and compares their SHA-256 and catalogue with the archived output. A dedicated ChatGPT manuscript verdict, external referee acceptance and Lean verification are unrecorded.
+
+From this directory, run `zsh run_finish.sh`, then `shasum -a 256 -c original_hashes.log`. Run `python3 -B verify.py` and `python3 -B backcheck.py` for the structural and symmetry checks. Use a scratch checkout with Python 3 and clang++ with C++17 support. Section 10 lists the optional searches.

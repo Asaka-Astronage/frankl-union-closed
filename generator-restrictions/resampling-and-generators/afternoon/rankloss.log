@@ -1,0 +1,17 @@
+Note 59. Four labelled coordinates, ranked pairs: 4959
+Note 61. N>=32: coefficient of 1/log2(N) exceeds 0.086082832
+N    strict lower bound on p* (rounded down)
+2 0.461384070
+3 0.447875212
+4 0.440910199
+16 0.423122394
+32 0.418923086
+100 0.414663277
+1000 0.410344358
+10000 0.408184899
+1000000 0.406025439
+1000000000 0.404585799
+10^12 0.403865979
+10^30 0.402570304
+10^100 0.401965655
+PASS. Uses the local inequality of Note 55 as a premise for Note 61.

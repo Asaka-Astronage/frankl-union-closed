@@ -1,0 +1,22 @@
+mode 1 size through 21 log scale 2^ 28 UBSan True
+N=2 D=536870911 visits=2 steps=3 depth=0 cube=1 other=0
+N=3 D=1813251303 visits=2 steps=4 depth=0 cube=0 other=0
+N=4 D=3960734947 visits=4 steps=14 depth=1 cube=1 other=0
+N=5 D=7077174075 visits=3 steps=6 depth=0 cube=0 other=0
+N=6 D=11240547593 visits=12 steps=69 depth=2 cube=0 other=0
+N=7 D=16515702774 visits=22 steps=68 depth=1 cube=0 other=0
+N=8 D=22958153707 visits=35 steps=203 depth=2 cube=1 other=0
+N=9 D=30616436062 visits=73 steps=339 depth=2 cube=0 other=0
+N=10 D=39533668876 visits=131 steps=871 depth=3 cube=0 other=0
+N=11 D=49737000966 visits=240 steps=1502 depth=3 cube=0 other=0
+N=12 D=61228573824 visits=617 steps=4446 depth=3 cube=0 other=0
+N=13 D=74080609776 visits=1246 steps=8875 depth=3 cube=0 other=0
+N=14 D=88288389441 visits=2895 steps=23489 depth=4 cube=0 other=0
+N=15 D=103897123633 visits=6020 steps=50893 depth=4 cube=0 other=0
+N=16 D=120888140441 visits=13163 steps=131377 depth=4 cube=1 other=0
+N=17 D=139316224193 visits=28314 steps=292831 depth=4 cube=0 other=0
+N=18 D=159208012230 visits=65705 steps=710325 depth=5 cube=0 other=0
+N=19 D=180546168232 visits=149996 steps=1645509 depth=5 cube=0 other=0
+N=20 D=203396657218 visits=338118 steps=3824597 depth=5 cube=0 other=0
+N=21 D=227723788372 visits=758780 steps=8644544 depth=6 cube=0 other=0
+PASS. Equality only for cubes after omitting constant and duplicate columns.

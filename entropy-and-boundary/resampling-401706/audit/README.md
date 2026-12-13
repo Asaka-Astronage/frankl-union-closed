@@ -1,0 +1,7 @@
+# Independent audit of the resampling certificate
+
+**Historical verdict: AUDIT_FAILED_GAP_FOUND.** The submitted verifier did not fully enforce its specified integer-input format. The independent parser and integer implementation confirmed the original 316,612 integers in the file with SHA-256 `33eba76aad419539d40186a8a0fb6f0be4e397a2107e9542b7253bfbb47f94b9`. The audit found no mathematical gap for that file. Its verdict for the two-test relaxation was **CEILING_AUDIT_PASS**. [Mathematical audit](REPORT.md) · [Statement and repaired public verifier](../README.md)
+
+The independent run checked 2,767,448 low corners per arm, 104,963,546 high pairs, and 68 exact high endpoints. One endpoint attains equality. Final strictness in the family theorem comes from the independent-union entropy deficit. The physical fixed-point scale is $2^{-48}$. The report also covers the analytic ends, rational lift and the limits of the comparison. The Grade C designation and absence of formal or external referee acceptance are shared with the parent proof.
+
+From this directory run `sh run.sh` with Python 3.10+ and Apple clang++ on macOS. The independent checker uses CommonCrypto for SHA-256 and is compiled with undefined-behaviour checks. The runner reads the sibling certificate, checks logarithms and square roots against a separate implementation, and replays the rational conclusions. [Replay output from the public edition](verified.log)

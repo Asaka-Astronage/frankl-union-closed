@@ -1,0 +1,3 @@
+All lattices through size 7, linear extensions counted: {'lattice': 370, 'single': 916, 'duplicates': 20366, 'pair': 200, 'block': 10}
+continuous K {'min_gap_ppm': 127048, 'triples': 268633, 'impossible': 81, 'projected': 207, 'max_l': 93, 'max_k': 7, 'supports': 3276, 'image': 268344, 'cube': 1}
+PASS. l >= 8 and k >= 16 outside the finite check as in the proof.

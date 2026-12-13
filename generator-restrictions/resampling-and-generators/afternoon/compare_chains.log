@@ -1,0 +1,6 @@
+Potential identities, one child and merging checks through 22 merge cases 5313
+Sharp minima over trees checked for all depths and sizes 1 to 22
+Stable U for standard chains up to four increments: 1856 equalities: 14
+Two three-row chains, arbitrary stable U: 327
+Full upper cube checks: 121 many-branch checks: 484
+PASS. All comparisons with exact integer powers or fractions.
